@@ -1,0 +1,48 @@
+{
+  "auth_tests.test_models.AbstractBaseUserTests.test_clean_normalize_username": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_models.AbstractBaseUserTests.test_clean_normalize_username",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.044s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.268
+  },
+  "auth_tests.test_models.AbstractBaseUserTests.test_custom_email": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_models.AbstractBaseUserTests.test_custom_email",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 1.872
+  },
+  "auth_tests.test_models.AbstractBaseUserTests.test_default_email": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_models.AbstractBaseUserTests.test_default_email",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.191
+  },
+  "auth_tests.test_models.AbstractBaseUserTests.test_has_usable_password": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_models.AbstractBaseUserTests.test_has_usable_password",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.95
+  },
+  "auth_tests.test_models.AbstractBaseUserTests.test_normalize_username": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_models.AbstractBaseUserTests.test_normalize_username",
+    "exit_code": 0,
+    "outcome": "passed",
+    "patch_sha256": "08f51b17068ba68dd29f158aaa7d221f7d125f42dd03818207d1d110e997ac46",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 5.275
+  }
+}

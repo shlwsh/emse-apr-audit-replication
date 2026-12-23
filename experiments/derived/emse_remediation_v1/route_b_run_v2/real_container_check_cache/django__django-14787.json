@@ -1,0 +1,48 @@
+{
+  "auth_tests.test_decorators.LoginRequiredTestCase.test_callable": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_decorators.LoginRequiredTestCase.test_callable",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.019s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 10.124
+  },
+  "auth_tests.test_decorators.LoginRequiredTestCase.test_login_required": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_decorators.LoginRequiredTestCase.test_login_required",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.338s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 4.679
+  },
+  "utils_tests.test_decorators.DecoratorFromMiddlewareTests.test_callable_process_view_middleware": {
+    "category": "direct_reg",
+    "check_id": "utils_tests.test_decorators.DecoratorFromMiddlewareTests.test_callable_process_view_middleware",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 8.166
+  },
+  "utils_tests.test_decorators.DecoratorFromMiddlewareTests.test_full_dec_normal": {
+    "category": "direct_reg",
+    "check_id": "utils_tests.test_decorators.DecoratorFromMiddlewareTests.test_full_dec_normal",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.005s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.869
+  },
+  "utils_tests.test_decorators.DecoratorFromMiddlewareTests.test_full_dec_templateresponse": {
+    "category": "direct_reg",
+    "check_id": "utils_tests.test_decorators.DecoratorFromMiddlewareTests.test_full_dec_templateresponse",
+    "exit_code": 0,
+    "outcome": "passed",
+    "patch_sha256": "6ba1c39b7c61b2390efe99176247e7924ae9d50202505f0db30ce253ddc31800",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.022s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 11.14
+  }
+}

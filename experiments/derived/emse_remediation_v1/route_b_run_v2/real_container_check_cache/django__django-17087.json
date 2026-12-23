@@ -1,0 +1,48 @@
+{
+  "contenttypes_tests.test_fields.GenericForeignKeyTests.test_clear_cached_generic_relation": {
+    "category": "direct_reg",
+    "check_id": "contenttypes_tests.test_fields.GenericForeignKeyTests.test_clear_cached_generic_relation",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.031s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 9.907
+  },
+  "contenttypes_tests.test_fields.GenericForeignKeyTests.test_get_content_type_no_arguments": {
+    "category": "direct_reg",
+    "check_id": "contenttypes_tests.test_fields.GenericForeignKeyTests.test_get_content_type_no_arguments",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.005s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.572
+  },
+  "contenttypes_tests.test_fields.GenericForeignKeyTests.test_incorrect_get_prefetch_queryset_arguments": {
+    "category": "direct_reg",
+    "check_id": "contenttypes_tests.test_fields.GenericForeignKeyTests.test_incorrect_get_prefetch_queryset_arguments",
+    "exit_code": 0,
+    "outcome": "passed",
+    "patch_sha256": "b3c8b43a995afa8b4d55d2616f2f19e01434c33bf869da4b4931ba57c6aab4c9",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.008s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 13.117
+  },
+  "invalid_models_tests.test_custom_fields.CustomFieldTest.test_none_column": {
+    "category": "direct_reg",
+    "check_id": "invalid_models_tests.test_custom_fields.CustomFieldTest.test_none_column",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.005s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 8.757
+  },
+  "invalid_models_tests.test_deprecated_fields.DeprecatedFieldsTests.test_CommaSeparatedIntegerField_deprecated": {
+    "category": "direct_reg",
+    "check_id": "invalid_models_tests.test_deprecated_fields.DeprecatedFieldsTests.test_CommaSeparatedIntegerField_deprecated",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.012s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.824
+  }
+}

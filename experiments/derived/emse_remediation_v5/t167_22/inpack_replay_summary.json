@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-22T06:20:04Z",
+  "legacy_p0_comparison": {
+    "executed": false,
+    "reason": "optional_not_requested"
+  },
+  "p0_x_oracle_v4": {
+    "matrix": {
+      "infra_invalid": {
+        "confirmed_defective": 1,
+        "confirmed_pass": 0,
+        "row_total": 3,
+        "unknown": 2
+      },
+      "undetermined": {
+        "confirmed_defective": 11,
+        "confirmed_pass": 0,
+        "row_total": 23,
+        "unknown": 12
+      },
+      "valid": {
+        "confirmed_defective": 18,
+        "confirmed_pass": 7,
+        "row_total": 32,
+        "unknown": 7
+      }
+    },
+    "valid_over_determinable": "32/35",
+    "valid_over_total": "32/58"
+  },
+  "pack_root_inputs_verified": {
+    "forensics_sha256": "50d65d04363e72591d9bf24ee5bc7c492e0e0ed24d690ad1edf41a2aed87ab6e",
+    "oracle_v3_sha256": "1f7338a3fbe7dd018ae1465064723408484f879fb16977ef2e576816500e3a2b",
+    "verified_raw_stage_logs": 116
+  },
+  "requests_forensics_parsed": {
+    "psf__requests-1766": {
+      "baseline_exit_code": 1,
+      "baseline_failed_ids": [
+        "test_requests.py::RequestsTestCase::test_DIGESTAUTH_QUOTES_QOP_VALUE",
+        "test_requests.py::RequestsTestCase::test_HTTP_200_OK_GET_ALTERNATIVE",
+        "test_requests.py::RequestsTestCase::test_cookie_sent_on_redirect",
+        "test_requests.py::RequestsTestCase::test_custom_content_type",
+        "test_requests.py::RequestsTestCase::test_params_are_merged_case_sensitive",
+        "test_requests.py::RequestsTestCase::test_user_agent_transfers"
+      ],
+      "baseline_summary": {
+        "errors": 0,
+        "failed": 6,
+        "passed": 0
+      },
+      "baseline_timed_out": false,
+      "candidate_exit_code": 1,
+      "candidate_failed_ids": [
+        "test_requests.py::RequestsTestCase::test_DIGESTAUTH_QUOTES_QOP_VALUE",
+        "test_requests.py::RequestsTestCase::test_HTTP_200_OK_GET_ALTERNATIVE",
+        "test_requests.py::RequestsTestCase::test_cookie_sent_on_redirect",
+        "test_requests.py::RequestsTestCase::test_custom_content_type",
+        "test_requests.py::RequestsTestCase::test_params_are_merged_case_sensitive",
+        "test_requests.py::RequestsTestCase::test_user_agent_transfers"
+      ],
+      "candidate_summary": {
+        "errors": 0,
+        "failed": 6,
+        "passed": 0
+      },
+      "candidate_timed_out": false,
+      "contains_dns_gaierror": true,
+      "contains_typeerror_isinstance": false,
+      "n_tests_tested": 6,
+      "patch_sha256": "4e8f4c7bd5205e4ff0bf519d0b49b6790599f14b293cfa582ac88c54510c5797"
+    },
+    "psf__requests-2317": {
+      "baseline_exit_code": 0,
+      "baseline_failed_ids": [],
+      "baseline_summary": {
+        "errors": 0,
+        "failed": 0,
+        "passed": 11
+      },
+      "baseline_timed_out": false,
+      "candidate_exit_code": 1,
+      "candidate_failed_ids": [
+        "test_requests.py::RequestsTestCase::test_basic_auth_str_is_always_native",
+        "test_requests.py::RequestsTestCase::test_connection_error",
+        "test_requests.py::RequestsTestCase::test_header_keys_are_native",
+        "test_requests.py::RequestsTestCase::test_headers_on_session_with_None_are_not_sent",
+        "test_requests.py::RequestsTestCase::test_invalid_url",
+        "test_requests.py::RequestsTestCase::test_long_authinfo_in_url",
+        "test_requests.py::RequestsTestCase::test_prepare_request_with_bytestring_url",
+        "test_requests.py::RequestsTestCase::test_session_hooks_are_overriden_by_request_hooks",
+        "test_requests.py::RequestsTestCase::test_session_hooks_are_used_with_no_request_hooks",
+        "test_requests.py::TestRedirects::test_requests_are_updated_each_time",
+        "test_requests.py::TestTimeout::test_invalid_timeout"
+      ],
+      "candidate_summary": {
+        "errors": 0,
+        "failed": 11,
+        "passed": 0
+      },
+      "candidate_timed_out": false,
+      "contains_dns_gaierror": false,
+      "contains_typeerror_isinstance": true,
+      "n_tests_tested": 11,
+      "patch_sha256": "47e754a109f4426be887dafc2bb561a8b17a9df26c8eb857d807a134b1e9112b"
+    }
+  },
+  "schema_version": "1.0",
+  "stage_counts": {
+    "v4_conservative": {
+      "adjudicated": 37,
+      "confirmed_defective": 30,
+      "confirmed_pass": 7,
+      "total": 58,
+      "unknown": 21
+    },
+    "v4_no_error_to_pass": {
+      "adjudicated": 35,
+      "confirmed_defective": 30,
+      "confirmed_pass": 5,
+      "total": 58,
+      "unknown": 23
+    }
+  },
+  "step": "T167-22",
+  "unverified_scope_note": "Replays conservative adjudication from structured baseline/candidate stage records and verifies SHA-256 of all 116 raw stage logs; does not re-parse raw stdout events for all 49 Django tasks from scratch."
+}

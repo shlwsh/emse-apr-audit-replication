@@ -1,0 +1,38 @@
+{
+  "auth_tests.test_auth_backends.AllowAllUsersModelBackendTest.test_authenticate": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_auth_backends.AllowAllUsersModelBackendTest.test_authenticate",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.011s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 4.017
+  },
+  "auth_tests.test_auth_backends.AllowAllUsersModelBackendTest.test_get_user": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_auth_backends.AllowAllUsersModelBackendTest.test_get_user",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.048s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.487
+  },
+  "auth_tests.test_auth_backends.SelectingBackendTests.test_non_string_backend": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_auth_backends.SelectingBackendTests.test_non_string_backend",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.027s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.476
+  },
+  "backends.base.test_base.DatabaseWrapperTests.test_initialization_class_attributes": {
+    "category": "direct_reg",
+    "check_id": "backends.base.test_base.DatabaseWrapperTests.test_initialization_class_attributes",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.778
+  }
+}

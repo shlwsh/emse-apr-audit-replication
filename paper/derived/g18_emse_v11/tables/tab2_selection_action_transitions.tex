@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\caption{Mutually exclusive selection-to-action transition strata ($C_{\text{neutral}} \to C_{\text{full}}$, \PlannedPairsPerModel{} planned pairs per model). Additive $\Delta L$ contributions (\texttt{unknown\_as\_defective}, historical cache) sum exactly to Table~\ref{tab:estimands_bounds} on unrounded values.}
+\label{tab:selection_transitions}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrr}
+\toprule
+Model & Selection Transition Stratum & Pairs & Unique Tasks & Action Changes & Additive Task $\Delta L$ & Additive Pair $\Delta L$ \\
+\midrule
+Qwen4-Local & 0$\to$2 (start checking) & 4 & 2 & 4 & +0.0805 & +0.0805 \\
+Qwen4-Local & 2$\to$0 (stop checking) & 3 & 1 & 3 & -0.0603 & -0.0603 \\
+Qwen4-Local & 2$\to$2 (diff set, eq.\ budget) & 33 & 15 & 0 & +0.0000 & +0.0000 \\
+Qwen4-Local & 1$\to$2 (add check) & 3 & 1 & 0 & +0.0000 & +0.0000 \\
+Qwen4-Local & 0$\to$0 (both empty) & 3 & 1 & 0 & +0.0000 & +0.0000 \\
+Qwen4-Local & Same set (order diff) & 3 & 1 & 0 & +0.0000 & +0.0000 \\
+Qwen4-Local & Same set (identical) & 125 & 44 & 0 & +0.0000 & +0.0000 \\
+DeepSeek-Flash & 0$\to$2 (start checking) & 7 & 6 & 7 & +0.2926 & +0.2356 \\
+DeepSeek-Flash & 2$\to$0 (stop checking) & 6 & 4 & 6 & -0.2442 & -0.2414 \\
+DeepSeek-Flash & 2$\to$2 (diff set, eq.\ budget) & 21 & 14 & 0 & +0.0000 & +0.0000 \\
+DeepSeek-Flash & 2$\to$1 (drop check) & 2 & 2 & 0 & +0.0000 & +0.0000 \\
+DeepSeek-Flash & 0$\to$0 (both empty) & 7 & 4 & 0 & +0.0000 & +0.0000 \\
+DeepSeek-Flash & Same set (order diff) & 7 & 6 & 0 & +0.0000 & +0.0000 \\
+DeepSeek-Flash & Same set (identical) & 37 & 20 & 0 & +0.0000 & +0.0000 \\
+DeepSeek-Flash & Invalid / truncated & 87 & 42 & NA (incomp.) & +0.0000 & +0.0000 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\raggedright\footnotesize Notes: Truncated/invalid pairs are marked \texttt{NA (incomp.)} and contribute zero to the valid-pair estimand by definition. All \TotalActChanges{} observed action changes (\QwenActChgTotal{} Qwen4 + \DsActChgTotal{} DeepSeek) occur between empty check sets and two checks (\texttt{0$\to$2} or \texttt{2$\to$0}) across \ChangedTasksUnion{} unique Django tasks (\ChangedTasksInter{} overlap; \OtherReposActChgTotal{} changes in \QwenOtherValidPairs{} + \DsOtherValidPairs{} non-Django valid pairs). In the historical cache, all \SharedTwoToTwoTarget{} equal-budget \texttt{2$\to$2} diff-set pairs (\QwenTwoToTwoTarget{} Qwen4 + \DsTwoToTwoTarget{} DeepSeek) show \SharedTwoToTwoHistActChg{} action changes; pointwise per-pair flips reach \SharedTwoToTwoPointwise{}/\SharedTwoToTwoTarget{}, whereas one shared assignment per task across both models reaches at most \SharedTwoToTwoSimulMax{}/\SharedTwoToTwoTarget{}.
+\end{table}

@@ -1,0 +1,48 @@
+{
+  "test_requests.py::TestCaseInsensitiveDict::test_contains": {
+    "category": "cross_boundary",
+    "check_id": "test_requests.py::TestCaseInsensitiveDict::test_contains",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "cationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n    from collections import Mapping\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 2 warnings in 1.75s\n",
+    "wall_s": 3.458
+  },
+  "test_requests.py::TestCaseInsensitiveDict::test_delitem": {
+    "category": "cross_boundary",
+    "check_id": "test_requests.py::TestCaseInsensitiveDict::test_delitem",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "cationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n    from collections import Mapping\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 2 warnings in 1.71s\n",
+    "wall_s": 3.358
+  },
+  "test_requests.py::TestCaseInsensitiveDict::test_docstring_example": {
+    "category": "cross_boundary",
+    "check_id": "test_requests.py::TestCaseInsensitiveDict::test_docstring_example",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "cationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n    from collections import Mapping\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 2 warnings in 0.44s\n",
+    "wall_s": 2.071
+  },
+  "test_requests.py::TestCaseInsensitiveDict::test_equality": {
+    "category": "cross_boundary",
+    "check_id": "test_requests.py::TestCaseInsensitiveDict::test_equality",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "cationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n    from collections import Mapping\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 2 warnings in 0.46s\n",
+    "wall_s": 2.196
+  },
+  "test_requests.py::TestCaseInsensitiveDict::test_fixes_649": {
+    "category": "cross_boundary",
+    "check_id": "test_requests.py::TestCaseInsensitiveDict::test_fixes_649",
+    "exit_code": 0,
+    "outcome": "passed",
+    "patch_sha256": "4e8f4c7bd5205e4ff0bf519d0b49b6790599f14b293cfa582ac88c54510c5797",
+    "stderr_tail": "",
+    "stdout_tail": "cationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n    from collections import Mapping\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 2 warnings in 1.94s\n",
+    "wall_s": 4.141
+  }
+}

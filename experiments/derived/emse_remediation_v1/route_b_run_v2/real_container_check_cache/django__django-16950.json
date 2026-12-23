@@ -1,0 +1,38 @@
+{
+  "admin_changelist.test_date_hierarchy.DateHierarchyTests.test_bounded_params": {
+    "category": "direct_reg",
+    "check_id": "admin_changelist.test_date_hierarchy.DateHierarchyTests.test_bounded_params",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.072s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 10.089
+  },
+  "admin_changelist.test_date_hierarchy.DateHierarchyTests.test_bounded_params_with_dst_time_zone": {
+    "category": "direct_reg",
+    "check_id": "admin_changelist.test_date_hierarchy.DateHierarchyTests.test_bounded_params_with_dst_time_zone",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.115s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.879
+  },
+  "admin_changelist.tests.ChangeListTests.test_changelist_search_form_validation": {
+    "category": "direct_reg",
+    "check_id": "admin_changelist.tests.ChangeListTests.test_changelist_search_form_validation",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.072s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 10.507
+  },
+  "admin_changelist.tests.ChangeListTests.test_changelist_view_list_editable_changed_objects_uses_filter": {
+    "category": "direct_reg",
+    "check_id": "admin_changelist.tests.ChangeListTests.test_changelist_view_list_editable_changed_objects_uses_filter",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.543s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 4.512
+  }
+}

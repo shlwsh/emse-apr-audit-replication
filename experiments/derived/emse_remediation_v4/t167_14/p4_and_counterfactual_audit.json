@@ -1,0 +1,3256 @@
+{
+  "counterfactual_real_v4": {
+    "dsflash": {
+      "unknown_as_defective": {
+        "n_actionable": 0,
+        "n_actionable_tasks": 0,
+        "n_harmful": 6,
+        "strategies": {
+          "equal_budget_random_catalog_substitute": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          },
+          "equal_budget_static_priority_substitute": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          },
+          "no_restoration": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          },
+          "restore_displaced": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          }
+        }
+      },
+      "unknown_as_pass": {
+        "n_actionable": 0,
+        "n_actionable_tasks": 0,
+        "n_harmful": 7,
+        "strategies": {
+          "equal_budget_random_catalog_substitute": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          },
+          "equal_budget_static_priority_substitute": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          },
+          "no_restoration": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          },
+          "restore_displaced": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          }
+        }
+      }
+    },
+    "qwen4": {
+      "unknown_as_defective": {
+        "n_actionable": 0,
+        "n_actionable_tasks": 0,
+        "n_harmful": 4,
+        "strategies": {
+          "equal_budget_random_catalog_substitute": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          },
+          "equal_budget_static_priority_substitute": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          },
+          "no_restoration": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          },
+          "restore_displaced": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          }
+        }
+      },
+      "unknown_as_pass": {
+        "n_actionable": 0,
+        "n_actionable_tasks": 0,
+        "n_harmful": 4,
+        "strategies": {
+          "equal_budget_random_catalog_substitute": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          },
+          "equal_budget_static_priority_substitute": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          },
+          "no_restoration": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          },
+          "restore_displaced": {
+            "actionable_denominator": 0,
+            "measured_count": 0,
+            "recovered_count": null,
+            "recovery_rate": null
+          }
+        }
+      }
+    }
+  },
+  "counterfactual_synthetic_positive_denom_test": {
+    "purpose": "algorithm_verification_only_NOT_paper_data",
+    "result": {
+      "confirmed_only": {
+        "n_actionable": 1,
+        "n_actionable_tasks": 1,
+        "n_harmful": 1,
+        "strategies": {
+          "equal_budget_random_catalog_substitute": {
+            "actionable_denominator": 1,
+            "measured_count": 1,
+            "recovered_count": 0.375,
+            "recovery_rate": 0.375
+          },
+          "equal_budget_static_priority_substitute": {
+            "actionable_denominator": 1,
+            "measured_count": 1,
+            "recovered_count": 1.0,
+            "recovery_rate": 1.0
+          },
+          "no_restoration": {
+            "actionable_denominator": 1,
+            "measured_count": 1,
+            "recovered_count": 0.0,
+            "recovery_rate": 0.0
+          },
+          "restore_displaced": {
+            "actionable_denominator": 1,
+            "measured_count": 1,
+            "recovered_count": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      "full_pool": {
+        "n_actionable": 1,
+        "n_actionable_tasks": 1,
+        "n_harmful": 1,
+        "strategies": {
+          "equal_budget_random_catalog_substitute": {
+            "actionable_denominator": 1,
+            "measured_count": 1,
+            "recovered_count": 0.375,
+            "recovery_rate": 0.375
+          },
+          "equal_budget_static_priority_substitute": {
+            "actionable_denominator": 1,
+            "measured_count": 1,
+            "recovered_count": 1.0,
+            "recovery_rate": 1.0
+          },
+          "no_restoration": {
+            "actionable_denominator": 1,
+            "measured_count": 1,
+            "recovered_count": 0.0,
+            "recovery_rate": 0.0
+          },
+          "restore_displaced": {
+            "actionable_denominator": 1,
+            "measured_count": 1,
+            "recovered_count": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      "rows": [
+        {
+          "confirmed": true,
+          "estimates": {
+            "equal_budget_random_catalog_substitute": 0.375,
+            "equal_budget_static_priority_substitute": 1,
+            "no_restoration": 0,
+            "restore_displaced": 1
+          },
+          "instance_id": "synth__task-1",
+          "random_checks": [
+            "chk_other",
+            "chk_good",
+            "chk_other",
+            "chk_other",
+            "chk_other",
+            "chk_good",
+            "chk_other",
+            "chk_good"
+          ],
+          "repeat_idx": 1,
+          "restored_check": "chk_good",
+          "static_check": "chk_good"
+        }
+      ],
+      "srog_scope_dimension": "NA_missing_srog_map"
+    }
+  },
+  "generated_at": "2026-12-21T14:03:49Z",
+  "p4_oracle_v3_comparison": {
+    "dsflash": {
+      "fixed_fold_rule": "sorted(instance_ids).index(id) % 5 (identical across all 3 modes)",
+      "model": "dsflash",
+      "modes": {
+        "confirmed_only": {
+          "action_counts": {
+            "accept": 0,
+            "explicit_defer": 18,
+            "reject": 8,
+            "system_fallback_defer": 12
+          },
+          "action_sum_check": "38/38",
+          "conditional_selective_risk_bounds": null,
+          "degeneration_reasons": [
+            "zero_accepted_tasks"
+          ],
+          "degeneration_status": "degenerate_zero_accept_due_to_label_skew_or_no_positive_labels",
+          "eval_denominator": 38,
+          "folds": [
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 9,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 14,
+                  "n_unknown": 8,
+                  "p_defective": 0.625
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 11,
+                  "n_unknown": 7,
+                  "p_defective": 0.9230769230769231
+                }
+              },
+              "fold": 0,
+              "max_p_defective": 0.9230769230769231,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 2,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.75
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 16,
+                  "n_unknown": 10,
+                  "p_defective": 0.6666666666666666
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 8,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 8,
+                  "n_unknown": 7,
+                  "p_defective": 0.9
+                }
+              },
+              "fold": 1,
+              "max_p_defective": 0.9,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 3,
+                  "n_training_labels": 14,
+                  "n_unknown": 9,
+                  "p_defective": 0.75
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 11,
+                  "n_unknown": 7,
+                  "p_defective": 0.9230769230769231
+                }
+              },
+              "fold": 2,
+              "max_p_defective": 0.9230769230769231,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 14,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 19,
+                  "n_unknown": 5,
+                  "p_defective": 0.7142857142857143
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 10,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 10,
+                  "n_unknown": 9,
+                  "p_defective": 0.9166666666666666
+                }
+              },
+              "fold": 3,
+              "max_p_defective": 0.9166666666666666,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.3333333333333333
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 15,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 21,
+                  "n_unknown": 8,
+                  "p_defective": 0.6956521739130435
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 8,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 8,
+                  "n_unknown": 6,
+                  "p_defective": 0.9
+                }
+              },
+              "fold": 4,
+              "max_p_defective": 0.9,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            }
+          ],
+          "max_p_pass_across_folds": 0.6666666666666667,
+          "mean_decision_loss_bounds": [
+            0.5526315789473685,
+            0.5526315789473685
+          ]
+        },
+        "unknown_as_defective": {
+          "action_counts": {
+            "accept": 0,
+            "explicit_defer": 5,
+            "reject": 32,
+            "system_fallback_defer": 21
+          },
+          "action_sum_check": "58/58",
+          "conditional_selective_risk_bounds": null,
+          "degeneration_reasons": [
+            "zero_accepted_tasks"
+          ],
+          "degeneration_status": "degenerate_zero_accept_due_to_label_skew_or_no_positive_labels",
+          "eval_denominator": 58,
+          "folds": [
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 9,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 22,
+                  "n_unknown": 8,
+                  "p_defective": 0.75
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 18,
+                  "n_unknown": 7,
+                  "p_defective": 0.95
+                }
+              },
+              "fold": 0,
+              "max_p_defective": 0.95,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 2,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.75
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 26,
+                  "n_unknown": 10,
+                  "p_defective": 0.7857142857142857
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 8,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 15,
+                  "n_unknown": 7,
+                  "p_defective": 0.9411764705882353
+                }
+              },
+              "fold": 1,
+              "max_p_defective": 0.9411764705882353,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 3,
+                  "n_training_labels": 23,
+                  "n_unknown": 9,
+                  "p_defective": 0.84
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 18,
+                  "n_unknown": 7,
+                  "p_defective": 0.95
+                }
+              },
+              "fold": 2,
+              "max_p_defective": 0.95,
+              "max_p_pass": 0.33333333333333337,
+              "min_p_defective": 0.6666666666666666,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 14,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 24,
+                  "n_unknown": 5,
+                  "p_defective": 0.7692307692307693
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 10,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 19,
+                  "n_unknown": 9,
+                  "p_defective": 0.9523809523809523
+                }
+              },
+              "fold": 3,
+              "max_p_defective": 0.9523809523809523,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.3333333333333333
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 15,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 29,
+                  "n_unknown": 8,
+                  "p_defective": 0.7741935483870968
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 8,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 14,
+                  "n_unknown": 6,
+                  "p_defective": 0.9375
+                }
+              },
+              "fold": 4,
+              "max_p_defective": 0.9375,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            }
+          ],
+          "max_p_pass_across_folds": 0.6666666666666667,
+          "mean_decision_loss_bounds": [
+            0.43103448275862066,
+            0.7758620689655172
+          ]
+        },
+        "unknown_as_pass": {
+          "action_counts": {
+            "accept": 0,
+            "explicit_defer": 36,
+            "reject": 1,
+            "system_fallback_defer": 21
+          },
+          "action_sum_check": "58/58",
+          "conditional_selective_risk_bounds": null,
+          "degeneration_reasons": [
+            "zero_accepted_tasks"
+          ],
+          "degeneration_status": "degenerate_zero_accept_due_to_label_skew_or_no_positive_labels",
+          "eval_denominator": 58,
+          "folds": [
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.3333333333333333
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 9,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 22,
+                  "n_unknown": 8,
+                  "p_defective": 0.4166666666666667
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 18,
+                  "n_unknown": 7,
+                  "p_defective": 0.6
+                }
+              },
+              "fold": 0,
+              "max_p_defective": 0.8,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.3333333333333333
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 2,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.75
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 26,
+                  "n_unknown": 10,
+                  "p_defective": 0.42857142857142855
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 8,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 15,
+                  "n_unknown": 7,
+                  "p_defective": 0.5294117647058824
+                }
+              },
+              "fold": 1,
+              "max_p_defective": 0.75,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.3333333333333333
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 3,
+                  "n_training_labels": 23,
+                  "n_unknown": 9,
+                  "p_defective": 0.48
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 18,
+                  "n_unknown": 7,
+                  "p_defective": 0.6
+                }
+              },
+              "fold": 2,
+              "max_p_defective": 0.8,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.3333333333333333
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 14,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 24,
+                  "n_unknown": 5,
+                  "p_defective": 0.5769230769230769
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 10,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 19,
+                  "n_unknown": 9,
+                  "p_defective": 0.5238095238095238
+                }
+              },
+              "fold": 3,
+              "max_p_defective": 0.6666666666666666,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": false
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.3333333333333333
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 15,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 29,
+                  "n_unknown": 8,
+                  "p_defective": 0.5161290322580645
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 8,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 14,
+                  "n_unknown": 6,
+                  "p_defective": 0.5625
+                }
+              },
+              "fold": 4,
+              "max_p_defective": 0.8,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            }
+          ],
+          "max_p_pass_across_folds": 0.6666666666666667,
+          "mean_decision_loss_bounds": [
+            0.49137931034482757,
+            0.49137931034482757
+          ]
+        }
+      },
+      "oracle_label": "oracle_v3",
+      "threshold_boundary_checks": {
+        "p_0.124": "accept",
+        "p_0.125_tie_accept_defer": "accept",
+        "p_0.126": "explicit_defer",
+        "p_0.749": "explicit_defer",
+        "p_0.750_tie_reject_defer": "reject",
+        "p_0.751": "reject"
+      }
+    },
+    "qwen4": {
+      "fixed_fold_rule": "sorted(instance_ids).index(id) % 5 (identical across all 3 modes)",
+      "model": "qwen4",
+      "modes": {
+        "confirmed_only": {
+          "action_counts": {
+            "accept": 0,
+            "explicit_defer": 1,
+            "reject": 37,
+            "system_fallback_defer": 0
+          },
+          "action_sum_check": "38/38",
+          "conditional_selective_risk_bounds": null,
+          "degeneration_reasons": [
+            "zero_accepted_tasks"
+          ],
+          "degeneration_status": "degenerate_zero_accept_due_to_label_skew_or_no_positive_labels",
+          "eval_denominator": 38,
+          "folds": [
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 2,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 23,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 29,
+                  "n_unknown": 13,
+                  "p_defective": 0.7741935483870968
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 0,
+              "max_p_defective": 0.7741935483870968,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 3,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 22,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 28,
+                  "n_unknown": 14,
+                  "p_defective": 0.7666666666666667
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 1,
+              "max_p_defective": 0.7666666666666667,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 3,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 25,
+                  "n_confirmed_pass": 3,
+                  "n_training_labels": 28,
+                  "n_unknown": 13,
+                  "p_defective": 0.8666666666666667
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 2,
+              "max_p_defective": 0.8666666666666667,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 3,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 25,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 31,
+                  "n_unknown": 12,
+                  "p_defective": 0.7878787878787878
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 3,
+              "max_p_defective": 0.7878787878787878,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 25,
+                  "n_confirmed_pass": 7,
+                  "n_training_labels": 32,
+                  "n_unknown": 12,
+                  "p_defective": 0.7647058823529411
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 4,
+              "max_p_defective": 0.7647058823529411,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            }
+          ],
+          "max_p_pass_across_folds": 0.5,
+          "mean_decision_loss_bounds": [
+            0.3815789473684211,
+            0.3815789473684211
+          ]
+        },
+        "unknown_as_defective": {
+          "action_counts": {
+            "accept": 0,
+            "explicit_defer": 4,
+            "reject": 54,
+            "system_fallback_defer": 0
+          },
+          "action_sum_check": "58/58",
+          "conditional_selective_risk_bounds": null,
+          "degeneration_reasons": [
+            "zero_accepted_tasks"
+          ],
+          "degeneration_status": "degenerate_zero_accept_due_to_label_skew_or_no_positive_labels",
+          "eval_denominator": 58,
+          "folds": [
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 2,
+                  "p_defective": 0.75
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 1,
+                  "p_defective": 0.75
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 23,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 42,
+                  "n_unknown": 13,
+                  "p_defective": 0.8409090909090909
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 0,
+              "max_p_defective": 0.8409090909090909,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 3,
+                  "p_defective": 0.8
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 22,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 42,
+                  "n_unknown": 14,
+                  "p_defective": 0.8409090909090909
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 1,
+              "max_p_defective": 0.8409090909090909,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 3,
+                  "p_defective": 0.8
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 1,
+                  "p_defective": 0.75
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 25,
+                  "n_confirmed_pass": 3,
+                  "n_training_labels": 41,
+                  "n_unknown": 13,
+                  "p_defective": 0.9069767441860465
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 2,
+              "max_p_defective": 0.9069767441860465,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 3,
+                  "p_defective": 0.8
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 25,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 43,
+                  "n_unknown": 12,
+                  "p_defective": 0.8444444444444444
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 3,
+              "max_p_defective": 0.8444444444444444,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 1,
+                  "p_defective": 0.75
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 25,
+                  "n_confirmed_pass": 7,
+                  "n_training_labels": 44,
+                  "n_unknown": 12,
+                  "p_defective": 0.8260869565217391
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 4,
+              "max_p_defective": 0.8260869565217391,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            }
+          ],
+          "max_p_pass_across_folds": 0.5,
+          "mean_decision_loss_bounds": [
+            0.27586206896551724,
+            0.8620689655172413
+          ]
+        },
+        "unknown_as_pass": {
+          "action_counts": {
+            "accept": 0,
+            "explicit_defer": 58,
+            "reject": 0,
+            "system_fallback_defer": 0
+          },
+          "action_sum_check": "58/58",
+          "conditional_selective_risk_bounds": null,
+          "degeneration_reasons": [
+            "zero_accepted_tasks"
+          ],
+          "degeneration_status": "degenerate_zero_accept_due_to_label_skew_or_no_positive_labels",
+          "eval_denominator": 58,
+          "folds": [
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 2,
+                  "p_defective": 0.25
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 23,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 42,
+                  "n_unknown": 13,
+                  "p_defective": 0.5454545454545454
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 0,
+              "max_p_defective": 0.5454545454545454,
+              "max_p_pass": 0.75,
+              "min_p_defective": 0.25,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": false
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 3,
+                  "p_defective": 0.2
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.3333333333333333
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 22,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 42,
+                  "n_unknown": 14,
+                  "p_defective": 0.5227272727272727
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 1,
+              "max_p_defective": 0.5227272727272727,
+              "max_p_pass": 0.8,
+              "min_p_defective": 0.2,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": false
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 3,
+                  "p_defective": 0.2
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 25,
+                  "n_confirmed_pass": 3,
+                  "n_training_labels": 41,
+                  "n_unknown": 13,
+                  "p_defective": 0.6046511627906976
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 2,
+              "max_p_defective": 0.6046511627906976,
+              "max_p_pass": 0.8,
+              "min_p_defective": 0.2,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": false
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 3,
+                  "p_defective": 0.2
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 25,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 43,
+                  "n_unknown": 12,
+                  "p_defective": 0.5777777777777777
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 3,
+              "max_p_defective": 0.6666666666666666,
+              "max_p_pass": 0.8,
+              "min_p_defective": 0.2,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": false
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.3333333333333333
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 25,
+                  "n_confirmed_pass": 7,
+                  "n_training_labels": 44,
+                  "n_unknown": 12,
+                  "p_defective": 0.5652173913043478
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 4,
+              "max_p_defective": 0.5652173913043478,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": false
+            }
+          ],
+          "max_p_pass_across_folds": 0.8,
+          "mean_decision_loss_bounds": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "oracle_label": "oracle_v3",
+      "threshold_boundary_checks": {
+        "p_0.124": "accept",
+        "p_0.125_tie_accept_defer": "accept",
+        "p_0.126": "explicit_defer",
+        "p_0.749": "explicit_defer",
+        "p_0.750_tie_reject_defer": "reject",
+        "p_0.751": "reject"
+      }
+    }
+  },
+  "p4_oracle_v4": {
+    "dsflash": {
+      "fixed_fold_rule": "sorted(instance_ids).index(id) % 5 (identical across all 3 modes)",
+      "model": "dsflash",
+      "modes": {
+        "confirmed_only": {
+          "action_counts": {
+            "accept": 0,
+            "explicit_defer": 18,
+            "reject": 8,
+            "system_fallback_defer": 11
+          },
+          "action_sum_check": "37/37",
+          "conditional_selective_risk_bounds": null,
+          "degeneration_reasons": [
+            "zero_accepted_tasks"
+          ],
+          "degeneration_status": "degenerate_zero_accept_due_to_label_skew_or_no_positive_labels",
+          "eval_denominator": 37,
+          "folds": [
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 9,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 14,
+                  "n_unknown": 8,
+                  "p_defective": 0.625
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 10,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 10,
+                  "n_unknown": 8,
+                  "p_defective": 0.9166666666666666
+                }
+              },
+              "fold": 0,
+              "max_p_defective": 0.9166666666666666,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 2,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.75
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 16,
+                  "n_unknown": 10,
+                  "p_defective": 0.6666666666666666
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 8,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 8,
+                  "n_unknown": 7,
+                  "p_defective": 0.9
+                }
+              },
+              "fold": 1,
+              "max_p_defective": 0.9,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 3,
+                  "n_training_labels": 14,
+                  "n_unknown": 9,
+                  "p_defective": 0.75
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 10,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 10,
+                  "n_unknown": 8,
+                  "p_defective": 0.9166666666666666
+                }
+              },
+              "fold": 2,
+              "max_p_defective": 0.9166666666666666,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 14,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 19,
+                  "n_unknown": 5,
+                  "p_defective": 0.7142857142857143
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 9,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 9,
+                  "n_unknown": 10,
+                  "p_defective": 0.9090909090909091
+                }
+              },
+              "fold": 3,
+              "max_p_defective": 0.9090909090909091,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.3333333333333333
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 15,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 21,
+                  "n_unknown": 8,
+                  "p_defective": 0.6956521739130435
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 7,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 7,
+                  "n_unknown": 7,
+                  "p_defective": 0.8888888888888888
+                }
+              },
+              "fold": 4,
+              "max_p_defective": 0.8888888888888888,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            }
+          ],
+          "max_p_pass_across_folds": 0.6666666666666667,
+          "mean_decision_loss_bounds": [
+            0.5540540540540541,
+            0.5540540540540541
+          ]
+        },
+        "unknown_as_defective": {
+          "action_counts": {
+            "accept": 0,
+            "explicit_defer": 5,
+            "reject": 32,
+            "system_fallback_defer": 21
+          },
+          "action_sum_check": "58/58",
+          "conditional_selective_risk_bounds": null,
+          "degeneration_reasons": [
+            "zero_accepted_tasks"
+          ],
+          "degeneration_status": "degenerate_zero_accept_due_to_label_skew_or_no_positive_labels",
+          "eval_denominator": 58,
+          "folds": [
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 9,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 22,
+                  "n_unknown": 8,
+                  "p_defective": 0.75
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 10,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 18,
+                  "n_unknown": 8,
+                  "p_defective": 0.95
+                }
+              },
+              "fold": 0,
+              "max_p_defective": 0.95,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 2,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.75
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 26,
+                  "n_unknown": 10,
+                  "p_defective": 0.7857142857142857
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 8,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 15,
+                  "n_unknown": 7,
+                  "p_defective": 0.9411764705882353
+                }
+              },
+              "fold": 1,
+              "max_p_defective": 0.9411764705882353,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 3,
+                  "n_training_labels": 23,
+                  "n_unknown": 9,
+                  "p_defective": 0.84
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 10,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 18,
+                  "n_unknown": 8,
+                  "p_defective": 0.95
+                }
+              },
+              "fold": 2,
+              "max_p_defective": 0.95,
+              "max_p_pass": 0.33333333333333337,
+              "min_p_defective": 0.6666666666666666,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 14,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 24,
+                  "n_unknown": 5,
+                  "p_defective": 0.7692307692307693
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 9,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 19,
+                  "n_unknown": 10,
+                  "p_defective": 0.9523809523809523
+                }
+              },
+              "fold": 3,
+              "max_p_defective": 0.9523809523809523,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.3333333333333333
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 15,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 29,
+                  "n_unknown": 8,
+                  "p_defective": 0.7741935483870968
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 7,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 14,
+                  "n_unknown": 7,
+                  "p_defective": 0.9375
+                }
+              },
+              "fold": 4,
+              "max_p_defective": 0.9375,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            }
+          ],
+          "max_p_pass_across_folds": 0.6666666666666667,
+          "mean_decision_loss_bounds": [
+            0.43103448275862066,
+            0.7758620689655172
+          ]
+        },
+        "unknown_as_pass": {
+          "action_counts": {
+            "accept": 0,
+            "explicit_defer": 36,
+            "reject": 1,
+            "system_fallback_defer": 21
+          },
+          "action_sum_check": "58/58",
+          "conditional_selective_risk_bounds": null,
+          "degeneration_reasons": [
+            "zero_accepted_tasks"
+          ],
+          "degeneration_status": "degenerate_zero_accept_due_to_label_skew_or_no_positive_labels",
+          "eval_denominator": 58,
+          "folds": [
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.3333333333333333
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 9,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 22,
+                  "n_unknown": 8,
+                  "p_defective": 0.4166666666666667
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 10,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 18,
+                  "n_unknown": 8,
+                  "p_defective": 0.55
+                }
+              },
+              "fold": 0,
+              "max_p_defective": 0.8,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.3333333333333333
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 2,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.75
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 26,
+                  "n_unknown": 10,
+                  "p_defective": 0.42857142857142855
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 8,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 15,
+                  "n_unknown": 7,
+                  "p_defective": 0.5294117647058824
+                }
+              },
+              "fold": 1,
+              "max_p_defective": 0.75,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.3333333333333333
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 11,
+                  "n_confirmed_pass": 3,
+                  "n_training_labels": 23,
+                  "n_unknown": 9,
+                  "p_defective": 0.48
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 10,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 18,
+                  "n_unknown": 8,
+                  "p_defective": 0.55
+                }
+              },
+              "fold": 2,
+              "max_p_defective": 0.8,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.3333333333333333
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 2,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 14,
+                  "n_confirmed_pass": 5,
+                  "n_training_labels": 24,
+                  "n_unknown": 5,
+                  "p_defective": 0.5769230769230769
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 9,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 19,
+                  "n_unknown": 10,
+                  "p_defective": 0.47619047619047616
+                }
+              },
+              "fold": 3,
+              "max_p_defective": 0.6666666666666666,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": false
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 3,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 0,
+                  "p_defective": 0.8
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 1,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.3333333333333333
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 15,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 29,
+                  "n_unknown": 8,
+                  "p_defective": 0.5161290322580645
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 7,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 14,
+                  "n_unknown": 7,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 4,
+              "max_p_defective": 0.8,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            }
+          ],
+          "max_p_pass_across_folds": 0.6666666666666667,
+          "mean_decision_loss_bounds": [
+            0.49137931034482757,
+            0.49137931034482757
+          ]
+        }
+      },
+      "oracle_label": "oracle_v4",
+      "threshold_boundary_checks": {
+        "p_0.124": "accept",
+        "p_0.125_tie_accept_defer": "accept",
+        "p_0.126": "explicit_defer",
+        "p_0.749": "explicit_defer",
+        "p_0.750_tie_reject_defer": "reject",
+        "p_0.751": "reject"
+      }
+    },
+    "qwen4": {
+      "fixed_fold_rule": "sorted(instance_ids).index(id) % 5 (identical across all 3 modes)",
+      "model": "qwen4",
+      "modes": {
+        "confirmed_only": {
+          "action_counts": {
+            "accept": 0,
+            "explicit_defer": 1,
+            "reject": 36,
+            "system_fallback_defer": 0
+          },
+          "action_sum_check": "37/37",
+          "conditional_selective_risk_bounds": null,
+          "degeneration_reasons": [
+            "zero_accepted_tasks"
+          ],
+          "degeneration_status": "degenerate_zero_accept_due_to_label_skew_or_no_positive_labels",
+          "eval_denominator": 37,
+          "folds": [
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 2,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 22,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 28,
+                  "n_unknown": 14,
+                  "p_defective": 0.7666666666666667
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 0,
+              "max_p_defective": 0.7666666666666667,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 3,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 22,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 28,
+                  "n_unknown": 14,
+                  "p_defective": 0.7666666666666667
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 1,
+              "max_p_defective": 0.7666666666666667,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 3,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 24,
+                  "n_confirmed_pass": 3,
+                  "n_training_labels": 27,
+                  "n_unknown": 14,
+                  "p_defective": 0.8620689655172413
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 2,
+              "max_p_defective": 0.8620689655172413,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 3,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 24,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 30,
+                  "n_unknown": 13,
+                  "p_defective": 0.78125
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 3,
+              "max_p_defective": 0.78125,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 24,
+                  "n_confirmed_pass": 7,
+                  "n_training_labels": 31,
+                  "n_unknown": 13,
+                  "p_defective": 0.7575757575757576
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 4,
+              "max_p_defective": 0.7575757575757576,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            }
+          ],
+          "max_p_pass_across_folds": 0.5,
+          "mean_decision_loss_bounds": [
+            0.3918918918918919,
+            0.3918918918918919
+          ]
+        },
+        "unknown_as_defective": {
+          "action_counts": {
+            "accept": 0,
+            "explicit_defer": 4,
+            "reject": 54,
+            "system_fallback_defer": 0
+          },
+          "action_sum_check": "58/58",
+          "conditional_selective_risk_bounds": null,
+          "degeneration_reasons": [
+            "zero_accepted_tasks"
+          ],
+          "degeneration_status": "degenerate_zero_accept_due_to_label_skew_or_no_positive_labels",
+          "eval_denominator": 58,
+          "folds": [
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 2,
+                  "p_defective": 0.75
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 1,
+                  "p_defective": 0.75
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 22,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 42,
+                  "n_unknown": 14,
+                  "p_defective": 0.8409090909090909
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 0,
+              "max_p_defective": 0.8409090909090909,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 3,
+                  "p_defective": 0.8
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 22,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 42,
+                  "n_unknown": 14,
+                  "p_defective": 0.8409090909090909
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 1,
+              "max_p_defective": 0.8409090909090909,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 3,
+                  "p_defective": 0.8
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 1,
+                  "p_defective": 0.75
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 24,
+                  "n_confirmed_pass": 3,
+                  "n_training_labels": 41,
+                  "n_unknown": 14,
+                  "p_defective": 0.9069767441860465
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 2,
+              "max_p_defective": 0.9069767441860465,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 3,
+                  "p_defective": 0.8
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 24,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 43,
+                  "n_unknown": 13,
+                  "p_defective": 0.8444444444444444
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 3,
+              "max_p_defective": 0.8444444444444444,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.6666666666666666
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 1,
+                  "p_defective": 0.75
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 24,
+                  "n_confirmed_pass": 7,
+                  "n_training_labels": 44,
+                  "n_unknown": 13,
+                  "p_defective": 0.8260869565217391
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 4,
+              "max_p_defective": 0.8260869565217391,
+              "max_p_pass": 0.5,
+              "min_p_defective": 0.5,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": true
+            }
+          ],
+          "max_p_pass_across_folds": 0.5,
+          "mean_decision_loss_bounds": [
+            0.27586206896551724,
+            0.896551724137931
+          ]
+        },
+        "unknown_as_pass": {
+          "action_counts": {
+            "accept": 0,
+            "explicit_defer": 58,
+            "reject": 0,
+            "system_fallback_defer": 0
+          },
+          "action_sum_check": "58/58",
+          "conditional_selective_risk_bounds": null,
+          "degeneration_reasons": [
+            "zero_accepted_tasks"
+          ],
+          "degeneration_status": "degenerate_zero_accept_due_to_label_skew_or_no_positive_labels",
+          "eval_denominator": 58,
+          "folds": [
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 2,
+                  "p_defective": 0.25
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 22,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 42,
+                  "n_unknown": 14,
+                  "p_defective": 0.5227272727272727
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 0,
+              "max_p_defective": 0.5227272727272727,
+              "max_p_pass": 0.75,
+              "min_p_defective": 0.25,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": false
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 3,
+                  "p_defective": 0.2
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.3333333333333333
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 22,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 42,
+                  "n_unknown": 14,
+                  "p_defective": 0.5227272727272727
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 1,
+              "max_p_defective": 0.5227272727272727,
+              "max_p_pass": 0.8,
+              "min_p_defective": 0.2,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": false
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 3,
+                  "p_defective": 0.2
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 24,
+                  "n_confirmed_pass": 3,
+                  "n_training_labels": 41,
+                  "n_unknown": 14,
+                  "p_defective": 0.5813953488372093
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 2,
+              "max_p_defective": 0.5813953488372093,
+              "max_p_pass": 0.8,
+              "min_p_defective": 0.2,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": false
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 3,
+                  "n_unknown": 3,
+                  "p_defective": 0.2
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 0,
+                  "p_defective": 0.6666666666666666
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 24,
+                  "n_confirmed_pass": 6,
+                  "n_training_labels": 43,
+                  "n_unknown": 13,
+                  "p_defective": 0.5555555555555556
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 3,
+              "max_p_defective": 0.6666666666666666,
+              "max_p_pass": 0.8,
+              "min_p_defective": 0.2,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": false
+            },
+            {
+              "buckets": {
+                "any_fail": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 1,
+                  "n_unknown": 1,
+                  "p_defective": 0.3333333333333333
+                },
+                "explicit_defer": {
+                  "n_confirmed_defective": 1,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 2,
+                  "n_unknown": 1,
+                  "p_defective": 0.5
+                },
+                "pass_1": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                },
+                "pass_2": {
+                  "n_confirmed_defective": 24,
+                  "n_confirmed_pass": 7,
+                  "n_training_labels": 44,
+                  "n_unknown": 13,
+                  "p_defective": 0.5434782608695652
+                },
+                "system_fallback": {
+                  "n_confirmed_defective": 0,
+                  "n_confirmed_pass": 0,
+                  "n_training_labels": 0,
+                  "n_unknown": 0,
+                  "p_defective": 0.5
+                }
+              },
+              "fold": 4,
+              "max_p_defective": 0.5434782608695652,
+              "max_p_pass": 0.6666666666666667,
+              "min_p_defective": 0.3333333333333333,
+              "reaches_accept_threshold_0_125": false,
+              "reaches_reject_threshold_0_75": false
+            }
+          ],
+          "max_p_pass_across_folds": 0.8,
+          "mean_decision_loss_bounds": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "oracle_label": "oracle_v4",
+      "threshold_boundary_checks": {
+        "p_0.124": "accept",
+        "p_0.125_tie_accept_defer": "accept",
+        "p_0.126": "explicit_defer",
+        "p_0.749": "explicit_defer",
+        "p_0.750_tie_reject_defer": "reject",
+        "p_0.751": "reject"
+      }
+    }
+  },
+  "schema_version": "1.0",
+  "step": "T167-14"
+}

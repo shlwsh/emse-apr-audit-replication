@@ -1,0 +1,25 @@
+{
+  "baseline_git_head": "aa5b588fc21a10658c199d712f08e0506bb5926b",
+  "dependency_class_counts": {
+    "archived_sessions_and_cache_not_p0_run_execution": 281,
+    "direct_p0_execution_run": 12,
+    "dual_stage_oracle_logs_and_p0_cohort": 38,
+    "other_derived": 7,
+    "readonly_audit_of_archived_artifacts": 5,
+    "standalone_transport_probe_no_p0_run_dependency": 2
+  },
+  "generated_at": "2026-12-22T08:35:48Z",
+  "schema_fit_counts": {
+    "anchor_borrowed_cohort_run_id_schema_mismatch": 2,
+    "cohort_anchor_only": 7,
+    "derived_from_archived_artifacts_cohort_anchor_only": 5,
+    "derived_from_archived_logs_plus_cohort_anchor": 38,
+    "derived_from_archived_sessions_cohort_anchor_only": 281,
+    "fit_direct_run": 12
+  },
+  "schema_version": "1.0",
+  "source_sha256_all_verified": true,
+  "step": "T167-29",
+  "unverified_scope_note": "Schema result_record.schema.json requires >=1 RUN ID; 333/345 v8 consumed IDs carry the 3-bundle P0 cohort anchor rather than direct execution RUNs. Standalone transport probes (wire_hash_probe), archived session/cache analyses, and read-only audits MUST be described with their true source.path — never as outputs of P0 environment verification runs. No schema minItems is lowered and no synthetic RUN ID is fabricated.",
+  "v8_unique_consumed_ids": 345
+}

@@ -1,0 +1,48 @@
+{
+  "expressions.test_queryset_values.ValuesExpressionsTests.test_chained_values_with_expression": {
+    "category": "direct_reg",
+    "check_id": "expressions.test_queryset_values.ValuesExpressionsTests.test_chained_values_with_expression",
+    "exit_code": 1,
+    "outcome": "failed",
+    "stderr_tail": "f)\n  File \"/opt/miniconda3/envs/testbed/lib/python3.9/copy.py\", line 92, in copy\n    rv = reductor(4)\n  File \"/testbed/django/db/models/expressions.py\", line 173, in __reduce__\n    getattr(self, self.deconstruct()[0]),\nAttributeError: 'Col' object has no attribute 'django.db.models.expressions.Col'\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\n",
+    "wall_s": 8.422
+  },
+  "expressions.test_queryset_values.ValuesExpressionsTests.test_values_expression": {
+    "category": "direct_reg",
+    "check_id": "expressions.test_queryset_values.ValuesExpressionsTests.test_values_expression",
+    "exit_code": 1,
+    "outcome": "failed",
+    "stderr_tail": "f)\n  File \"/opt/miniconda3/envs/testbed/lib/python3.9/copy.py\", line 92, in copy\n    rv = reductor(4)\n  File \"/testbed/django/db/models/expressions.py\", line 173, in __reduce__\n    getattr(self, self.deconstruct()[0]),\nAttributeError: 'Col' object has no attribute 'django.db.models.expressions.Col'\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\n",
+    "wall_s": 3.214
+  },
+  "expressions.tests.BasicExpressionsTests.test_aggregate_rawsql_annotation": {
+    "category": "direct_reg",
+    "check_id": "expressions.tests.BasicExpressionsTests.test_aggregate_rawsql_annotation",
+    "exit_code": 1,
+    "outcome": "failed",
+    "patch_sha256": "55793ffa2b11e134dbc21fe8d8366c6c5030331b1e7c05dffe6bd9682c54e93d",
+    "stderr_tail": "f)\n  File \"/opt/miniconda3/envs/testbed/lib/python3.9/copy.py\", line 92, in copy\n    rv = reductor(4)\n  File \"/testbed/django/db/models/expressions.py\", line 173, in __reduce__\n    getattr(self, self.deconstruct()[0]),\nAttributeError: 'Col' object has no attribute 'django.db.models.expressions.Col'\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\n",
+    "wall_s": 9.101
+  },
+  "expressions.tests.BasicExpressionsTests.test_aggregate_subquery_annotation": {
+    "category": "direct_reg",
+    "check_id": "expressions.tests.BasicExpressionsTests.test_aggregate_subquery_annotation",
+    "exit_code": 1,
+    "outcome": "failed",
+    "stderr_tail": "f)\n  File \"/opt/miniconda3/envs/testbed/lib/python3.9/copy.py\", line 92, in copy\n    rv = reductor(4)\n  File \"/testbed/django/db/models/expressions.py\", line 173, in __reduce__\n    getattr(self, self.deconstruct()[0]),\nAttributeError: 'Col' object has no attribute 'django.db.models.expressions.Col'\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\n",
+    "wall_s": 8.939
+  },
+  "expressions.tests.BasicExpressionsTests.test_annotate_values_filter": {
+    "category": "direct_reg",
+    "check_id": "expressions.tests.BasicExpressionsTests.test_annotate_values_filter",
+    "exit_code": 1,
+    "outcome": "failed",
+    "stderr_tail": "f)\n  File \"/opt/miniconda3/envs/testbed/lib/python3.9/copy.py\", line 92, in copy\n    rv = reductor(4)\n  File \"/testbed/django/db/models/expressions.py\", line 173, in __reduce__\n    getattr(self, self.deconstruct()[0]),\nAttributeError: 'Col' object has no attribute 'django.db.models.expressions.Col'\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\n",
+    "wall_s": 3.382
+  }
+}

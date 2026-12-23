@@ -1,0 +1,38 @@
+{
+  "sympy/solvers/tests/test_diophantine.py::test_DN": {
+    "category": "direct_reg",
+    "check_id": "sympy/solvers/tests/test_diophantine.py::test_DN",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "es\nground types:       python \nnumpy:              None\nrandom seed:        10012873\nhash randomization: on (PYTHONHASHSEED=3048566457)\n\nsympy/solvers/tests/test_diophantine.py[1] .                                [OK]\n\n================== tests finished: 1 passed, in 5.18 seconds ===================\n",
+    "wall_s": 24.926
+  },
+  "sympy/solvers/tests/test_diophantine.py::test__can_do_sum_of_squares": {
+    "category": "direct_reg",
+    "check_id": "sympy/solvers/tests/test_diophantine.py::test__can_do_sum_of_squares",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "es\nground types:       python \nnumpy:              None\nrandom seed:        90443300\nhash randomization: on (PYTHONHASHSEED=1091576690)\n\nsympy/solvers/tests/test_diophantine.py[1] .                                [OK]\n\n================== tests finished: 1 passed, in 0.84 seconds ===================\n",
+    "wall_s": 19.975
+  },
+  "sympy/solvers/tests/test_diophantine.py::test_assumptions": {
+    "category": "direct_reg",
+    "check_id": "sympy/solvers/tests/test_diophantine.py::test_assumptions",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "yes\nground types:       python \nnumpy:              None\nrandom seed:        75900844\nhash randomization: on (PYTHONHASHSEED=314076412)\n\nsympy/solvers/tests/test_diophantine.py[1] .                                [OK]\n\n================== tests finished: 1 passed, in 1.41 seconds ===================\n",
+    "wall_s": 8.641
+  },
+  "sympy/solvers/tests/test_diophantine.py::test_diopcoverage": {
+    "category": "direct_reg",
+    "check_id": "sympy/solvers/tests/test_diophantine.py::test_diopcoverage",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "  yes\nground types:       python \nnumpy:              None\nrandom seed:        159209\nhash randomization: on (PYTHONHASHSEED=893878876)\n\nsympy/solvers/tests/test_diophantine.py[1] .                                [OK]\n\n================== tests finished: 1 passed, in 1.85 seconds ===================\n",
+    "wall_s": 9.113
+  }
+}

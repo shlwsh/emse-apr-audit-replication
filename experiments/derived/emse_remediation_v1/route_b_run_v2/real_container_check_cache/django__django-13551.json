@@ -1,0 +1,38 @@
+{
+  "auth_tests.test_password_reset_timeout_days.DeprecationTests.test_access": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_password_reset_timeout_days.DeprecationTests.test_access",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.010s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.725
+  },
+  "auth_tests.test_password_reset_timeout_days.DeprecationTests.test_access_warning": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_password_reset_timeout_days.DeprecationTests.test_access_warning",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.009s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.347
+  },
+  "auth_tests.test_tokens.TokenGeneratorTest.test_legacy_token_validation": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_tokens.TokenGeneratorTest.test_legacy_token_validation",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.011s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 4.173
+  },
+  "auth_tests.test_tokens.TokenGeneratorTest.test_make_token": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_tokens.TokenGeneratorTest.test_make_token",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.009s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.51
+  }
+}

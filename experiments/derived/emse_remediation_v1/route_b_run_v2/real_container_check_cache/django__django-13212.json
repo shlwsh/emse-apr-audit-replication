@@ -1,0 +1,66 @@
+{
+  "auth_tests.test_validators.CommonPasswordValidatorTest.test_validate": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_validators.CommonPasswordValidatorTest.test_validate",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.079s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.973
+  },
+  "auth_tests.test_validators.CommonPasswordValidatorTest.test_validate_custom_list": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_validators.CommonPasswordValidatorTest.test_validate_custom_list",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.005s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 1.626
+  },
+  "auth_tests.test_validators.MinimumLengthValidatorTest.test_validate": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_validators.MinimumLengthValidatorTest.test_validate",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.399
+  },
+  "auth_tests.test_validators.NumericPasswordValidatorTest.test_validate": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_validators.NumericPasswordValidatorTest.test_validate",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 1.966
+  },
+  "forms_tests.tests.test_validators.TestFieldWithValidators.test_all_errors_get_reported": {
+    "category": "direct_reg",
+    "check_id": "forms_tests.tests.test_validators.TestFieldWithValidators.test_all_errors_get_reported",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.007s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 1.801
+  },
+  "forms_tests.tests.test_validators.TestFieldWithValidators.test_field_validators_can_be_any_iterable": {
+    "category": "direct_reg",
+    "check_id": "forms_tests.tests.test_validators.TestFieldWithValidators.test_field_validators_can_be_any_iterable",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 1.718
+  },
+  "validation.test_validators.TestModelsWithValidators.test_custom_validator_passes_for_correct_value": {
+    "category": "direct_reg",
+    "check_id": "validation.test_validators.TestModelsWithValidators.test_custom_validator_passes_for_correct_value",
+    "exit_code": 0,
+    "outcome": "passed",
+    "patch_sha256": "195a7cf0cdacac967df2f94d7a4a76e2f837649c120b566ef07d112d819a1470",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 5.125
+  }
+}

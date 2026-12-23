@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Single-model historical check-cache binding exposure and exact integer DP outcome-flip sensitivity for $C_{\text{full}}$ vs.\ $C_{\text{neutral}}$ (\texttt{unknown\_as\_defective}; hypothetical stress test, not an error rate or probability).}
+\label{tab:cache_sensitivity}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Model & Exposed Valid Pairs & Unexposed (Tasks) & Exposed Action Changes & Single-Key Flip (T ; P) & Min Keys to Flip & Marginal DP Task Bounds \\
+\midrule
+Qwen4-Local & 171/174 & 3 ($n=1$) & 7/7 & 18/124 ; 18/124 & 1 & [-0.7270, +0.7787] \\
+DeepSeek-Flash & 78/87 & 9 ($n=4$) & 11/13 & 9/94 ; 24/94 & 1 & [-1.0678, +1.1260] \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\raggedright\footnotesize Notes: Across \CacheTotalEntries{} cache entries, \CacheDirectMatch{} are directly \texttt{patch\_sha256}-matched (0 conflicts) and \CacheUnconfirmed{} lack a patch digest (\CacheAffectedSessions{}/\TotalArchivedSessions{} sessions). Single-key flip denominators are valid-pair unconfirmed keys per model (\QwenTwoToTwoKeys{} Qwen4, \DsTwoToTwoKeys{} DeepSeek; max \QwenTwoToTwoMaxK{} per task single-model; cross-model union reaches \SharedTwoToTwoMaxK{} on \texttt{psf\_\_requests-2317}, \SharedTwoToTwoKeys{} total keys). Single-key flips reversing task sign include Qwen4 \texttt{django-13512} (\QwenPrimaryTaskLoss{}$\to$\ExQFlipTask{}) and DeepSeek \texttt{django-13568} (\DsPrimaryTaskLoss{}$\to$\ExDFlipTask{}). Each model's marginal bounds are computed separately and do not guarantee a shared cross-model witness.
+\end{table}

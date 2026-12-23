@@ -1,0 +1,47 @@
+{
+  "aggregation.tests.AggregateTestCase.test_add_implementation": {
+    "category": "cross_boundary",
+    "check_id": "aggregation.tests.AggregateTestCase.test_add_implementation",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.143s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 8.72
+  },
+  "aggregation.tests.AggregateTestCase.test_aggregate_alias": {
+    "category": "cross_boundary",
+    "check_id": "aggregation.tests.AggregateTestCase.test_aggregate_alias",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.104s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 4.393
+  },
+  "annotations.tests.NonAggregateAnnotationTestCase.test_empty_expression_annotation": {
+    "category": "cross_boundary",
+    "check_id": "annotations.tests.NonAggregateAnnotationTestCase.test_empty_expression_annotation",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.119s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 9.146
+  },
+  "annotations.tests.NonAggregateAnnotationTestCase.test_grouping_by_q_expression_annotation": {
+    "category": "cross_boundary",
+    "check_id": "annotations.tests.NonAggregateAnnotationTestCase.test_grouping_by_q_expression_annotation",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.109s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 4.626
+  },
+  "annotations.tests.NonAggregateAnnotationTestCase.test_q_expression_annotation_with_aggregation": {
+    "category": "cross_boundary",
+    "check_id": "annotations.tests.NonAggregateAnnotationTestCase.test_q_expression_annotation_with_aggregation",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.121s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 9.155
+  }
+}

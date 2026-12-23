@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Cross-arm versus within-arm check-selection drift decomposition across three distinct statistical units and denominator-guarded single-slot counterfactual audit ($C_{\text{full}}$ vs.\ $C_{\text{neutral}}$).}
+\label{tab:drift_cf}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+Model & Cross-Arm & Within-Arm & Set Diff (Pairs) & Excess Diff (Tasks $\ge$2 valid) & Harmful (P/O) & Actionable & Restore / Static Sub \\
+\midrule
+Qwen4-Local & 86/348 & 20/348 & 24.7\% (43/174) & +0.190 ($n=58$ tasks) & 4 / 4 & 0 & NA / NA \\
+DeepSeek-Flash & 44/120 & 39/120 & 41.4\% (36/87) & +0.065 ($n=28$ tasks) & 6 / 7 & 0 & NA / NA \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\raggedright\footnotesize Notes: P/O denote pessimistic (\texttt{unknown\_as\_defective}) and optimistic (\texttt{unknown\_as\_pass}) label codings. DeepSeek-Flash yields \DsDriftCombos{} complete repeat combinations across \DsDriftBlockTasks{} tasks (denominator \DsDriftDenom{}); Qwen4-Local yields \QwenDriftCombos{} combinations across \QwenDriftBlockTasks{} tasks (denominator \QwenDriftDenom{}). Set Diff denominator is valid primary pairs per model; Excess Diff denominator is tasks with $\ge 2$ complete repeats. Zero actionable flips yield \texttt{NA} for both single-slot recovery and static-priority substitute rates.
+\end{table}

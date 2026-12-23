@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-12-22T08:35:48Z",
+  "note": "Exact shared-assignment enumeration across ALL unconfirmed keys per task (NO truncation at k=4; psf__requests-2317 enumerates all 2^5=32 states under cross-model union).",
+  "schema_version": "1.0",
+  "scopes": {
+    "dsflash": {
+      "always_different_pairs": 0,
+      "max_k_per_task": 4,
+      "max_k_task": "astropy__astropy-14365",
+      "pointwise_possible_pairs": 21,
+      "scope": "dsflash",
+      "simultaneous_max_pairs": 20,
+      "special_regression_checks": {
+        "django__django-13401": {
+          "changed_keys": {
+            "invalid_models_tests.test_custom_fields.CustomFieldTest.test_none_column": "failed"
+          },
+          "k": 3,
+          "n_states_enumerated": 8,
+          "n_target_pairs": 2,
+          "pointwise_possible": 2,
+          "simultaneous_max": 1
+        },
+        "psf__requests-2317": {
+          "changed_keys": {
+            "test_requests.py::TestCaseInsensitiveDict::test_docstring_example": "failed"
+          },
+          "k": 3,
+          "n_states_enumerated": 8,
+          "n_target_pairs": 1,
+          "pointwise_possible": 1,
+          "simultaneous_max": 1
+        }
+      },
+      "sum_2_pow_k": 243,
+      "target_2to2_diff_set_pairs": 21,
+      "unconfirmed_keys_in_valid_pairs": 94
+    },
+    "qwen4": {
+      "always_different_pairs": 0,
+      "max_k_per_task": 4,
+      "max_k_task": "django__django-16082",
+      "pointwise_possible_pairs": 33,
+      "scope": "qwen4",
+      "simultaneous_max_pairs": 33,
+      "special_regression_checks": {
+        "psf__requests-2317": {
+          "changed_keys": {
+            "test_requests.py::TestCaseInsensitiveDict::test_equality": "failed"
+          },
+          "k": 3,
+          "n_states_enumerated": 8,
+          "n_target_pairs": 1,
+          "pointwise_possible": 1,
+          "simultaneous_max": 1
+        }
+      },
+      "sum_2_pow_k": 281,
+      "target_2to2_diff_set_pairs": 33,
+      "unconfirmed_keys_in_valid_pairs": 124
+    },
+    "shared_both_models": {
+      "always_different_pairs": 0,
+      "max_k_per_task": 5,
+      "max_k_task": "psf__requests-2317",
+      "pointwise_possible_pairs": 54,
+      "scope": "qwen4+dsflash",
+      "simultaneous_max_pairs": 53,
+      "special_regression_checks": {
+        "django__django-13401": {
+          "changed_keys": {
+            "invalid_models_tests.test_custom_fields.CustomFieldTest.test_none_column": "failed"
+          },
+          "k": 3,
+          "n_states_enumerated": 8,
+          "n_target_pairs": 2,
+          "pointwise_possible": 2,
+          "simultaneous_max": 1
+        },
+        "psf__requests-2317": {
+          "changed_keys": {
+            "test_requests.py::TestCaseInsensitiveDict::test_docstring_example": "failed",
+            "test_requests.py::TestCaseInsensitiveDict::test_equality": "failed"
+          },
+          "k": 5,
+          "n_states_enumerated": 32,
+          "n_target_pairs": 2,
+          "pointwise_possible": 2,
+          "simultaneous_max": 2
+        }
+      },
+      "sum_2_pow_k": 431,
+      "target_2to2_diff_set_pairs": 54,
+      "unconfirmed_keys_in_valid_pairs": 149
+    }
+  },
+  "step": "T167-31"
+}

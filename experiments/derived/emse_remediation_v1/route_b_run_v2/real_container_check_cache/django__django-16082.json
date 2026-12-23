@@ -1,0 +1,47 @@
+{
+  "expressions.test_queryset_values.ValuesExpressionsTests.test_chained_values_with_expression": {
+    "category": "direct_reg",
+    "check_id": "expressions.test_queryset_values.ValuesExpressionsTests.test_chained_values_with_expression",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.030s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 9.913
+  },
+  "expressions.test_queryset_values.ValuesExpressionsTests.test_values_expression": {
+    "category": "direct_reg",
+    "check_id": "expressions.test_queryset_values.ValuesExpressionsTests.test_values_expression",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.022s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.845
+  },
+  "expressions.tests.CombinableTests.test_and": {
+    "category": "direct_reg",
+    "check_id": "expressions.tests.CombinableTests.test_and",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.046
+  },
+  "expressions.tests.CombinableTests.test_negation": {
+    "category": "direct_reg",
+    "check_id": "expressions.tests.CombinableTests.test_negation",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.035
+  },
+  "expressions.tests.CombinableTests.test_or": {
+    "category": "direct_reg",
+    "check_id": "expressions.tests.CombinableTests.test_or",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.896
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "admin_docs.test_utils.TestUtils.test_description_output": {
+    "category": "direct_reg",
+    "check_id": "admin_docs.test_utils.TestUtils.test_description_output",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.212s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.528
+  },
+  "admin_docs.test_utils.TestUtils.test_initial_header_level": {
+    "category": "direct_reg",
+    "check_id": "admin_docs.test_utils.TestUtils.test_initial_header_level",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.190s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.13
+  },
+  "admin_docs.test_utils.TestUtils.test_parse_docstring": {
+    "category": "direct_reg",
+    "check_id": "admin_docs.test_utils.TestUtils.test_parse_docstring",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.010s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 1.908
+  },
+  "admin_docs.test_utils.TestUtils.test_parse_rst": {
+    "category": "direct_reg",
+    "check_id": "admin_docs.test_utils.TestUtils.test_parse_rst",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.226s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.034
+  }
+}

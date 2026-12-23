@@ -1,0 +1,211 @@
+{
+  "changed_tasks_intersection_count": 1,
+  "changed_tasks_intersection_ids": [
+    "django__django-13406"
+  ],
+  "changed_tasks_union_count": 11,
+  "changed_tasks_union_ids": [
+    "django__django-11532",
+    "django__django-13406",
+    "django__django-13410",
+    "django__django-13512",
+    "django__django-13807",
+    "django__django-14580",
+    "django__django-15973",
+    "django__django-16145",
+    "django__django-16454",
+    "django__django-16819",
+    "django__django-17087"
+  ],
+  "empty_catalog_ids": [
+    "psf__requests-1921",
+    "pydata__xarray-4075",
+    "pydata__xarray-4094"
+  ],
+  "exact_loss_components_pess": {
+    "dsflash": {
+      "n_pairs": 87,
+      "n_tasks": 43,
+      "pair_weighted_exact": "-1/174",
+      "pair_weighted_float": -0.005747126436781609,
+      "task_equal_weight_float": 0.04844961240310078,
+      "transition_components": {
+        "accept_to_explicit_defer__y1__state_confirmed_defective": 4,
+        "accept_to_explicit_defer__y1__state_unknown": 2,
+        "explicit_defer_to_accept__y0__state_confirmed_pass": 1,
+        "explicit_defer_to_accept__y1__state_confirmed_defective": 5,
+        "explicit_defer_to_accept__y1__state_unknown": 1
+      }
+    },
+    "qwen4": {
+      "n_pairs": 174,
+      "n_tasks": 58,
+      "pair_weighted_exact": "7/348",
+      "pair_weighted_float": 0.020114942528735632,
+      "task_equal_weight_float": 0.020114942528735632,
+      "transition_components": {
+        "accept_to_explicit_defer__y1__state_confirmed_defective": 3,
+        "explicit_defer_to_accept__y1__state_confirmed_defective": 4
+      }
+    }
+  },
+  "funnel_counts": {
+    "applicable_ok": 62,
+    "apply_failed": 34,
+    "attempted": 96,
+    "empty_catalog": 3,
+    "enrolled_58": 58,
+    "lt2_checks": 1
+  },
+  "generated_at": "2026-12-22T08:35:48Z",
+  "lt2_excluded_ids": [
+    "pydata__xarray-6721"
+  ],
+  "note_on_failed_records": "34 apply_failed task records lack per-row model fields; generator_model is read from natural_patches.json header and pool contract.",
+  "patch_generator_model": "qwen4:35b-a3b-q4_K_M",
+  "patch_generator_seed": 20261216,
+  "repo_breakdown": {
+    "dsflash": {
+      "by_repo": {
+        "astropy/astropy": {
+          "action_changes": 0,
+          "changed_task_count": 0,
+          "changed_task_ids": [],
+          "effective_tasks": 2,
+          "incomparable_invalid_pairs": 1,
+          "planned_pairs": 6,
+          "valid_pairs": 5
+        },
+        "django/django": {
+          "action_changes": 13,
+          "changed_task_count": 9,
+          "changed_task_ids": [
+            "django__django-11532",
+            "django__django-13406",
+            "django__django-13410",
+            "django__django-13807",
+            "django__django-14580",
+            "django__django-15973",
+            "django__django-16145",
+            "django__django-16819",
+            "django__django-17087"
+          ],
+          "effective_tasks": 35,
+          "incomparable_invalid_pairs": 75,
+          "planned_pairs": 147,
+          "valid_pairs": 72
+        },
+        "psf/requests": {
+          "action_changes": 0,
+          "changed_task_count": 0,
+          "changed_task_ids": [],
+          "effective_tasks": 1,
+          "incomparable_invalid_pairs": 5,
+          "planned_pairs": 6,
+          "valid_pairs": 1
+        },
+        "pydata/xarray": {
+          "action_changes": 0,
+          "changed_task_count": 0,
+          "changed_task_ids": [],
+          "effective_tasks": 1,
+          "incomparable_invalid_pairs": 0,
+          "planned_pairs": 3,
+          "valid_pairs": 3
+        },
+        "scikit-learn/scikit-learn": {
+          "action_changes": 0,
+          "changed_task_count": 0,
+          "changed_task_ids": [],
+          "effective_tasks": 1,
+          "incomparable_invalid_pairs": 2,
+          "planned_pairs": 3,
+          "valid_pairs": 1
+        },
+        "sympy/sympy": {
+          "action_changes": 0,
+          "changed_task_count": 0,
+          "changed_task_ids": [],
+          "effective_tasks": 3,
+          "incomparable_invalid_pairs": 4,
+          "planned_pairs": 9,
+          "valid_pairs": 5
+        }
+      },
+      "django_action_changes": 13,
+      "django_changed_tasks": 9,
+      "django_valid_pairs": 72,
+      "other_repos_action_changes": 0,
+      "other_repos_valid_pairs": 15
+    },
+    "qwen4": {
+      "by_repo": {
+        "astropy/astropy": {
+          "action_changes": 0,
+          "changed_task_count": 0,
+          "changed_task_ids": [],
+          "effective_tasks": 2,
+          "incomparable_invalid_pairs": 0,
+          "planned_pairs": 6,
+          "valid_pairs": 6
+        },
+        "django/django": {
+          "action_changes": 7,
+          "changed_task_count": 3,
+          "changed_task_ids": [
+            "django__django-13406",
+            "django__django-13512",
+            "django__django-16454"
+          ],
+          "effective_tasks": 49,
+          "incomparable_invalid_pairs": 0,
+          "planned_pairs": 147,
+          "valid_pairs": 147
+        },
+        "psf/requests": {
+          "action_changes": 0,
+          "changed_task_count": 0,
+          "changed_task_ids": [],
+          "effective_tasks": 2,
+          "incomparable_invalid_pairs": 0,
+          "planned_pairs": 6,
+          "valid_pairs": 6
+        },
+        "pydata/xarray": {
+          "action_changes": 0,
+          "changed_task_count": 0,
+          "changed_task_ids": [],
+          "effective_tasks": 1,
+          "incomparable_invalid_pairs": 0,
+          "planned_pairs": 3,
+          "valid_pairs": 3
+        },
+        "scikit-learn/scikit-learn": {
+          "action_changes": 0,
+          "changed_task_count": 0,
+          "changed_task_ids": [],
+          "effective_tasks": 1,
+          "incomparable_invalid_pairs": 0,
+          "planned_pairs": 3,
+          "valid_pairs": 3
+        },
+        "sympy/sympy": {
+          "action_changes": 0,
+          "changed_task_count": 0,
+          "changed_task_ids": [],
+          "effective_tasks": 3,
+          "incomparable_invalid_pairs": 0,
+          "planned_pairs": 9,
+          "valid_pairs": 9
+        }
+      },
+      "django_action_changes": 7,
+      "django_changed_tasks": 3,
+      "django_valid_pairs": 147,
+      "other_repos_action_changes": 0,
+      "other_repos_valid_pairs": 27
+    }
+  },
+  "schema_version": "1.0",
+  "step": "T167-30"
+}

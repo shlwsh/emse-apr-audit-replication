@@ -1,0 +1,38 @@
+{
+  "sympy/ntheory/tests/test_factor_.py::test_antidivisor_count": {
+    "category": "direct_reg",
+    "check_id": "sympy/ntheory/tests/test_factor_.py::test_antidivisor_count",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "  yes\nground types:       python \nnumpy:              None\nrandom seed:        13748111\nhash randomization: on (PYTHONHASHSEED=1306712)\n\nsympy/ntheory/tests/test_factor_.py[1] .                                    [OK]\n\n================== tests finished: 1 passed, in 0.55 seconds ===================\n",
+    "wall_s": 20.371
+  },
+  "sympy/ntheory/tests/test_factor_.py::test_antidivisors": {
+    "category": "direct_reg",
+    "check_id": "sympy/ntheory/tests/test_factor_.py::test_antidivisors",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "es\nground types:       python \nnumpy:              None\nrandom seed:        75929368\nhash randomization: on (PYTHONHASHSEED=2433620892)\n\nsympy/ntheory/tests/test_factor_.py[1] .                                    [OK]\n\n================== tests finished: 1 passed, in 0.53 seconds ===================\n",
+    "wall_s": 7.82
+  },
+  "sympy/ntheory/tests/test_factor_.py::test_multiplicity": {
+    "category": "direct_reg",
+    "check_id": "sympy/ntheory/tests/test_factor_.py::test_multiplicity",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "yes\nground types:       python \nnumpy:              None\nrandom seed:        23454932\nhash randomization: on (PYTHONHASHSEED=809762591)\n\nsympy/ntheory/tests/test_factor_.py[2] ..                                   [OK]\n\n================== tests finished: 2 passed, in 1.19 seconds ===================\n",
+    "wall_s": 21.104
+  },
+  "sympy/ntheory/tests/test_factor_.py::test_multiplicity_in_factorial": {
+    "category": "direct_reg",
+    "check_id": "sympy/ntheory/tests/test_factor_.py::test_multiplicity_in_factorial",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "es\nground types:       python \nnumpy:              None\nrandom seed:        28467651\nhash randomization: on (PYTHONHASHSEED=3925813076)\n\nsympy/ntheory/tests/test_factor_.py[1] .                                    [OK]\n\n================== tests finished: 1 passed, in 0.55 seconds ===================\n",
+    "wall_s": 7.79
+  }
+}

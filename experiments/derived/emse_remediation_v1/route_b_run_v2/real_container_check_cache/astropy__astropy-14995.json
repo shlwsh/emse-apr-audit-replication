@@ -1,0 +1,48 @@
+{
+  "astropy/nddata/mixins/tests/test_ndarithmetic.py::test_arithmetics_data[data10-data20]": {
+    "category": "direct_reg",
+    "check_id": "astropy/nddata/mixins/tests/test_ndarithmetic.py::test_arithmetics_data[data10-data20]",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "<frozen importlib._bootstrap>:228: RuntimeWarning: numpy.ndarray size changed, may indicate binary incompatibility. Expected 80 from C header, got 96 from PyObject\n",
+    "stdout_tail": "Internet access disabled\n.                                                                        [100%]\n1 passed in 3.61s\n",
+    "wall_s": 21.746
+  },
+  "astropy/nddata/mixins/tests/test_ndarithmetic.py::test_arithmetics_data[data11-data21]": {
+    "category": "direct_reg",
+    "check_id": "astropy/nddata/mixins/tests/test_ndarithmetic.py::test_arithmetics_data[data11-data21]",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "<frozen importlib._bootstrap>:228: RuntimeWarning: numpy.ndarray size changed, may indicate binary incompatibility. Expected 80 from C header, got 96 from PyObject\n",
+    "stdout_tail": "Internet access disabled\n.                                                                        [100%]\n1 passed in 3.67s\n",
+    "wall_s": 22.093
+  },
+  "astropy/nddata/mixins/tests/test_ndarithmetic.py::test_arithmetics_data[data12-data22]": {
+    "category": "direct_reg",
+    "check_id": "astropy/nddata/mixins/tests/test_ndarithmetic.py::test_arithmetics_data[data12-data22]",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "<frozen importlib._bootstrap>:228: RuntimeWarning: numpy.ndarray size changed, may indicate binary incompatibility. Expected 80 from C header, got 96 from PyObject\n",
+    "stdout_tail": "Internet access disabled\n.                                                                        [100%]\n1 passed in 3.60s\n",
+    "wall_s": 21.331
+  },
+  "astropy/nddata/mixins/tests/test_ndarithmetic.py::test_arithmetics_data[data13-data23]": {
+    "category": "direct_reg",
+    "check_id": "astropy/nddata/mixins/tests/test_ndarithmetic.py::test_arithmetics_data[data13-data23]",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "<frozen importlib._bootstrap>:228: RuntimeWarning: numpy.ndarray size changed, may indicate binary incompatibility. Expected 80 from C header, got 96 from PyObject\n",
+    "stdout_tail": "Internet access disabled\n.                                                                        [100%]\n1 passed in 1.15s\n",
+    "wall_s": 9.242
+  },
+  "astropy/nddata/mixins/tests/test_ndarithmetic.py::test_arithmetics_data[data14-data24]": {
+    "category": "direct_reg",
+    "check_id": "astropy/nddata/mixins/tests/test_ndarithmetic.py::test_arithmetics_data[data14-data24]",
+    "exit_code": 0,
+    "outcome": "passed",
+    "patch_sha256": "5037ac99dad903533a0c27d3e50dba97d910c09474270accd3d4db93e760467a",
+    "stderr_tail": "<frozen importlib._bootstrap>:228: RuntimeWarning: numpy.ndarray size changed, may indicate binary incompatibility. Expected 80 from C header, got 96 from PyObject\n",
+    "stdout_tail": "Internet access disabled\n.                                                                        [100%]\n1 passed in 5.38s\n",
+    "wall_s": 28.523
+  }
+}

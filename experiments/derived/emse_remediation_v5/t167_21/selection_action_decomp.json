@@ -1,0 +1,277 @@
+{
+  "generated_at": "2026-12-22T06:19:25Z",
+  "models": {
+    "dsflash": {
+      "counterfactual_funnel_pess": {
+        "harmful_accept_two_distinct": 6,
+        "harmful_and_right_accept": 6,
+        "harmful_flips_pess": 6,
+        "valid_pairs": 87
+      },
+      "equal_budget_2to2_cache_reachability": {
+        "possibly_different": 21
+      },
+      "p4_endpoints_and_buckets": {
+        "confirmed_only": {
+          "eval_n": 37,
+          "fixed_action_eval_unk_defective": 0.5540540540540541,
+          "fixed_action_eval_unk_pass": 0.5540540540540541,
+          "loss_bounds_lower_upper": [
+            0.5540540540540541,
+            0.5540540540540541
+          ],
+          "max_p_pass_all_training_buckets": 0.6666666666666667,
+          "max_p_pass_populated_heldout_nonfallback_buckets": 0.6666666666666667
+        },
+        "unknown_as_defective": {
+          "eval_n": 58,
+          "fixed_action_eval_unk_defective": 0.43103448275862066,
+          "fixed_action_eval_unk_pass": 0.7758620689655172,
+          "loss_bounds_lower_upper": [
+            0.43103448275862066,
+            0.7758620689655172
+          ],
+          "max_p_pass_all_training_buckets": 0.6666666666666667,
+          "max_p_pass_populated_heldout_nonfallback_buckets": 0.6666666666666667
+        },
+        "unknown_as_pass": {
+          "eval_n": 58,
+          "fixed_action_eval_unk_defective": 0.49137931034482757,
+          "fixed_action_eval_unk_pass": 0.49137931034482757,
+          "loss_bounds_lower_upper": [
+            0.49137931034482757,
+            0.49137931034482757
+          ],
+          "max_p_pass_all_training_buckets": 0.6666666666666667,
+          "max_p_pass_populated_heldout_nonfallback_buckets": 0.6666666666666667
+        }
+      },
+      "strata": {
+        "any_invalid": {
+          "action_changes": 0,
+          "action_matrix": {
+            "accept->system_fallback_defer": 22,
+            "explicit_defer->system_fallback_defer": 6,
+            "reject->system_fallback_defer": 4,
+            "system_fallback_defer->accept": 24,
+            "system_fallback_defer->explicit_defer": 4,
+            "system_fallback_defer->reject": 2,
+            "system_fallback_defer->system_fallback_defer": 25
+          },
+          "additive_pair_dl_pess": 0.0,
+          "additive_task_dl_pess": 0.0,
+          "exposed_pairs": 0,
+          "n_pairs": 87,
+          "n_unique_tasks": 42
+        },
+        "both_empty": {
+          "action_changes": 0,
+          "action_matrix": {
+            "explicit_defer->explicit_defer": 7
+          },
+          "additive_pair_dl_pess": 0.0,
+          "additive_task_dl_pess": 0.0,
+          "exposed_pairs": 0,
+          "n_pairs": 7,
+          "n_unique_tasks": 4
+        },
+        "diff_count_2_to_1": {
+          "action_changes": 0,
+          "action_matrix": {
+            "accept->accept": 2
+          },
+          "additive_pair_dl_pess": 0.0,
+          "additive_task_dl_pess": 0.0,
+          "exposed_pairs": 2,
+          "n_pairs": 2,
+          "n_unique_tasks": 2
+        },
+        "one_empty_0_to_2": {
+          "action_changes": 7,
+          "action_matrix": {
+            "explicit_defer->accept": 7
+          },
+          "additive_pair_dl_pess": 0.23563218390804597,
+          "additive_task_dl_pess": 0.2926356589147287,
+          "exposed_pairs": 6,
+          "n_pairs": 7,
+          "n_unique_tasks": 6
+        },
+        "one_empty_2_to_0": {
+          "action_changes": 6,
+          "action_matrix": {
+            "accept->explicit_defer": 6
+          },
+          "additive_pair_dl_pess": -0.2413793103448276,
+          "additive_task_dl_pess": -0.2441860465116279,
+          "exposed_pairs": 5,
+          "n_pairs": 6,
+          "n_unique_tasks": 4
+        },
+        "same_count_diff_set_2_to_2": {
+          "action_changes": 0,
+          "action_matrix": {
+            "accept->accept": 21
+          },
+          "additive_pair_dl_pess": 0.0,
+          "additive_task_dl_pess": 0.0,
+          "exposed_pairs": 21,
+          "n_pairs": 21,
+          "n_unique_tasks": 14
+        },
+        "same_set_identical": {
+          "action_changes": 0,
+          "action_matrix": {
+            "accept->accept": 36,
+            "reject->reject": 1
+          },
+          "additive_pair_dl_pess": 0.0,
+          "additive_task_dl_pess": 0.0,
+          "exposed_pairs": 37,
+          "n_pairs": 37,
+          "n_unique_tasks": 20
+        },
+        "same_set_order_diff": {
+          "action_changes": 0,
+          "action_matrix": {
+            "accept->accept": 7
+          },
+          "additive_pair_dl_pess": 0.0,
+          "additive_task_dl_pess": 0.0,
+          "exposed_pairs": 7,
+          "n_pairs": 7,
+          "n_unique_tasks": 6
+        }
+      }
+    },
+    "qwen4": {
+      "counterfactual_funnel_pess": {
+        "harmful_accept_two_distinct": 4,
+        "harmful_and_right_accept": 4,
+        "harmful_flips_pess": 4,
+        "valid_pairs": 174
+      },
+      "equal_budget_2to2_cache_reachability": {
+        "possibly_different": 33
+      },
+      "p4_endpoints_and_buckets": {
+        "confirmed_only": {
+          "eval_n": 37,
+          "fixed_action_eval_unk_defective": 0.3918918918918919,
+          "fixed_action_eval_unk_pass": 0.3918918918918919,
+          "loss_bounds_lower_upper": [
+            0.3918918918918919,
+            0.3918918918918919
+          ],
+          "max_p_pass_all_training_buckets": 0.5,
+          "max_p_pass_populated_heldout_nonfallback_buckets": 0.5
+        },
+        "unknown_as_defective": {
+          "eval_n": 58,
+          "fixed_action_eval_unk_defective": 0.27586206896551724,
+          "fixed_action_eval_unk_pass": 0.896551724137931,
+          "loss_bounds_lower_upper": [
+            0.27586206896551724,
+            0.896551724137931
+          ],
+          "max_p_pass_all_training_buckets": 0.5,
+          "max_p_pass_populated_heldout_nonfallback_buckets": 0.33333333333333337
+        },
+        "unknown_as_pass": {
+          "eval_n": 58,
+          "fixed_action_eval_unk_defective": 0.5,
+          "fixed_action_eval_unk_pass": 0.5,
+          "loss_bounds_lower_upper": [
+            0.5,
+            0.5
+          ],
+          "max_p_pass_all_training_buckets": 0.8,
+          "max_p_pass_populated_heldout_nonfallback_buckets": 0.75
+        }
+      },
+      "strata": {
+        "both_empty": {
+          "action_changes": 0,
+          "action_matrix": {
+            "explicit_defer->explicit_defer": 3
+          },
+          "additive_pair_dl_pess": 0.0,
+          "additive_task_dl_pess": 0.0,
+          "exposed_pairs": 0,
+          "n_pairs": 3,
+          "n_unique_tasks": 1
+        },
+        "diff_count_1_to_2": {
+          "action_changes": 0,
+          "action_matrix": {
+            "accept->accept": 3
+          },
+          "additive_pair_dl_pess": 0.0,
+          "additive_task_dl_pess": 0.0,
+          "exposed_pairs": 3,
+          "n_pairs": 3,
+          "n_unique_tasks": 1
+        },
+        "one_empty_0_to_2": {
+          "action_changes": 4,
+          "action_matrix": {
+            "explicit_defer->accept": 4
+          },
+          "additive_pair_dl_pess": 0.08045977011494253,
+          "additive_task_dl_pess": 0.08045977011494253,
+          "exposed_pairs": 4,
+          "n_pairs": 4,
+          "n_unique_tasks": 2
+        },
+        "one_empty_2_to_0": {
+          "action_changes": 3,
+          "action_matrix": {
+            "accept->explicit_defer": 3
+          },
+          "additive_pair_dl_pess": -0.0603448275862069,
+          "additive_task_dl_pess": -0.0603448275862069,
+          "exposed_pairs": 3,
+          "n_pairs": 3,
+          "n_unique_tasks": 1
+        },
+        "same_count_diff_set_2_to_2": {
+          "action_changes": 0,
+          "action_matrix": {
+            "accept->accept": 30,
+            "reject->reject": 3
+          },
+          "additive_pair_dl_pess": 0.0,
+          "additive_task_dl_pess": 0.0,
+          "exposed_pairs": 33,
+          "n_pairs": 33,
+          "n_unique_tasks": 15
+        },
+        "same_set_identical": {
+          "action_changes": 0,
+          "action_matrix": {
+            "accept->accept": 119,
+            "reject->reject": 6
+          },
+          "additive_pair_dl_pess": 0.0,
+          "additive_task_dl_pess": 0.0,
+          "exposed_pairs": 125,
+          "n_pairs": 125,
+          "n_unique_tasks": 44
+        },
+        "same_set_order_diff": {
+          "action_changes": 0,
+          "action_matrix": {
+            "accept->accept": 3
+          },
+          "additive_pair_dl_pess": 0.0,
+          "additive_task_dl_pess": 0.0,
+          "exposed_pairs": 3,
+          "n_pairs": 3,
+          "n_unique_tasks": 1
+        }
+      }
+    }
+  },
+  "schema_version": "1.0",
+  "step": "T167-21"
+}

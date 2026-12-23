@@ -1,0 +1,47 @@
+{
+  "backends.base.test_schema.SchemaEditorTests.test_effective_default_callable": {
+    "category": "direct_reg",
+    "check_id": "backends.base.test_schema.SchemaEditorTests.test_effective_default_callable",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 8.284
+  },
+  "backends.mysql.test_schema.SchemaEditorTests.test_quote_value": {
+    "category": "direct_reg",
+    "check_id": "backends.mysql.test_schema.SchemaEditorTests.test_quote_value",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\ns\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK (skipped=1)\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 9.888
+  },
+  "schema.test_logging.SchemaLoggerTests.test_extra_args": {
+    "category": "direct_reg",
+    "check_id": "schema.test_logging.SchemaLoggerTests.test_extra_args",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.010s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 9.481
+  },
+  "schema.tests.SchemaTests.test_add_field": {
+    "category": "direct_reg",
+    "check_id": "schema.tests.SchemaTests.test_add_field",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.188s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 4.001
+  },
+  "schema.tests.SchemaTests.test_add_field_db_collation": {
+    "category": "direct_reg",
+    "check_id": "schema.tests.SchemaTests.test_add_field_db_collation",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.161s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.582
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "forms_tests.tests.test_formsets.FormsFormsetTestCase.test_form_kwargs_formset_dynamic": {
+    "category": "direct_reg",
+    "check_id": "forms_tests.tests.test_formsets.FormsFormsetTestCase.test_form_kwargs_formset_dynamic",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 7.008
+  },
+  "forms_tests.tests.test_formsets.FormsFormsetTestCase.test_formset_iteration": {
+    "category": "direct_reg",
+    "check_id": "forms_tests.tests.test_formsets.FormsFormsetTestCase.test_formset_iteration",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.080s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.016
+  },
+  "forms_tests.tests.test_formsets.FormsFormsetTestCase.test_non_form_errors_run_full_clean": {
+    "category": "direct_reg",
+    "check_id": "forms_tests.tests.test_formsets.FormsFormsetTestCase.test_non_form_errors_run_full_clean",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.005s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.981
+  },
+  "forms_tests.tests.test_formsets.TestEmptyFormSet.test_empty_formset_is_valid": {
+    "category": "direct_reg",
+    "check_id": "forms_tests.tests.test_formsets.TestEmptyFormSet.test_empty_formset_is_valid",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.007s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.965
+  }
+}

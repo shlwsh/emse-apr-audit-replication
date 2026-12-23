@@ -1,0 +1,48 @@
+{
+  "backends.base.test_base.DatabaseWrapperTests.test_initialization_class_attributes": {
+    "category": "direct_reg",
+    "check_id": "backends.base.test_base.DatabaseWrapperTests.test_initialization_class_attributes",
+    "exit_code": 1,
+    "outcome": "failed",
+    "stderr_tail": " File \"/testbed/django/core/management/__init__.py\", line 16, in <module>\n    from django.core.management.base import (\n  File \"/testbed/django/core/management/base.py\", line 11, in <module>\n    from django.utils.stdout import StdoutWrapper\nModuleNotFoundError: No module named 'django.utils.stdout'\n",
+    "stdout_tail": "",
+    "wall_s": 1.772
+  },
+  "backends.base.test_base.DatabaseWrapperTests.test_initialization_display_name": {
+    "category": "direct_reg",
+    "check_id": "backends.base.test_base.DatabaseWrapperTests.test_initialization_display_name",
+    "exit_code": 1,
+    "outcome": "failed",
+    "stderr_tail": " File \"/testbed/django/core/management/__init__.py\", line 16, in <module>\n    from django.core.management.base import (\n  File \"/testbed/django/core/management/base.py\", line 11, in <module>\n    from django.utils.stdout import StdoutWrapper\nModuleNotFoundError: No module named 'django.utils.stdout'\n",
+    "stdout_tail": "",
+    "wall_s": 0.963
+  },
+  "backends.base.test_base.ExecuteWrapperTests.test_database_queried": {
+    "category": "direct_reg",
+    "check_id": "backends.base.test_base.ExecuteWrapperTests.test_database_queried",
+    "exit_code": 1,
+    "outcome": "failed",
+    "stderr_tail": " File \"/testbed/django/core/management/__init__.py\", line 16, in <module>\n    from django.core.management.base import (\n  File \"/testbed/django/core/management/base.py\", line 11, in <module>\n    from django.utils.stdout import StdoutWrapper\nModuleNotFoundError: No module named 'django.utils.stdout'\n",
+    "stdout_tail": "",
+    "wall_s": 1.995
+  },
+  "backends.base.test_base.ExecuteWrapperTests.test_nested_wrapper_invoked": {
+    "category": "direct_reg",
+    "check_id": "backends.base.test_base.ExecuteWrapperTests.test_nested_wrapper_invoked",
+    "exit_code": 1,
+    "outcome": "failed",
+    "patch_sha256": "07ebe59a21bd7b5e70873dc1fec6af0c8f9d747f1fafd0b5f167893b1e91e722",
+    "stderr_tail": " File \"/testbed/django/core/management/__init__.py\", line 16, in <module>\n    from django.core.management.base import (\n  File \"/testbed/django/core/management/base.py\", line 11, in <module>\n    from django.utils.stdout import StdoutWrapper\nModuleNotFoundError: No module named 'django.utils.stdout'\n",
+    "stdout_tail": "",
+    "wall_s": 3.362
+  },
+  "backends.base.test_base.ExecuteWrapperTests.test_outer_wrapper_blocks": {
+    "category": "direct_reg",
+    "check_id": "backends.base.test_base.ExecuteWrapperTests.test_outer_wrapper_blocks",
+    "exit_code": 1,
+    "outcome": "failed",
+    "stderr_tail": " File \"/testbed/django/core/management/__init__.py\", line 16, in <module>\n    from django.core.management.base import (\n  File \"/testbed/django/core/management/base.py\", line 11, in <module>\n    from django.utils.stdout import StdoutWrapper\nModuleNotFoundError: No module named 'django.utils.stdout'\n",
+    "stdout_tail": "",
+    "wall_s": 1.105
+  }
+}

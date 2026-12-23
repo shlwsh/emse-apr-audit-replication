@@ -1,0 +1,47 @@
+{
+  "sympy/matrices/expressions/tests/test_indexing.py::test_Identity_index": {
+    "category": "direct_reg",
+    "check_id": "sympy/matrices/expressions/tests/test_indexing.py::test_Identity_index",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": " will stop working\n  class OrderedSet(collections.MutableSet):\n/testbed/sympy/plotting/plot.py:28: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n  from collections import Callable\n",
+    "stdout_tail": "yes\nground types:       python \nnumpy:              None\nrandom seed:        77759231\nhash randomization: on (PYTHONHASHSEED=863117435)\n\nsympy/matrices/expressions/tests/test_indexing.py[1] .                      [OK]\n\n================== tests finished: 1 passed, in 0.23 seconds ===================\n",
+    "wall_s": 16.95
+  },
+  "sympy/matrices/expressions/tests/test_indexing.py::test_add_index": {
+    "category": "direct_reg",
+    "check_id": "sympy/matrices/expressions/tests/test_indexing.py::test_add_index",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": " will stop working\n  class OrderedSet(collections.MutableSet):\n/testbed/sympy/plotting/plot.py:28: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n  from collections import Callable\n",
+    "stdout_tail": " yes\nground types:       python \nnumpy:              None\nrandom seed:        57577172\nhash randomization: on (PYTHONHASHSEED=69353302)\n\nsympy/matrices/expressions/tests/test_indexing.py[1] .                      [OK]\n\n================== tests finished: 1 passed, in 0.24 seconds ===================\n",
+    "wall_s": 6.147
+  },
+  "sympy/matrices/tests/test_commonmatrix.py::test__MinimalMatrix": {
+    "category": "direct_reg",
+    "check_id": "sympy/matrices/tests/test_commonmatrix.py::test__MinimalMatrix",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": " will stop working\n  class OrderedSet(collections.MutableSet):\n/testbed/sympy/plotting/plot.py:28: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n  from collections import Callable\n",
+    "stdout_tail": " yes\nground types:       python \nnumpy:              None\nrandom seed:        414830\nhash randomization: on (PYTHONHASHSEED=3012885059)\n\nsympy/matrices/tests/test_commonmatrix.py[1] .                              [OK]\n\n================== tests finished: 1 passed, in 1.06 seconds ===================\n",
+    "wall_s": 17.898
+  },
+  "sympy/matrices/tests/test_commonmatrix.py::test_abs": {
+    "category": "direct_reg",
+    "check_id": "sympy/matrices/tests/test_commonmatrix.py::test_abs",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": " will stop working\n  class OrderedSet(collections.MutableSet):\n/testbed/sympy/plotting/plot.py:28: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n  from collections import Callable\n",
+    "stdout_tail": "es\nground types:       python \nnumpy:              None\nrandom seed:        43128394\nhash randomization: on (PYTHONHASHSEED=2149088170)\n\nsympy/matrices/tests/test_commonmatrix.py[1] .                              [OK]\n\n================== tests finished: 1 passed, in 1.06 seconds ===================\n",
+    "wall_s": 7.171
+  },
+  "sympy/matrices/tests/test_commonmatrix.py::test_add": {
+    "category": "direct_reg",
+    "check_id": "sympy/matrices/tests/test_commonmatrix.py::test_add",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": " will stop working\n  class OrderedSet(collections.MutableSet):\n/testbed/sympy/plotting/plot.py:28: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working\n  from collections import Callable\n",
+    "stdout_tail": "es\nground types:       python \nnumpy:              None\nrandom seed:        61115693\nhash randomization: on (PYTHONHASHSEED=4291185869)\n\nsympy/matrices/tests/test_commonmatrix.py[1] .                              [OK]\n\n================== tests finished: 1 passed, in 1.05 seconds ===================\n",
+    "wall_s": 7.145
+  }
+}

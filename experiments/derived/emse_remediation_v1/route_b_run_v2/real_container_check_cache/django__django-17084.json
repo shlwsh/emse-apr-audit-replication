@@ -1,0 +1,47 @@
+{
+  "proxy_models.tests.ProxyModelAdminTests.test_cascade_delete_proxy_model_admin_warning": {
+    "category": "direct_reg",
+    "check_id": "proxy_models.tests.ProxyModelAdminTests.test_cascade_delete_proxy_model_admin_warning",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.083s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 10.127
+  },
+  "proxy_models.tests.ProxyModelAdminTests.test_delete_str_in_model_admin": {
+    "category": "direct_reg",
+    "check_id": "proxy_models.tests.ProxyModelAdminTests.test_delete_str_in_model_admin",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.431s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 4.315
+  },
+  "queries.test_iterator.QuerySetIteratorTests.test_default_iterator_chunk_size": {
+    "category": "cross_boundary",
+    "check_id": "queries.test_iterator.QuerySetIteratorTests.test_default_iterator_chunk_size",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.018s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (1 silenced).\n",
+    "wall_s": 12.578
+  },
+  "queries.test_iterator.QuerySetIteratorTests.test_iterator_chunk_size": {
+    "category": "cross_boundary",
+    "check_id": "queries.test_iterator.QuerySetIteratorTests.test_iterator_chunk_size",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.018s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (1 silenced).\n",
+    "wall_s": 12.56
+  },
+  "queries.test_sqlcompiler.SQLCompilerTest.test_repr": {
+    "category": "direct_reg",
+    "check_id": "queries.test_sqlcompiler.SQLCompilerTest.test_repr",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.006s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (1 silenced).\n",
+    "wall_s": 3.864
+  }
+}

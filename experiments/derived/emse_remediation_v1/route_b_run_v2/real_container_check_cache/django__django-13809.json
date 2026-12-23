@@ -1,0 +1,38 @@
+{
+  "auth_tests.test_management.ChangepasswordManagementCommandTestCase.test_get_pass": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_management.ChangepasswordManagementCommandTestCase.test_get_pass",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.047s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 9.541
+  },
+  "auth_tests.test_management.ChangepasswordManagementCommandTestCase.test_get_pass_no_input": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_management.ChangepasswordManagementCommandTestCase.test_get_pass_no_input",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.037s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 5.213
+  },
+  "user_commands.tests.CommandRunTests.test_disallowed_abbreviated_options": {
+    "category": "direct_reg",
+    "check_id": "user_commands.tests.CommandRunTests.test_disallowed_abbreviated_options",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 2.437s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 10.145
+  },
+  "user_commands.tests.CommandTests.test_requires_system_checks_invalid": {
+    "category": "direct_reg",
+    "check_id": "user_commands.tests.CommandTests.test_requires_system_checks_invalid",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.008s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.455
+  }
+}

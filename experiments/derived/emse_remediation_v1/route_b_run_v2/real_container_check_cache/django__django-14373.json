@@ -1,0 +1,58 @@
+{
+  "forms_tests.tests.test_input_formats.CustomDateInputFormatsTests.test_dateField": {
+    "category": "cross_boundary",
+    "check_id": "forms_tests.tests.test_input_formats.CustomDateInputFormatsTests.test_dateField",
+    "exit_code": 0,
+    "outcome": "passed",
+    "patch_sha256": "5a737735388c881a0ef1a32e998251d888681fb14b6b629eb18d458db3abdadc",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.023s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 tests.\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 9.269
+  },
+  "utils_tests.test_dateformat.DateFormatTests.test_am_pm": {
+    "category": "direct_reg",
+    "check_id": "utils_tests.test_dateformat.DateFormatTests.test_am_pm",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.109s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 tests.\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 6.802
+  },
+  "utils_tests.test_dateformat.DateFormatTests.test_date": {
+    "category": "direct_reg",
+    "check_id": "utils_tests.test_dateformat.DateFormatTests.test_date",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.009s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 tests.\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.808
+  },
+  "utils_tests.test_dateformat.DateFormatTests.test_date_formats": {
+    "category": "direct_reg",
+    "check_id": "utils_tests.test_dateformat.DateFormatTests.test_date_formats",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.110s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 tests.\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 7.185
+  },
+  "utils_tests.test_dateformat.DateFormatTests.test_dateformat": {
+    "category": "direct_reg",
+    "check_id": "utils_tests.test_dateformat.DateFormatTests.test_dateformat",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.108s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 tests.\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.916
+  },
+  "utils_tests.test_dateformat.DateFormatTests.test_datetime_with_local_tzinfo": {
+    "category": "direct_reg",
+    "check_id": "utils_tests.test_dateformat.DateFormatTests.test_datetime_with_local_tzinfo",
+    "exit_code": 0,
+    "outcome": "passed",
+    "patch_sha256": "5a737735388c881a0ef1a32e998251d888681fb14b6b629eb18d458db3abdadc",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.118s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 tests.\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.765
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "backends.base.test_base.ConnectionHealthChecksTests.test_health_checks_disabled": {
+    "category": "direct_reg",
+    "check_id": "backends.base.test_base.ConnectionHealthChecksTests.test_health_checks_disabled",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\ns\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK (skipped=1)\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 9.812
+  },
+  "backends.base.test_base.ConnectionHealthChecksTests.test_health_checks_enabled": {
+    "category": "direct_reg",
+    "check_id": "backends.base.test_base.ConnectionHealthChecksTests.test_health_checks_enabled",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\ns\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK (skipped=1)\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.629
+  },
+  "backends.base.test_base.DatabaseWrapperLoggingTests.test_commit_debug_log": {
+    "category": "direct_reg",
+    "check_id": "backends.base.test_base.DatabaseWrapperLoggingTests.test_commit_debug_log",
+    "exit_code": 0,
+    "outcome": "passed",
+    "patch_sha256": "fe5c76cbae81981b93c832190c916c4b1ab4711ee7d283b0380433f818e53332",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.123s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 14.372
+  },
+  "forms_tests.field_tests.test_base.BasicFieldsTests.test_cooperative_multiple_inheritance": {
+    "category": "direct_reg",
+    "check_id": "forms_tests.field_tests.test_base.BasicFieldsTests.test_cooperative_multiple_inheritance",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 8.658
+  },
+  "forms_tests.field_tests.test_base.BasicFieldsTests.test_field_deepcopies_widget_instance": {
+    "category": "direct_reg",
+    "check_id": "forms_tests.field_tests.test_base.BasicFieldsTests.test_field_deepcopies_widget_instance",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.785
+  }
+}

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Auditing Evaluation Validity, Oracle Attribution, and Selection-to-Action Drift in Skill-Guided Automated Program Repair (Replication Package)"
+message: "If you use this replication package, please cite it using these metadata."
+type: dataset
+authors:
+  - family-names: Shi
+    given-names: Honglei
+    orcid: "https://orcid.org/0009-0009-7640-0303"
+    affiliation: "Taiyuan University of Technology, Taiyuan, China"
+    email: "shihonglei0042@link.tyut.edu.cn"
+  - family-names: Zhao
+    given-names: Juanjuan
+    orcid: "https://orcid.org/0000-0001-8134-9076"
+    affiliation: "Taiyuan University of Technology, Taiyuan, China"
+    email: "zhaojuanjuan@tyut.edu.cn"
+version: "v1.0.0"
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/shlwsh/emse-apr-audit-replication"
+keywords:
+  - automated program repair
+  - agent skills
+  - evaluation validity
+  - oracle attribution
+  - empirical software engineering

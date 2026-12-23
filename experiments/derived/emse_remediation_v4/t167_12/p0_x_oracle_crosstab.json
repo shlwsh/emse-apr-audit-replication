@@ -1,0 +1,106 @@
+{
+  "p0_v3_x_oracle_v3": {
+    "matrix": {
+      "infra_invalid": {
+        "confirmed_defective": 2,
+        "confirmed_pass": 0,
+        "row_total": 3,
+        "unknown": 1
+      },
+      "undetermined": {
+        "confirmed_defective": 11,
+        "confirmed_pass": 0,
+        "row_total": 23,
+        "unknown": 12
+      },
+      "valid": {
+        "confirmed_defective": 18,
+        "confirmed_pass": 7,
+        "row_total": 32,
+        "unknown": 7
+      }
+    },
+    "valid_over_determinable": "32/35",
+    "valid_over_determinable_ratio": 0.9142857142857143,
+    "valid_over_total": "32/58",
+    "valid_over_total_ratio": 0.5517241379310345
+  },
+  "p0_v3_x_oracle_v4": {
+    "matrix": {
+      "infra_invalid": {
+        "confirmed_defective": 1,
+        "confirmed_pass": 0,
+        "row_total": 3,
+        "unknown": 2
+      },
+      "undetermined": {
+        "confirmed_defective": 11,
+        "confirmed_pass": 0,
+        "row_total": 23,
+        "unknown": 12
+      },
+      "valid": {
+        "confirmed_defective": 18,
+        "confirmed_pass": 7,
+        "row_total": 32,
+        "unknown": 7
+      }
+    },
+    "valid_over_determinable": "32/35",
+    "valid_over_determinable_ratio": 0.9142857142857143,
+    "valid_over_total": "32/58",
+    "valid_over_total_ratio": 0.5517241379310345
+  },
+  "p0_v3_x_oracle_v4_2317_unknown": {
+    "matrix": {
+      "infra_invalid": {
+        "confirmed_defective": 0,
+        "confirmed_pass": 0,
+        "row_total": 3,
+        "unknown": 3
+      },
+      "undetermined": {
+        "confirmed_defective": 11,
+        "confirmed_pass": 0,
+        "row_total": 23,
+        "unknown": 12
+      },
+      "valid": {
+        "confirmed_defective": 18,
+        "confirmed_pass": 7,
+        "row_total": 32,
+        "unknown": 7
+      }
+    },
+    "valid_over_determinable": "32/35",
+    "valid_over_determinable_ratio": 0.9142857142857143,
+    "valid_over_total": "32/58",
+    "valid_over_total_ratio": 0.5517241379310345
+  },
+  "p0_v3_x_oracle_v4_no_error_to_pass": {
+    "matrix": {
+      "infra_invalid": {
+        "confirmed_defective": 1,
+        "confirmed_pass": 0,
+        "row_total": 3,
+        "unknown": 2
+      },
+      "undetermined": {
+        "confirmed_defective": 11,
+        "confirmed_pass": 0,
+        "row_total": 23,
+        "unknown": 12
+      },
+      "valid": {
+        "confirmed_defective": 18,
+        "confirmed_pass": 5,
+        "row_total": 32,
+        "unknown": 9
+      }
+    },
+    "valid_over_determinable": "32/35",
+    "valid_over_determinable_ratio": 0.9142857142857143,
+    "valid_over_total": "32/58",
+    "valid_over_total_ratio": 0.5517241379310345
+  }
+}

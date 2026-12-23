@@ -1,0 +1,1383 @@
+{
+  "generated_at": "2026-12-22T06:19:25Z",
+  "models": {
+    "dsflash": {
+      "C_vs_A": {
+        "baseline_opt": {
+          "pair_dl": -0.04945054945054945,
+          "task_dl": 0.035416666666666666
+        },
+        "baseline_pess": {
+          "pair_dl": -0.07142857142857142,
+          "task_dl": 0.01875
+        },
+        "dp_joint_y": {
+          "all_witnesses_replay_verified": true,
+          "global_pair_bounds": [
+            -0.8626373626373627,
+            0.7637362637362637
+          ],
+          "global_task_bounds": [
+            -0.88125,
+            0.9770833333333333
+          ],
+          "pair_flip_budget": {
+            "status": "no_fixed_nonzero_baseline"
+          },
+          "task_flip_budget": {
+            "status": "no_fixed_nonzero_baseline"
+          }
+        },
+        "dp_optimistic": {
+          "all_witnesses_replay_verified": true,
+          "global_pair_bounds": [
+            -0.7527472527472527,
+            0.6318681318681318
+          ],
+          "global_task_bounds": [
+            -0.7645833333333333,
+            0.8270833333333333
+          ],
+          "pair_flip_budget": {
+            "first_strict_flip_budget": 1,
+            "first_zero_or_flip_budget": 1,
+            "strict_flip_witness_summary": {
+              "details": {
+                "django__django-15037": {
+                  "changed": {
+                    "inspectdb.tests.InspectDBTestCase.test_digits_column_name_introspection": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 1,
+              "tasks": [
+                "django__django-15037"
+              ]
+            }
+          },
+          "task_flip_budget": {
+            "first_strict_flip_budget": 1,
+            "first_zero_or_flip_budget": 1,
+            "strict_flip_witness_summary": {
+              "details": {
+                "django__django-17087": {
+                  "changed": {
+                    "invalid_models_tests.test_custom_fields.CustomFieldTest.test_none_column": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 1,
+              "tasks": [
+                "django__django-17087"
+              ]
+            }
+          }
+        },
+        "dp_pessimistic": {
+          "all_witnesses_replay_verified": true,
+          "global_pair_bounds": [
+            -0.7967032967032966,
+            0.7637362637362637
+          ],
+          "global_task_bounds": [
+            -0.8229166666666666,
+            0.9770833333333333
+          ],
+          "pair_flip_budget": {
+            "first_strict_flip_budget": 1,
+            "first_zero_or_flip_budget": 1,
+            "strict_flip_witness_summary": {
+              "details": {
+                "django__django-15037": {
+                  "changed": {
+                    "inspectdb.tests.InspectDBTestCase.test_digits_column_name_introspection": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 1,
+              "tasks": [
+                "django__django-15037"
+              ]
+            }
+          },
+          "task_flip_budget": {
+            "first_strict_flip_budget": 1,
+            "first_zero_or_flip_budget": 1,
+            "strict_flip_witness_summary": {
+              "details": {
+                "django__django-17087": {
+                  "changed": {
+                    "invalid_models_tests.test_custom_fields.CustomFieldTest.test_none_column": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 1,
+              "tasks": [
+                "django__django-17087"
+              ]
+            }
+          }
+        },
+        "n_pairs": 91,
+        "n_single_key_flips_changing_loss": 36,
+        "n_single_key_flips_crossing_zero_pair": 2,
+        "n_single_key_flips_crossing_zero_task": 14,
+        "n_tasks": 40,
+        "single_key_flips_crossing_zero": [
+          {
+            "check_id": "astropy/io/ascii/tests/test_qdp.py::test_read_write_simple",
+            "flipped_outcome": "failed",
+            "instance_id": "astropy__astropy-14365",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.11538461538461539,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.014583333333333334,
+            "task_dl_before": 0.01875
+          },
+          {
+            "check_id": "astropy/nddata/mixins/tests/test_ndarithmetic.py::test_arithmetics_data[data12-data22]",
+            "flipped_outcome": "failed",
+            "instance_id": "astropy__astropy-14995",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.11538461538461539,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.03125,
+            "task_dl_before": 0.01875
+          },
+          {
+            "check_id": "astropy/nddata/mixins/tests/test_ndarithmetic.py::test_arithmetics_data[data13-data23]",
+            "flipped_outcome": "failed",
+            "instance_id": "astropy__astropy-14995",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.11538461538461539,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.03125,
+            "task_dl_before": 0.01875
+          },
+          {
+            "check_id": "file_uploads.tests.DirectoryCreationTests.test_not_a_directory",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13410",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.09340659340659341,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.00625,
+            "task_dl_before": 0.01875
+          },
+          {
+            "check_id": "backends.base.test_base.DatabaseWrapperTests.test_initialization_class_attributes",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13807",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.016483516483516484,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.08541666666666667,
+            "task_dl_before": 0.01875
+          },
+          {
+            "check_id": "servers.test_basehttp.WSGIServerTestCase.test_broken_pipe_errors",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-14011",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.11538461538461539,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.08125,
+            "task_dl_before": 0.01875
+          },
+          {
+            "check_id": "forms_tests.tests.test_formsets.FormsFormsetTestCase.test_formset_iteration",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-14608",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.11538461538461539,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.014583333333333334,
+            "task_dl_before": 0.01875
+          },
+          {
+            "check_id": "inspectdb.tests.InspectDBTestCase.test_char_field_db_collation",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-15037",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.2032967032967033,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.08125,
+            "task_dl_before": 0.01875
+          },
+          {
+            "check_id": "inspectdb.tests.InspectDBTestCase.test_digits_column_name_introspection",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-15037",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.016483516483516484,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.08541666666666667,
+            "task_dl_before": 0.01875
+          },
+          {
+            "check_id": "backends.sqlite.tests.LastExecutedQueryTest.test_large_number_of_parameters",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-15382",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.11538461538461539,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.08125,
+            "task_dl_before": 0.01875
+          },
+          {
+            "check_id": "forms_tests.tests.test_formsets.FormsFormsetTestCase.test_formset_iteration",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16569",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.11538461538461539,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.014583333333333334,
+            "task_dl_before": 0.01875
+          },
+          {
+            "check_id": "auth_tests.test_models.AbstractBaseUserTests.test_clean_normalize_username",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16819",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.11538461538461539,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.03125,
+            "task_dl_before": 0.01875
+          },
+          {
+            "check_id": "contenttypes_tests.test_models.ContentTypesMultidbTests.test_multidb",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16819",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.11538461538461539,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.03125,
+            "task_dl_before": 0.01875
+          },
+          {
+            "check_id": "contenttypes_tests.test_models.ContentTypesTests.test_app_labeled_name",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16819",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.11538461538461539,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.03125,
+            "task_dl_before": 0.01875
+          },
+          {
+            "check_id": "invalid_models_tests.test_custom_fields.CustomFieldTest.test_none_column",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-17087",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.11538461538461539,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.08125,
+            "task_dl_before": 0.01875
+          },
+          {
+            "check_id": "test_requests.py::TestCaseInsensitiveDict::test_delitem",
+            "flipped_outcome": "failed",
+            "instance_id": "psf__requests-2317",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.11538461538461539,
+            "pair_dl_before": -0.07142857142857142,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.03125,
+            "task_dl_before": 0.01875
+          }
+        ]
+      },
+      "C_vs_C_neutral": {
+        "baseline_opt": {
+          "pair_dl": 0.040229885057471264,
+          "task_dl": 0.07945736434108527
+        },
+        "baseline_pess": {
+          "pair_dl": -0.005747126436781609,
+          "task_dl": 0.04844961240310078
+        },
+        "dp_joint_y": {
+          "all_witnesses_replay_verified": true,
+          "global_pair_bounds": [
+            -1.0402298850574712,
+            0.9137931034482759
+          ],
+          "global_task_bounds": [
+            -1.0988372093023255,
+            1.125968992248062
+          ],
+          "pair_flip_budget": {
+            "status": "no_fixed_nonzero_baseline"
+          },
+          "task_flip_budget": {
+            "status": "no_fixed_nonzero_baseline"
+          }
+        },
+        "dp_optimistic": {
+          "all_witnesses_replay_verified": true,
+          "global_pair_bounds": [
+            -0.9482758620689655,
+            0.8218390804597702
+          ],
+          "global_task_bounds": [
+            -0.9748062015503876,
+            1.001937984496124
+          ],
+          "pair_flip_budget": {
+            "first_strict_flip_budget": 1,
+            "first_zero_or_flip_budget": 1,
+            "strict_flip_witness_summary": {
+              "details": {
+                "django__django-13568": {
+                  "changed": {
+                    "auth_tests.test_models.AbstractBaseUserTests.test_default_email": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 1,
+              "tasks": [
+                "django__django-13568"
+              ]
+            }
+          },
+          "task_flip_budget": {
+            "first_strict_flip_budget": 1,
+            "first_zero_or_flip_budget": 1,
+            "strict_flip_witness_summary": {
+              "details": {
+                "psf__requests-2317": {
+                  "changed": {
+                    "test_requests.py::TestCaseInsensitiveDict::test_delitem": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 1,
+              "tasks": [
+                "psf__requests-2317"
+              ]
+            }
+          }
+        },
+        "dp_pessimistic": {
+          "all_witnesses_replay_verified": true,
+          "global_pair_bounds": [
+            -0.9942528735632183,
+            0.9137931034482759
+          ],
+          "global_task_bounds": [
+            -1.067829457364341,
+            1.125968992248062
+          ],
+          "pair_flip_budget": {
+            "first_strict_flip_budget": 1,
+            "first_zero_or_flip_budget": 1,
+            "strict_flip_witness_summary": {
+              "details": {
+                "django__django-15037": {
+                  "changed": {
+                    "inspectdb.tests.InspectDBTestCase.test_attribute_name_not_python_keyword": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 1,
+              "tasks": [
+                "django__django-15037"
+              ]
+            }
+          },
+          "task_flip_budget": {
+            "first_strict_flip_budget": 1,
+            "first_zero_or_flip_budget": 1,
+            "strict_flip_witness_summary": {
+              "details": {
+                "psf__requests-2317": {
+                  "changed": {
+                    "test_requests.py::TestCaseInsensitiveDict::test_delitem": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 1,
+              "tasks": [
+                "psf__requests-2317"
+              ]
+            }
+          }
+        },
+        "n_pairs": 87,
+        "n_single_key_flips_changing_loss": 47,
+        "n_single_key_flips_crossing_zero_pair": 24,
+        "n_single_key_flips_crossing_zero_task": 9,
+        "n_tasks": 43,
+        "single_key_flips_crossing_zero": [
+          {
+            "check_id": "astropy/io/ascii/tests/test_qdp.py::test_get_tables_from_qdp_file",
+            "flipped_outcome": "failed",
+            "instance_id": "astropy__astropy-14365",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.07945736434108527,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "astropy/io/ascii/tests/test_qdp.py::test_read_example",
+            "flipped_outcome": "failed",
+            "instance_id": "astropy__astropy-14365",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.07945736434108527,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "astropy/nddata/mixins/tests/test_ndarithmetic.py::test_arithmetics_data[data10-data20]",
+            "flipped_outcome": "failed",
+            "instance_id": "astropy__astropy-14995",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.09496124031007752,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "forms_tests.tests.test_validators.TestFieldWithValidators.test_field_validators_can_be_any_iterable",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13212",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.14147286821705427,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "contenttypes_tests.test_fields.GenericForeignKeyTests.test_get_content_type_no_arguments",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13401",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.09496124031007752,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "backends.base.test_base.DatabaseWrapperTests.test_initialization_class_attributes",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13406",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.08620689655172414,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.14147286821705427,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "forms_tests.field_tests.test_base.BasicFieldsTests.test_field_deepcopies_widget_instance",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13406",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.09496124031007752,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "file_uploads.tests.FileUploadTests.test_base64_upload",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13410",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.017241379310344827,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.07170542635658915,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "file_uploads.tests.FileUploadTests.test_big_base64_upload",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13410",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.017241379310344827,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.07170542635658915,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "auth_tests.test_models.AbstractBaseUserTests.test_clean_normalize_username",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13568",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.07945736434108527,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "auth_tests.test_models.AbstractBaseUserTests.test_default_email",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13568",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.14367816091954022,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.044573643410852716,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "auth_tests.test_models.AbstractBaseUserTests.test_has_usable_password",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13568",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.08620689655172414,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.11046511627906977,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "backends.base.test_base.DatabaseWrapperTests.test_initialization_class_attributes",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13807",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.08620689655172414,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.11046511627906977,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "backends.base.test_base.DatabaseWrapperTests.test_initialization_display_name",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13807",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.07945736434108527,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "backends.base.test_base.ExecuteWrapperTests.test_database_queried",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13807",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.07945736434108527,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "servers.tests.LiveServerDatabase.test_database_writes",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-14011",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.14147286821705427,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "servers.tests.LiveServerDatabase.test_fixtures_loaded",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-14011",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.05172413793103448,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.044573643410852716,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "utils_tests.test_datastructures.OrderedSetTests.test_init_with_iterable",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-14089",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.017241379310344827,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.06395348837209303,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "utils_tests.test_datastructures.OrderedSetTests.test_len",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-14089",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.017241379310344827,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.06395348837209303,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "utils_tests.test_dateformat.DateFormatTests.test_date_formats",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-14373",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.05172413793103448,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.044573643410852716,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "migrations.test_executor.ExecutorTests.test_atomic_operation_in_non_atomic_migration",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-14500",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.09496124031007752,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "contenttypes_tests.test_models.ContentTypesTests.test_app_labeled_name",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-14580",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.14147286821705427,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "forms_tests.tests.test_formsets.TestEmptyFormSet.test_empty_formset_is_valid",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-14608",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.07945736434108527,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "inspectdb.tests.InspectDBTestCase.test_attribute_name_not_python_keyword",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-15037",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.08620689655172414,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.11046511627906977,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "inspectdb.tests.InspectDBTestCase.test_char_field_db_collation",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-15037",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.09770114942528736,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.013565891472868217,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "contenttypes_tests.test_models.ContentTypesTests.test_app_labeled_name",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-15973",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.05172413793103448,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.044573643410852716,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "admin_changelist.tests.ChangeListTests.test_clear_all_filters_link",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16612",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.14147286821705427,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "admin_checks.tests.SystemChecksTestCase.test_check_fieldset_sublists_for_duplicates",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16612",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.05172413793103448,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.044573643410852716,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "contenttypes_tests.test_models.ContentTypesTests.test_app_labeled_name",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16819",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.09770114942528736,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.044573643410852716,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "invalid_models_tests.test_custom_fields.CustomFieldTest.test_none_column",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-17087",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.05172413793103448,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.044573643410852716,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "test_requests.py::TestCaseInsensitiveDict::test_delitem",
+            "flipped_outcome": "failed",
+            "instance_id": "psf__requests-2317",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": false,
+            "pair_dl_after": -0.05172413793103448,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.044573643410852716,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "test_requests.py::TestCaseInsensitiveDict::test_docstring_example",
+            "flipped_outcome": "failed",
+            "instance_id": "psf__requests-2317",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.14147286821705427,
+            "task_dl_before": 0.04844961240310078
+          },
+          {
+            "check_id": "sklearn/tests/test_base.py::test_clone_empty_array",
+            "flipped_outcome": "failed",
+            "instance_id": "scikit-learn__scikit-learn-14894",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": 0.040229885057471264,
+            "pair_dl_before": -0.005747126436781609,
+            "task_crosses_zero_or_flips": false,
+            "task_dl_after": 0.14147286821705427,
+            "task_dl_before": 0.04844961240310078
+          }
+        ]
+      }
+    },
+    "qwen4": {
+      "C_vs_A": {
+        "baseline_opt": {
+          "pair_dl": 0.20114942528735633,
+          "task_dl": 0.20114942528735633
+        },
+        "baseline_pess": {
+          "pair_dl": 0.20114942528735633,
+          "task_dl": 0.20114942528735633
+        },
+        "dp_joint_y": {
+          "all_witnesses_replay_verified": true,
+          "global_pair_bounds": [
+            -1.132183908045977,
+            1.3850574712643677
+          ],
+          "global_task_bounds": [
+            -1.132183908045977,
+            1.3850574712643677
+          ],
+          "pair_flip_budget": {
+            "status": "no_fixed_nonzero_baseline"
+          },
+          "task_flip_budget": {
+            "status": "no_fixed_nonzero_baseline"
+          }
+        },
+        "dp_optimistic": {
+          "all_witnesses_replay_verified": true,
+          "global_pair_bounds": [
+            -0.8333333333333334,
+            1.1206896551724137
+          ],
+          "global_task_bounds": [
+            -0.8333333333333334,
+            1.1206896551724137
+          ],
+          "pair_flip_budget": {
+            "first_strict_flip_budget": 3,
+            "first_zero_or_flip_budget": 3,
+            "strict_flip_witness_summary": {
+              "details": {
+                "django__django-16145": {
+                  "changed": {
+                    "staticfiles_tests.test_management.TestCollection.test_common_ignore_patterns": "failed"
+                  },
+                  "y": 1
+                },
+                "django__django-16454": {
+                  "changed": {
+                    "forms_tests.field_tests.test_base.BasicFieldsTests.test_field_deepcopies_widget_instance": "failed"
+                  },
+                  "y": 1
+                },
+                "django__django-16819": {
+                  "changed": {
+                    "contenttypes_tests.test_models.ContentTypesMultidbTests.test_multidb": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 3,
+              "tasks": [
+                "django__django-16145",
+                "django__django-16454",
+                "django__django-16819"
+              ]
+            }
+          },
+          "task_flip_budget": {
+            "first_strict_flip_budget": 3,
+            "first_zero_or_flip_budget": 3,
+            "strict_flip_witness_summary": {
+              "details": {
+                "django__django-16145": {
+                  "changed": {
+                    "staticfiles_tests.test_management.TestCollection.test_common_ignore_patterns": "failed"
+                  },
+                  "y": 1
+                },
+                "django__django-16454": {
+                  "changed": {
+                    "forms_tests.field_tests.test_base.BasicFieldsTests.test_field_deepcopies_widget_instance": "failed"
+                  },
+                  "y": 1
+                },
+                "django__django-16819": {
+                  "changed": {
+                    "contenttypes_tests.test_models.ContentTypesMultidbTests.test_multidb": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 3,
+              "tasks": [
+                "django__django-16145",
+                "django__django-16454",
+                "django__django-16819"
+              ]
+            }
+          }
+        },
+        "dp_pessimistic": {
+          "all_witnesses_replay_verified": true,
+          "global_pair_bounds": [
+            -1.0977011494252873,
+            1.3160919540229885
+          ],
+          "global_task_bounds": [
+            -1.0977011494252873,
+            1.3160919540229885
+          ],
+          "pair_flip_budget": {
+            "first_strict_flip_budget": 3,
+            "first_zero_or_flip_budget": 3,
+            "strict_flip_witness_summary": {
+              "details": {
+                "django__django-16612": {
+                  "changed": {
+                    "admin_checks.tests.SystemChecksTestCase.test_app_label_in_admin_checks": "failed"
+                  },
+                  "y": 1
+                },
+                "django__django-16819": {
+                  "changed": {
+                    "contenttypes_tests.test_models.ContentTypesMultidbTests.test_multidb": "failed"
+                  },
+                  "y": 1
+                },
+                "pydata__xarray-6744": {
+                  "changed": {
+                    "xarray/tests/test_rolling.py::TestDataArrayRolling::test_repeated_rolling_rechunks": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 3,
+              "tasks": [
+                "django__django-16612",
+                "django__django-16819",
+                "pydata__xarray-6744"
+              ]
+            }
+          },
+          "task_flip_budget": {
+            "first_strict_flip_budget": 3,
+            "first_zero_or_flip_budget": 3,
+            "strict_flip_witness_summary": {
+              "details": {
+                "django__django-16612": {
+                  "changed": {
+                    "admin_checks.tests.SystemChecksTestCase.test_app_label_in_admin_checks": "failed"
+                  },
+                  "y": 1
+                },
+                "django__django-16819": {
+                  "changed": {
+                    "contenttypes_tests.test_models.ContentTypesMultidbTests.test_multidb": "failed"
+                  },
+                  "y": 1
+                },
+                "pydata__xarray-6744": {
+                  "changed": {
+                    "xarray/tests/test_rolling.py::TestDataArrayRolling::test_repeated_rolling_rechunks": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 3,
+              "tasks": [
+                "django__django-16612",
+                "django__django-16819",
+                "pydata__xarray-6744"
+              ]
+            }
+          }
+        },
+        "n_pairs": 174,
+        "n_single_key_flips_changing_loss": 53,
+        "n_single_key_flips_crossing_zero_pair": 0,
+        "n_single_key_flips_crossing_zero_task": 0,
+        "n_tasks": 58,
+        "single_key_flips_crossing_zero": []
+      },
+      "C_vs_C_neutral": {
+        "baseline_opt": {
+          "pair_dl": 0.020114942528735632,
+          "task_dl": 0.020114942528735632
+        },
+        "baseline_pess": {
+          "pair_dl": 0.020114942528735632,
+          "task_dl": 0.020114942528735632
+        },
+        "dp_joint_y": {
+          "all_witnesses_replay_verified": true,
+          "global_pair_bounds": [
+            -0.7270114942528736,
+            0.8132183908045977
+          ],
+          "global_task_bounds": [
+            -0.7270114942528736,
+            0.8132183908045977
+          ],
+          "pair_flip_budget": {
+            "status": "no_fixed_nonzero_baseline"
+          },
+          "task_flip_budget": {
+            "status": "no_fixed_nonzero_baseline"
+          }
+        },
+        "dp_optimistic": {
+          "all_witnesses_replay_verified": true,
+          "global_pair_bounds": [
+            -0.5201149425287356,
+            0.6752873563218391
+          ],
+          "global_task_bounds": [
+            -0.5201149425287356,
+            0.6752873563218391
+          ],
+          "pair_flip_budget": {
+            "first_strict_flip_budget": 1,
+            "first_zero_or_flip_budget": 1,
+            "strict_flip_witness_summary": {
+              "details": {
+                "django__django-16454": {
+                  "changed": {
+                    "forms_tests.field_tests.test_base.BasicFieldsTests.test_field_deepcopies_widget_instance": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 1,
+              "tasks": [
+                "django__django-16454"
+              ]
+            }
+          },
+          "task_flip_budget": {
+            "first_strict_flip_budget": 1,
+            "first_zero_or_flip_budget": 1,
+            "strict_flip_witness_summary": {
+              "details": {
+                "django__django-16454": {
+                  "changed": {
+                    "forms_tests.field_tests.test_base.BasicFieldsTests.test_field_deepcopies_widget_instance": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 1,
+              "tasks": [
+                "django__django-16454"
+              ]
+            }
+          }
+        },
+        "dp_pessimistic": {
+          "all_witnesses_replay_verified": true,
+          "global_pair_bounds": [
+            -0.7270114942528736,
+            0.7787356321839081
+          ],
+          "global_task_bounds": [
+            -0.7270114942528736,
+            0.7787356321839081
+          ],
+          "pair_flip_budget": {
+            "first_strict_flip_budget": 1,
+            "first_zero_or_flip_budget": 1,
+            "strict_flip_witness_summary": {
+              "details": {
+                "pydata__xarray-6744": {
+                  "changed": {
+                    "xarray/tests/test_rolling.py::TestDataArrayRolling::test_repeated_rolling_rechunks": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 1,
+              "tasks": [
+                "pydata__xarray-6744"
+              ]
+            }
+          },
+          "task_flip_budget": {
+            "first_strict_flip_budget": 1,
+            "first_zero_or_flip_budget": 1,
+            "strict_flip_witness_summary": {
+              "details": {
+                "pydata__xarray-6744": {
+                  "changed": {
+                    "xarray/tests/test_rolling.py::TestDataArrayRolling::test_repeated_rolling_rechunks": "failed"
+                  },
+                  "y": 1
+                }
+              },
+              "n_changed_keys": 1,
+              "tasks": [
+                "pydata__xarray-6744"
+              ]
+            }
+          }
+        },
+        "n_pairs": 174,
+        "n_single_key_flips_changing_loss": 35,
+        "n_single_key_flips_crossing_zero_pair": 18,
+        "n_single_key_flips_crossing_zero_task": 18,
+        "n_tasks": 58,
+        "single_key_flips_crossing_zero": [
+          {
+            "check_id": "file_uploads.tests.DirectoryCreationTests.test_not_a_directory",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13410",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.014367816091954023,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.014367816091954023,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "admin_docs.test_utils.TestUtils.test_description_output",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13512",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.04885057471264368,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.04885057471264368,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "admin_docs.test_utils.TestUtils.test_parse_docstring",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-13512",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.0028735632183908046,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.0028735632183908046,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "servers.tests.LiveServerAddress.test_live_server_url_is_class_property",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-14011",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.04885057471264368,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.04885057471264368,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "backends.test_ddl_references.ExpressionsTests.test_references_column",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-14434",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.04885057471264368,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.04885057471264368,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "migrations.test_executor.ExecutorTests.test_detect_soft_applied_add_field_manytomanyfield",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-14500",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.0028735632183908046,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.0028735632183908046,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "auth_tests.test_models.AbstractBaseUserTests.test_clean_normalize_username",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-14580",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.04885057471264368,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.04885057471264368,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "expressions.tests.CombinableTests.test_and",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16082",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.0028735632183908046,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.0028735632183908046,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "expressions.tests.CombinableTests.test_or",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16082",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.0028735632183908046,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.0028735632183908046,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "forms_tests.field_tests.test_base.BasicFieldsTests.test_cooperative_multiple_inheritance",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16454",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.04885057471264368,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.04885057471264368,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "forms_tests.field_tests.test_base.BasicFieldsTests.test_field_deepcopies_widget_instance",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16454",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.04885057471264368,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.04885057471264368,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "forms_tests.tests.test_formsets.FormsFormsetTestCase.test_formset_iteration",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16569",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.02586206896551724,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.02586206896551724,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "admin_checks.tests.SystemChecksTestCase.test_app_label_in_admin_checks",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16612",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.04885057471264368,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.04885057471264368,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "auth_tests.test_checks.UserModelChecksTests.test_is_anonymous_authenticated_methods",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16631",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.0028735632183908046,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.0028735632183908046,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "contenttypes_tests.test_models.ContentTypesMultidbTests.test_multidb",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16819",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.0028735632183908046,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.0028735632183908046,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "contenttypes_tests.test_models.ContentTypesTests.test_app_labeled_name",
+            "flipped_outcome": "failed",
+            "instance_id": "django__django-16819",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.0028735632183908046,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.0028735632183908046,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "test_requests.py::TestCaseInsensitiveDict::test_contains",
+            "flipped_outcome": "failed",
+            "instance_id": "psf__requests-2317",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.0028735632183908046,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.0028735632183908046,
+            "task_dl_before": 0.020114942528735632
+          },
+          {
+            "check_id": "xarray/tests/test_rolling.py::TestDataArrayRolling::test_repeated_rolling_rechunks",
+            "flipped_outcome": "failed",
+            "instance_id": "pydata__xarray-6744",
+            "orig_outcome": "passed",
+            "pair_crosses_zero_or_flips": true,
+            "pair_dl_after": -0.04885057471264368,
+            "pair_dl_before": 0.020114942528735632,
+            "task_crosses_zero_or_flips": true,
+            "task_dl_after": -0.04885057471264368,
+            "task_dl_before": 0.020114942528735632
+          }
+        ]
+      }
+    }
+  },
+  "note": "Hypothetical binary outcome-flip stress test ONLY; does NOT prove historical cache entries are wrong and is NOT a probability.",
+  "schema_version": "1.0",
+  "step": "T167-20"
+}

@@ -1,0 +1,33 @@
+{
+  "ambiguous_example": {
+    "candidate_targets": [
+      "model_formsets.test_uuid.InlineFormsetTests.test_inlineformset_factory_nulls_default_pks_alternate_key_relation",
+      "model_formsets.test_uuid.InlineFormsetTests.test_inlineformset_factory_nulls_default_pks_auto_parent_uuid_child",
+      "model_formsets.test_uuid.InlineFormsetTests.test_inlineformset_factory_nulls_default_pks_child_editable_pk",
+      "model_formsets.test_uuid.InlineFormsetTests.test_inlineformset_factory_nulls_default_pks_uuid_parent_auto_child"
+    ],
+    "docstring_id": "#24958 - Variant of test_inlineformset_factory_nulls_default_pks for",
+    "instance_id": "django__django-16950",
+    "oracle_state_v4": "confirmed_defective"
+  },
+  "still_unknown_example": {
+    "candidate_targets": [
+      "auth_tests.test_auth_backends.CustomPermissionsUserModelBackendTest.test_get_all_superuser_permissions",
+      "auth_tests.test_auth_backends.ExtensionUserModelBackendTest.test_get_all_superuser_permissions",
+      "auth_tests.test_auth_backends.ModelBackendTest.test_get_all_superuser_permissions"
+    ],
+    "docstring_id": "A superuser has all permissions. Refs #14795.",
+    "instance_id": "django__django-11451",
+    "oracle_state_v4": "unknown",
+    "reason_code": "exit_zero_with_unobserved_required"
+  },
+  "total_ambiguous_occurrences": 134,
+  "total_resolved_occurrences": 1435,
+  "unique_ambiguous_strings": 111,
+  "unique_resolved_example": {
+    "docstring_id": "A translated display value is coerced to str.",
+    "instance_id": "django__django-13401",
+    "oracle_state_v4": "confirmed_defective",
+    "resolved_target": "model_fields.tests.GetFieldDisplayTests.test_get_FIELD_display_translated"
+  }
+}

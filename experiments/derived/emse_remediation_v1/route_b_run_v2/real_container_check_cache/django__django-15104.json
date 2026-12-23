@@ -1,0 +1,48 @@
+{
+  "migrations.test_autodetector.AutodetectorTests.test_arrange_for_graph": {
+    "category": "direct_reg",
+    "check_id": "migrations.test_autodetector.AutodetectorTests.test_arrange_for_graph",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.012s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 9.25
+  },
+  "migrations.test_autodetector.AutodetectorTests.test_arrange_for_graph_with_multiple_initial": {
+    "category": "direct_reg",
+    "check_id": "migrations.test_autodetector.AutodetectorTests.test_arrange_for_graph_with_multiple_initial",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.011s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.396
+  },
+  "migrations.test_autodetector.AutodetectorTests.test_custom_migration_name": {
+    "category": "direct_reg",
+    "check_id": "migrations.test_autodetector.AutodetectorTests.test_custom_migration_name",
+    "exit_code": 0,
+    "outcome": "passed",
+    "patch_sha256": "752650e6c68d7b45c5b17584641955bcb6d289bd064c4b1cf6d8256591631c92",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.017s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 14.876
+  },
+  "migrations.test_autodetector.AutodetectorTests.test_first_dependency": {
+    "category": "direct_reg",
+    "check_id": "migrations.test_autodetector.AutodetectorTests.test_first_dependency",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.018s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 9.461
+  },
+  "migrations.test_autodetector.AutodetectorTests.test_last_dependency": {
+    "category": "direct_reg",
+    "check_id": "migrations.test_autodetector.AutodetectorTests.test_last_dependency",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.100s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.575
+  }
+}

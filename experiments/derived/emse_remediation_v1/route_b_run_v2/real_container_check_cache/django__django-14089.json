@@ -1,0 +1,47 @@
+{
+  "utils_tests.test_datastructures.OrderedSetTests.test_bool": {
+    "category": "direct_reg",
+    "check_id": "utils_tests.test_datastructures.OrderedSetTests.test_bool",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 7.2
+  },
+  "utils_tests.test_datastructures.OrderedSetTests.test_contains": {
+    "category": "direct_reg",
+    "check_id": "utils_tests.test_datastructures.OrderedSetTests.test_contains",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 7.459
+  },
+  "utils_tests.test_datastructures.OrderedSetTests.test_discard": {
+    "category": "direct_reg",
+    "check_id": "utils_tests.test_datastructures.OrderedSetTests.test_discard",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.239
+  },
+  "utils_tests.test_datastructures.OrderedSetTests.test_init_with_iterable": {
+    "category": "direct_reg",
+    "check_id": "utils_tests.test_datastructures.OrderedSetTests.test_init_with_iterable",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.465
+  },
+  "utils_tests.test_datastructures.OrderedSetTests.test_len": {
+    "category": "direct_reg",
+    "check_id": "utils_tests.test_datastructures.OrderedSetTests.test_len",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.408
+  }
+}

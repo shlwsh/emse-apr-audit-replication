@@ -1,0 +1,69 @@
+{
+  "artifact": "paper/derived/g18_emse_v11/figures/fig_g18_v11_2_estimands_and_bounds.pdf",
+  "artifact_sha256": "ddf636dfd3430a68471079e7a8e9a1abc02fb435e23a7259ab88ae3d0187cc71",
+  "auxiliary_label_result_ids": [
+    "RQ2_G18_EMSE_V10_QWEN4_ZERO_VALID_TASKS",
+    "RQ2_G18_EMSE_V7_DSFLASH_ZERO_VALID_TASKS"
+  ],
+  "auxiliary_label_uses": {
+    "RQ2_G18_EMSE_V10_QWEN4_ZERO_VALID_TASKS": "panel_b_qwen4_y_tick_zero_valid_label",
+    "RQ2_G18_EMSE_V7_DSFLASH_ZERO_VALID_TASKS": "panel_b_dsflash_y_tick_zero_valid_label"
+  },
+  "companion_outputs": [
+    {
+      "path": "paper/derived/g18_emse_v11/figures/fig_g18_v11_2_estimands_and_bounds.png",
+      "sha256": "72c9fb8091e99654198472cf8974f6b77edebcf8ed4c88ea2ca116cc9a3fd3b1"
+    }
+  ],
+  "consumed_result_ids": [
+    "RQ2_G18_EMSE_V10_QWEN4_ZERO_VALID_TASKS",
+    "RQ2_G18_EMSE_V7_DSFLASH_CVSA_PAIR_DELTA_LOSS",
+    "RQ2_G18_EMSE_V7_DSFLASH_CVSA_TASK_DELTA_LOSS",
+    "RQ2_G18_EMSE_V7_DSFLASH_PRIMARY_MANSKI_HI",
+    "RQ2_G18_EMSE_V7_DSFLASH_PRIMARY_MANSKI_LO",
+    "RQ2_G18_EMSE_V7_DSFLASH_PRIMARY_PAIR_DELTA_LOSS",
+    "RQ2_G18_EMSE_V7_DSFLASH_PRIMARY_TASK_DELTA_LOSS",
+    "RQ2_G18_EMSE_V7_DSFLASH_ZERO_VALID_TASKS",
+    "RQ2_G18_EMSE_V7_QWEN4_CVSA_PAIR_DELTA_LOSS",
+    "RQ2_G18_EMSE_V7_QWEN4_CVSA_TASK_DELTA_LOSS",
+    "RQ2_G18_EMSE_V7_QWEN4_PRIMARY_MANSKI_HI",
+    "RQ2_G18_EMSE_V7_QWEN4_PRIMARY_MANSKI_LO",
+    "RQ2_G18_EMSE_V7_QWEN4_PRIMARY_PAIR_DELTA_LOSS",
+    "RQ2_G18_EMSE_V7_QWEN4_PRIMARY_TASK_DELTA_LOSS",
+    "RQ2_G18_EMSE_V8_DSFLASH_DP_TASK_HI",
+    "RQ2_G18_EMSE_V8_DSFLASH_DP_TASK_LO",
+    "RQ2_G18_EMSE_V8_QWEN4_DP_TASK_HI",
+    "RQ2_G18_EMSE_V8_QWEN4_DP_TASK_LO"
+  ],
+  "generated_at": "2026-12-22T10:44:13Z",
+  "generator": "mypaper/experiments/scripts/export_g18_emse_v11_artifacts.py",
+  "generator_sha256": "56c4b11618221bd0c498709dfb8cb2a70fafd3de2ced5e81ec18a271ad0b4a5b",
+  "git_head": "cc0d1ec79dd74a9835da03fd5ddf7452c7924c0e",
+  "inputs": [
+    {
+      "path": "experiments/registry/result_registry.jsonl",
+      "sha256": "24dcf0f6d56d8d94d627669b08131ec18a7e9b1b23afdfd01246945aa0cba384"
+    }
+  ],
+  "mapped_cell_result_ids": [
+    "RQ2_G18_EMSE_V7_DSFLASH_CVSA_PAIR_DELTA_LOSS",
+    "RQ2_G18_EMSE_V7_DSFLASH_CVSA_TASK_DELTA_LOSS",
+    "RQ2_G18_EMSE_V7_DSFLASH_PRIMARY_MANSKI_HI",
+    "RQ2_G18_EMSE_V7_DSFLASH_PRIMARY_MANSKI_LO",
+    "RQ2_G18_EMSE_V7_DSFLASH_PRIMARY_PAIR_DELTA_LOSS",
+    "RQ2_G18_EMSE_V7_DSFLASH_PRIMARY_TASK_DELTA_LOSS",
+    "RQ2_G18_EMSE_V7_QWEN4_CVSA_PAIR_DELTA_LOSS",
+    "RQ2_G18_EMSE_V7_QWEN4_CVSA_TASK_DELTA_LOSS",
+    "RQ2_G18_EMSE_V7_QWEN4_PRIMARY_MANSKI_HI",
+    "RQ2_G18_EMSE_V7_QWEN4_PRIMARY_MANSKI_LO",
+    "RQ2_G18_EMSE_V7_QWEN4_PRIMARY_PAIR_DELTA_LOSS",
+    "RQ2_G18_EMSE_V7_QWEN4_PRIMARY_TASK_DELTA_LOSS",
+    "RQ2_G18_EMSE_V8_DSFLASH_DP_TASK_HI",
+    "RQ2_G18_EMSE_V8_DSFLASH_DP_TASK_LO",
+    "RQ2_G18_EMSE_V8_QWEN4_DP_TASK_HI",
+    "RQ2_G18_EMSE_V8_QWEN4_DP_TASK_LO"
+  ],
+  "python_version": "3.12.3",
+  "schema_version": "2.0",
+  "validation_only_result_ids": []
+}

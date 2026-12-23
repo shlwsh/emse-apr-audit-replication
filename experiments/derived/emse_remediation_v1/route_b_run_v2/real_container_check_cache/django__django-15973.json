@@ -1,0 +1,48 @@
+{
+  "auth_tests.test_models.AbstractBaseUserTests.test_clean_normalize_username": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_models.AbstractBaseUserTests.test_clean_normalize_username",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.124s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 8.685
+  },
+  "auth_tests.test_models.AbstractBaseUserTests.test_custom_email": {
+    "category": "direct_reg",
+    "check_id": "auth_tests.test_models.AbstractBaseUserTests.test_custom_email",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.123
+  },
+  "contenttypes_tests.test_models.ContentTypesMultidbTests.test_multidb": {
+    "category": "direct_reg",
+    "check_id": "contenttypes_tests.test_models.ContentTypesMultidbTests.test_multidb",
+    "exit_code": 0,
+    "outcome": "passed",
+    "patch_sha256": "964d704950fd9a1b2e044ce346d885c8efbe1b83a03d57c949588fee05a20aeb",
+    "stderr_tail": "Creating test database for alias 'default'...\nCreating test database for alias 'other'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.019s\n\nOK\nDestroying test database for alias 'default'...\nDestroying test database for alias 'other'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 14.629
+  },
+  "contenttypes_tests.test_models.ContentTypesTests.test_app_labeled_name": {
+    "category": "direct_reg",
+    "check_id": "contenttypes_tests.test_models.ContentTypesTests.test_app_labeled_name",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.009s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 9.776
+  },
+  "contenttypes_tests.test_models.ContentTypesTests.test_app_labeled_name_unknown_model": {
+    "category": "direct_reg",
+    "check_id": "contenttypes_tests.test_models.ContentTypesTests.test_app_labeled_name_unknown_model",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.005s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.818
+  }
+}

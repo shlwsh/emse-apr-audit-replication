@@ -1,0 +1,2076 @@
+{
+  "folds": {
+    "dsflash__confirmed_only": [
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 1,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 3,
+            "n_confirmed_defective": 3,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 3,
+            "n_unknown": 0,
+            "p_defective": 0.8,
+            "p_defective_den": 5,
+            "p_defective_num": 4
+          },
+          "pass_1": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 1,
+            "n_training_labels": 2,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 4,
+            "p_defective_num": 2
+          },
+          "pass_2": {
+            "d_training_defective": 9,
+            "n_confirmed_defective": 9,
+            "n_confirmed_pass": 5,
+            "n_training_labels": 14,
+            "n_unknown": 8,
+            "p_defective": 0.625,
+            "p_defective_den": 16,
+            "p_defective_num": 10
+          },
+          "system_fallback": {
+            "d_training_defective": 10,
+            "n_confirmed_defective": 10,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 10,
+            "n_unknown": 8,
+            "p_defective": 0.9166666666666666,
+            "p_defective_den": 12,
+            "p_defective_num": 11
+          }
+        },
+        "fold": 0,
+        "held_out_ids": [
+          "astropy__astropy-14365",
+          "django__django-13401",
+          "django__django-13551",
+          "django__django-14011",
+          "django__django-14500",
+          "django__django-14855",
+          "django__django-15277",
+          "django__django-15629",
+          "django__django-16082",
+          "django__django-16612",
+          "django__django-17087",
+          "sympy__sympy-13647"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 1,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 2,
+            "n_confirmed_defective": 2,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 2,
+            "n_unknown": 0,
+            "p_defective": 0.75,
+            "p_defective_den": 4,
+            "p_defective_num": 3
+          },
+          "pass_1": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 1,
+            "n_training_labels": 2,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 4,
+            "p_defective_num": 2
+          },
+          "pass_2": {
+            "d_training_defective": 11,
+            "n_confirmed_defective": 11,
+            "n_confirmed_pass": 5,
+            "n_training_labels": 16,
+            "n_unknown": 10,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 18,
+            "p_defective_num": 12
+          },
+          "system_fallback": {
+            "d_training_defective": 8,
+            "n_confirmed_defective": 8,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 8,
+            "n_unknown": 7,
+            "p_defective": 0.9,
+            "p_defective_den": 10,
+            "p_defective_num": 9
+          }
+        },
+        "fold": 1,
+        "held_out_ids": [
+          "astropy__astropy-14995",
+          "django__django-13406",
+          "django__django-13568",
+          "django__django-14017",
+          "django__django-14580",
+          "django__django-14999",
+          "django__django-15280",
+          "django__django-15814",
+          "django__django-16145",
+          "django__django-16631",
+          "psf__requests-1766",
+          "sympy__sympy-18189"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 1,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 3,
+            "n_confirmed_defective": 3,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 3,
+            "n_unknown": 0,
+            "p_defective": 0.8,
+            "p_defective_den": 5,
+            "p_defective_num": 4
+          },
+          "pass_1": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 0,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "pass_2": {
+            "d_training_defective": 11,
+            "n_confirmed_defective": 11,
+            "n_confirmed_pass": 3,
+            "n_training_labels": 14,
+            "n_unknown": 9,
+            "p_defective": 0.75,
+            "p_defective_den": 16,
+            "p_defective_num": 12
+          },
+          "system_fallback": {
+            "d_training_defective": 10,
+            "n_confirmed_defective": 10,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 10,
+            "n_unknown": 8,
+            "p_defective": 0.9166666666666666,
+            "p_defective_den": 12,
+            "p_defective_num": 11
+          }
+        },
+        "fold": 2,
+        "held_out_ids": [
+          "django__django-11451",
+          "django__django-13410",
+          "django__django-13741",
+          "django__django-14089",
+          "django__django-14608",
+          "django__django-15037",
+          "django__django-15315",
+          "django__django-15930",
+          "django__django-16263",
+          "django__django-16819",
+          "psf__requests-2317",
+          "sympy__sympy-18698"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 1,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 0,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "pass_1": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 1,
+            "n_training_labels": 2,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 4,
+            "p_defective_num": 2
+          },
+          "pass_2": {
+            "d_training_defective": 14,
+            "n_confirmed_defective": 14,
+            "n_confirmed_pass": 5,
+            "n_training_labels": 19,
+            "n_unknown": 5,
+            "p_defective": 0.7142857142857143,
+            "p_defective_den": 21,
+            "p_defective_num": 15
+          },
+          "system_fallback": {
+            "d_training_defective": 9,
+            "n_confirmed_defective": 9,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 9,
+            "n_unknown": 10,
+            "p_defective": 0.9090909090909091,
+            "p_defective_den": 11,
+            "p_defective_num": 10
+          }
+        },
+        "fold": 3,
+        "held_out_ids": [
+          "django__django-11532",
+          "django__django-13512",
+          "django__django-13807",
+          "django__django-14373",
+          "django__django-14752",
+          "django__django-15104",
+          "django__django-15382",
+          "django__django-15957",
+          "django__django-16454",
+          "django__django-16950",
+          "pydata__xarray-6744"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 3,
+            "n_confirmed_defective": 3,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 3,
+            "n_unknown": 0,
+            "p_defective": 0.8,
+            "p_defective_den": 5,
+            "p_defective_num": 4
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 1,
+            "n_training_labels": 1,
+            "n_unknown": 0,
+            "p_defective": 0.3333333333333333,
+            "p_defective_den": 3,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 15,
+            "n_confirmed_defective": 15,
+            "n_confirmed_pass": 6,
+            "n_training_labels": 21,
+            "n_unknown": 8,
+            "p_defective": 0.6956521739130435,
+            "p_defective_den": 23,
+            "p_defective_num": 16
+          },
+          "system_fallback": {
+            "d_training_defective": 7,
+            "n_confirmed_defective": 7,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 7,
+            "n_unknown": 7,
+            "p_defective": 0.8888888888888888,
+            "p_defective_den": 9,
+            "p_defective_num": 8
+          }
+        },
+        "fold": 4,
+        "held_out_ids": [
+          "django__django-13212",
+          "django__django-13516",
+          "django__django-13809",
+          "django__django-14434",
+          "django__django-14787",
+          "django__django-15161",
+          "django__django-15525",
+          "django__django-15973",
+          "django__django-16569",
+          "django__django-17084",
+          "scikit-learn__scikit-learn-14894"
+        ]
+      }
+    ],
+    "dsflash__unknown_as_defective": [
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 1,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "explicit_defer": {
+            "d_training_defective": 3,
+            "n_confirmed_defective": 3,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 3,
+            "n_unknown": 0,
+            "p_defective": 0.8,
+            "p_defective_den": 5,
+            "p_defective_num": 4
+          },
+          "pass_1": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 1,
+            "n_training_labels": 2,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 4,
+            "p_defective_num": 2
+          },
+          "pass_2": {
+            "d_training_defective": 17,
+            "n_confirmed_defective": 9,
+            "n_confirmed_pass": 5,
+            "n_training_labels": 22,
+            "n_unknown": 8,
+            "p_defective": 0.75,
+            "p_defective_den": 24,
+            "p_defective_num": 18
+          },
+          "system_fallback": {
+            "d_training_defective": 18,
+            "n_confirmed_defective": 10,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 18,
+            "n_unknown": 8,
+            "p_defective": 0.95,
+            "p_defective_den": 20,
+            "p_defective_num": 19
+          }
+        },
+        "fold": 0,
+        "held_out_ids": [
+          "astropy__astropy-14365",
+          "django__django-13401",
+          "django__django-13551",
+          "django__django-14011",
+          "django__django-14500",
+          "django__django-14855",
+          "django__django-15277",
+          "django__django-15629",
+          "django__django-16082",
+          "django__django-16612",
+          "django__django-17087",
+          "sympy__sympy-13647"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 1,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "explicit_defer": {
+            "d_training_defective": 2,
+            "n_confirmed_defective": 2,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 2,
+            "n_unknown": 0,
+            "p_defective": 0.75,
+            "p_defective_den": 4,
+            "p_defective_num": 3
+          },
+          "pass_1": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 1,
+            "n_training_labels": 2,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 4,
+            "p_defective_num": 2
+          },
+          "pass_2": {
+            "d_training_defective": 21,
+            "n_confirmed_defective": 11,
+            "n_confirmed_pass": 5,
+            "n_training_labels": 26,
+            "n_unknown": 10,
+            "p_defective": 0.7857142857142857,
+            "p_defective_den": 28,
+            "p_defective_num": 22
+          },
+          "system_fallback": {
+            "d_training_defective": 15,
+            "n_confirmed_defective": 8,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 15,
+            "n_unknown": 7,
+            "p_defective": 0.9411764705882353,
+            "p_defective_den": 17,
+            "p_defective_num": 16
+          }
+        },
+        "fold": 1,
+        "held_out_ids": [
+          "astropy__astropy-14995",
+          "django__django-13406",
+          "django__django-13568",
+          "django__django-14017",
+          "django__django-14580",
+          "django__django-14999",
+          "django__django-15280",
+          "django__django-15814",
+          "django__django-16145",
+          "django__django-16631",
+          "psf__requests-1766",
+          "sympy__sympy-18189"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 1,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "explicit_defer": {
+            "d_training_defective": 3,
+            "n_confirmed_defective": 3,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 3,
+            "n_unknown": 0,
+            "p_defective": 0.8,
+            "p_defective_den": 5,
+            "p_defective_num": 4
+          },
+          "pass_1": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 0,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "pass_2": {
+            "d_training_defective": 20,
+            "n_confirmed_defective": 11,
+            "n_confirmed_pass": 3,
+            "n_training_labels": 23,
+            "n_unknown": 9,
+            "p_defective": 0.84,
+            "p_defective_den": 25,
+            "p_defective_num": 21
+          },
+          "system_fallback": {
+            "d_training_defective": 18,
+            "n_confirmed_defective": 10,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 18,
+            "n_unknown": 8,
+            "p_defective": 0.95,
+            "p_defective_den": 20,
+            "p_defective_num": 19
+          }
+        },
+        "fold": 2,
+        "held_out_ids": [
+          "django__django-11451",
+          "django__django-13410",
+          "django__django-13741",
+          "django__django-14089",
+          "django__django-14608",
+          "django__django-15037",
+          "django__django-15315",
+          "django__django-15930",
+          "django__django-16263",
+          "django__django-16819",
+          "psf__requests-2317",
+          "sympy__sympy-18698"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 1,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "explicit_defer": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 0,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "pass_1": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 1,
+            "n_training_labels": 2,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 4,
+            "p_defective_num": 2
+          },
+          "pass_2": {
+            "d_training_defective": 19,
+            "n_confirmed_defective": 14,
+            "n_confirmed_pass": 5,
+            "n_training_labels": 24,
+            "n_unknown": 5,
+            "p_defective": 0.7692307692307693,
+            "p_defective_den": 26,
+            "p_defective_num": 20
+          },
+          "system_fallback": {
+            "d_training_defective": 19,
+            "n_confirmed_defective": 9,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 19,
+            "n_unknown": 10,
+            "p_defective": 0.9523809523809523,
+            "p_defective_den": 21,
+            "p_defective_num": 20
+          }
+        },
+        "fold": 3,
+        "held_out_ids": [
+          "django__django-11532",
+          "django__django-13512",
+          "django__django-13807",
+          "django__django-14373",
+          "django__django-14752",
+          "django__django-15104",
+          "django__django-15382",
+          "django__django-15957",
+          "django__django-16454",
+          "django__django-16950",
+          "pydata__xarray-6744"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 3,
+            "n_confirmed_defective": 3,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 3,
+            "n_unknown": 0,
+            "p_defective": 0.8,
+            "p_defective_den": 5,
+            "p_defective_num": 4
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 1,
+            "n_training_labels": 1,
+            "n_unknown": 0,
+            "p_defective": 0.3333333333333333,
+            "p_defective_den": 3,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 23,
+            "n_confirmed_defective": 15,
+            "n_confirmed_pass": 6,
+            "n_training_labels": 29,
+            "n_unknown": 8,
+            "p_defective": 0.7741935483870968,
+            "p_defective_den": 31,
+            "p_defective_num": 24
+          },
+          "system_fallback": {
+            "d_training_defective": 14,
+            "n_confirmed_defective": 7,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 14,
+            "n_unknown": 7,
+            "p_defective": 0.9375,
+            "p_defective_den": 16,
+            "p_defective_num": 15
+          }
+        },
+        "fold": 4,
+        "held_out_ids": [
+          "django__django-13212",
+          "django__django-13516",
+          "django__django-13809",
+          "django__django-14434",
+          "django__django-14787",
+          "django__django-15161",
+          "django__django-15525",
+          "django__django-15973",
+          "django__django-16569",
+          "django__django-17084",
+          "scikit-learn__scikit-learn-14894"
+        ]
+      }
+    ],
+    "dsflash__unknown_as_pass": [
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 1,
+            "p_defective": 0.3333333333333333,
+            "p_defective_den": 3,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 3,
+            "n_confirmed_defective": 3,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 3,
+            "n_unknown": 0,
+            "p_defective": 0.8,
+            "p_defective_den": 5,
+            "p_defective_num": 4
+          },
+          "pass_1": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 1,
+            "n_training_labels": 2,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 4,
+            "p_defective_num": 2
+          },
+          "pass_2": {
+            "d_training_defective": 9,
+            "n_confirmed_defective": 9,
+            "n_confirmed_pass": 5,
+            "n_training_labels": 22,
+            "n_unknown": 8,
+            "p_defective": 0.4166666666666667,
+            "p_defective_den": 24,
+            "p_defective_num": 10
+          },
+          "system_fallback": {
+            "d_training_defective": 10,
+            "n_confirmed_defective": 10,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 18,
+            "n_unknown": 8,
+            "p_defective": 0.55,
+            "p_defective_den": 20,
+            "p_defective_num": 11
+          }
+        },
+        "fold": 0,
+        "held_out_ids": [
+          "astropy__astropy-14365",
+          "django__django-13401",
+          "django__django-13551",
+          "django__django-14011",
+          "django__django-14500",
+          "django__django-14855",
+          "django__django-15277",
+          "django__django-15629",
+          "django__django-16082",
+          "django__django-16612",
+          "django__django-17087",
+          "sympy__sympy-13647"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 1,
+            "p_defective": 0.3333333333333333,
+            "p_defective_den": 3,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 2,
+            "n_confirmed_defective": 2,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 2,
+            "n_unknown": 0,
+            "p_defective": 0.75,
+            "p_defective_den": 4,
+            "p_defective_num": 3
+          },
+          "pass_1": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 1,
+            "n_training_labels": 2,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 4,
+            "p_defective_num": 2
+          },
+          "pass_2": {
+            "d_training_defective": 11,
+            "n_confirmed_defective": 11,
+            "n_confirmed_pass": 5,
+            "n_training_labels": 26,
+            "n_unknown": 10,
+            "p_defective": 0.42857142857142855,
+            "p_defective_den": 28,
+            "p_defective_num": 12
+          },
+          "system_fallback": {
+            "d_training_defective": 8,
+            "n_confirmed_defective": 8,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 15,
+            "n_unknown": 7,
+            "p_defective": 0.5294117647058824,
+            "p_defective_den": 17,
+            "p_defective_num": 9
+          }
+        },
+        "fold": 1,
+        "held_out_ids": [
+          "astropy__astropy-14995",
+          "django__django-13406",
+          "django__django-13568",
+          "django__django-14017",
+          "django__django-14580",
+          "django__django-14999",
+          "django__django-15280",
+          "django__django-15814",
+          "django__django-16145",
+          "django__django-16631",
+          "psf__requests-1766",
+          "sympy__sympy-18189"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 1,
+            "p_defective": 0.3333333333333333,
+            "p_defective_den": 3,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 3,
+            "n_confirmed_defective": 3,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 3,
+            "n_unknown": 0,
+            "p_defective": 0.8,
+            "p_defective_den": 5,
+            "p_defective_num": 4
+          },
+          "pass_1": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 0,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "pass_2": {
+            "d_training_defective": 11,
+            "n_confirmed_defective": 11,
+            "n_confirmed_pass": 3,
+            "n_training_labels": 23,
+            "n_unknown": 9,
+            "p_defective": 0.48,
+            "p_defective_den": 25,
+            "p_defective_num": 12
+          },
+          "system_fallback": {
+            "d_training_defective": 10,
+            "n_confirmed_defective": 10,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 18,
+            "n_unknown": 8,
+            "p_defective": 0.55,
+            "p_defective_den": 20,
+            "p_defective_num": 11
+          }
+        },
+        "fold": 2,
+        "held_out_ids": [
+          "django__django-11451",
+          "django__django-13410",
+          "django__django-13741",
+          "django__django-14089",
+          "django__django-14608",
+          "django__django-15037",
+          "django__django-15315",
+          "django__django-15930",
+          "django__django-16263",
+          "django__django-16819",
+          "psf__requests-2317",
+          "sympy__sympy-18698"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 1,
+            "p_defective": 0.3333333333333333,
+            "p_defective_den": 3,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 0,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "pass_1": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 1,
+            "n_training_labels": 2,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 4,
+            "p_defective_num": 2
+          },
+          "pass_2": {
+            "d_training_defective": 14,
+            "n_confirmed_defective": 14,
+            "n_confirmed_pass": 5,
+            "n_training_labels": 24,
+            "n_unknown": 5,
+            "p_defective": 0.5769230769230769,
+            "p_defective_den": 26,
+            "p_defective_num": 15
+          },
+          "system_fallback": {
+            "d_training_defective": 9,
+            "n_confirmed_defective": 9,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 19,
+            "n_unknown": 10,
+            "p_defective": 0.47619047619047616,
+            "p_defective_den": 21,
+            "p_defective_num": 10
+          }
+        },
+        "fold": 3,
+        "held_out_ids": [
+          "django__django-11532",
+          "django__django-13512",
+          "django__django-13807",
+          "django__django-14373",
+          "django__django-14752",
+          "django__django-15104",
+          "django__django-15382",
+          "django__django-15957",
+          "django__django-16454",
+          "django__django-16950",
+          "pydata__xarray-6744"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 3,
+            "n_confirmed_defective": 3,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 3,
+            "n_unknown": 0,
+            "p_defective": 0.8,
+            "p_defective_den": 5,
+            "p_defective_num": 4
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 1,
+            "n_training_labels": 1,
+            "n_unknown": 0,
+            "p_defective": 0.3333333333333333,
+            "p_defective_den": 3,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 15,
+            "n_confirmed_defective": 15,
+            "n_confirmed_pass": 6,
+            "n_training_labels": 29,
+            "n_unknown": 8,
+            "p_defective": 0.5161290322580645,
+            "p_defective_den": 31,
+            "p_defective_num": 16
+          },
+          "system_fallback": {
+            "d_training_defective": 7,
+            "n_confirmed_defective": 7,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 14,
+            "n_unknown": 7,
+            "p_defective": 0.5,
+            "p_defective_den": 16,
+            "p_defective_num": 8
+          }
+        },
+        "fold": 4,
+        "held_out_ids": [
+          "django__django-13212",
+          "django__django-13516",
+          "django__django-13809",
+          "django__django-14434",
+          "django__django-14787",
+          "django__django-15161",
+          "django__django-15525",
+          "django__django-15973",
+          "django__django-16569",
+          "django__django-17084",
+          "scikit-learn__scikit-learn-14894"
+        ]
+      }
+    ],
+    "qwen4__confirmed_only": [
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 2,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 1,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 22,
+            "n_confirmed_defective": 22,
+            "n_confirmed_pass": 6,
+            "n_training_labels": 28,
+            "n_unknown": 14,
+            "p_defective": 0.7666666666666667,
+            "p_defective_den": 30,
+            "p_defective_num": 23
+          },
+          "system_fallback": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          }
+        },
+        "fold": 0,
+        "held_out_ids": [
+          "astropy__astropy-14365",
+          "django__django-13401",
+          "django__django-13551",
+          "django__django-14011",
+          "django__django-14500",
+          "django__django-14855",
+          "django__django-15277",
+          "django__django-15629",
+          "django__django-16082",
+          "django__django-16612",
+          "django__django-17087",
+          "sympy__sympy-13647"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 3,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 1,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 22,
+            "n_confirmed_defective": 22,
+            "n_confirmed_pass": 6,
+            "n_training_labels": 28,
+            "n_unknown": 14,
+            "p_defective": 0.7666666666666667,
+            "p_defective_den": 30,
+            "p_defective_num": 23
+          },
+          "system_fallback": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          }
+        },
+        "fold": 1,
+        "held_out_ids": [
+          "astropy__astropy-14995",
+          "django__django-13406",
+          "django__django-13568",
+          "django__django-14017",
+          "django__django-14580",
+          "django__django-14999",
+          "django__django-15280",
+          "django__django-15814",
+          "django__django-16145",
+          "django__django-16631",
+          "psf__requests-1766",
+          "sympy__sympy-18189"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 3,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 1,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 24,
+            "n_confirmed_defective": 24,
+            "n_confirmed_pass": 3,
+            "n_training_labels": 27,
+            "n_unknown": 14,
+            "p_defective": 0.8620689655172413,
+            "p_defective_den": 29,
+            "p_defective_num": 25
+          },
+          "system_fallback": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          }
+        },
+        "fold": 2,
+        "held_out_ids": [
+          "django__django-11451",
+          "django__django-13410",
+          "django__django-13741",
+          "django__django-14089",
+          "django__django-14608",
+          "django__django-15037",
+          "django__django-15315",
+          "django__django-15930",
+          "django__django-16263",
+          "django__django-16819",
+          "psf__requests-2317",
+          "sympy__sympy-18698"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 3,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 0,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 24,
+            "n_confirmed_defective": 24,
+            "n_confirmed_pass": 6,
+            "n_training_labels": 30,
+            "n_unknown": 13,
+            "p_defective": 0.78125,
+            "p_defective_den": 32,
+            "p_defective_num": 25
+          },
+          "system_fallback": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          }
+        },
+        "fold": 3,
+        "held_out_ids": [
+          "django__django-11532",
+          "django__django-13512",
+          "django__django-13807",
+          "django__django-14373",
+          "django__django-14752",
+          "django__django-15104",
+          "django__django-15382",
+          "django__django-15957",
+          "django__django-16454",
+          "django__django-16950",
+          "pydata__xarray-6744"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 1,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 1,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 24,
+            "n_confirmed_defective": 24,
+            "n_confirmed_pass": 7,
+            "n_training_labels": 31,
+            "n_unknown": 13,
+            "p_defective": 0.7575757575757576,
+            "p_defective_den": 33,
+            "p_defective_num": 25
+          },
+          "system_fallback": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          }
+        },
+        "fold": 4,
+        "held_out_ids": [
+          "django__django-13212",
+          "django__django-13516",
+          "django__django-13809",
+          "django__django-14434",
+          "django__django-14787",
+          "django__django-15161",
+          "django__django-15525",
+          "django__django-15973",
+          "django__django-16569",
+          "django__django-17084",
+          "scikit-learn__scikit-learn-14894"
+        ]
+      }
+    ],
+    "qwen4__unknown_as_defective": [
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 2,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 2,
+            "n_unknown": 2,
+            "p_defective": 0.75,
+            "p_defective_den": 4,
+            "p_defective_num": 3
+          },
+          "explicit_defer": {
+            "d_training_defective": 2,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 2,
+            "n_unknown": 1,
+            "p_defective": 0.75,
+            "p_defective_den": 4,
+            "p_defective_num": 3
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 36,
+            "n_confirmed_defective": 22,
+            "n_confirmed_pass": 6,
+            "n_training_labels": 42,
+            "n_unknown": 14,
+            "p_defective": 0.8409090909090909,
+            "p_defective_den": 44,
+            "p_defective_num": 37
+          },
+          "system_fallback": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          }
+        },
+        "fold": 0,
+        "held_out_ids": [
+          "astropy__astropy-14365",
+          "django__django-13401",
+          "django__django-13551",
+          "django__django-14011",
+          "django__django-14500",
+          "django__django-14855",
+          "django__django-15277",
+          "django__django-15629",
+          "django__django-16082",
+          "django__django-16612",
+          "django__django-17087",
+          "sympy__sympy-13647"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 3,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 3,
+            "n_unknown": 3,
+            "p_defective": 0.8,
+            "p_defective_den": 5,
+            "p_defective_num": 4
+          },
+          "explicit_defer": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 1,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 36,
+            "n_confirmed_defective": 22,
+            "n_confirmed_pass": 6,
+            "n_training_labels": 42,
+            "n_unknown": 14,
+            "p_defective": 0.8409090909090909,
+            "p_defective_den": 44,
+            "p_defective_num": 37
+          },
+          "system_fallback": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          }
+        },
+        "fold": 1,
+        "held_out_ids": [
+          "astropy__astropy-14995",
+          "django__django-13406",
+          "django__django-13568",
+          "django__django-14017",
+          "django__django-14580",
+          "django__django-14999",
+          "django__django-15280",
+          "django__django-15814",
+          "django__django-16145",
+          "django__django-16631",
+          "psf__requests-1766",
+          "sympy__sympy-18189"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 3,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 3,
+            "n_unknown": 3,
+            "p_defective": 0.8,
+            "p_defective_den": 5,
+            "p_defective_num": 4
+          },
+          "explicit_defer": {
+            "d_training_defective": 2,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 2,
+            "n_unknown": 1,
+            "p_defective": 0.75,
+            "p_defective_den": 4,
+            "p_defective_num": 3
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 38,
+            "n_confirmed_defective": 24,
+            "n_confirmed_pass": 3,
+            "n_training_labels": 41,
+            "n_unknown": 14,
+            "p_defective": 0.9069767441860465,
+            "p_defective_den": 43,
+            "p_defective_num": 39
+          },
+          "system_fallback": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          }
+        },
+        "fold": 2,
+        "held_out_ids": [
+          "django__django-11451",
+          "django__django-13410",
+          "django__django-13741",
+          "django__django-14089",
+          "django__django-14608",
+          "django__django-15037",
+          "django__django-15315",
+          "django__django-15930",
+          "django__django-16263",
+          "django__django-16819",
+          "psf__requests-2317",
+          "sympy__sympy-18698"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 3,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 3,
+            "n_unknown": 3,
+            "p_defective": 0.8,
+            "p_defective_den": 5,
+            "p_defective_num": 4
+          },
+          "explicit_defer": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 0,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 37,
+            "n_confirmed_defective": 24,
+            "n_confirmed_pass": 6,
+            "n_training_labels": 43,
+            "n_unknown": 13,
+            "p_defective": 0.8444444444444444,
+            "p_defective_den": 45,
+            "p_defective_num": 38
+          },
+          "system_fallback": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          }
+        },
+        "fold": 3,
+        "held_out_ids": [
+          "django__django-11532",
+          "django__django-13512",
+          "django__django-13807",
+          "django__django-14373",
+          "django__django-14752",
+          "django__django-15104",
+          "django__django-15382",
+          "django__django-15957",
+          "django__django-16454",
+          "django__django-16950",
+          "pydata__xarray-6744"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 1,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "explicit_defer": {
+            "d_training_defective": 2,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 2,
+            "n_unknown": 1,
+            "p_defective": 0.75,
+            "p_defective_den": 4,
+            "p_defective_num": 3
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 37,
+            "n_confirmed_defective": 24,
+            "n_confirmed_pass": 7,
+            "n_training_labels": 44,
+            "n_unknown": 13,
+            "p_defective": 0.8260869565217391,
+            "p_defective_den": 46,
+            "p_defective_num": 38
+          },
+          "system_fallback": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          }
+        },
+        "fold": 4,
+        "held_out_ids": [
+          "django__django-13212",
+          "django__django-13516",
+          "django__django-13809",
+          "django__django-14434",
+          "django__django-14787",
+          "django__django-15161",
+          "django__django-15525",
+          "django__django-15973",
+          "django__django-16569",
+          "django__django-17084",
+          "scikit-learn__scikit-learn-14894"
+        ]
+      }
+    ],
+    "qwen4__unknown_as_pass": [
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 2,
+            "n_unknown": 2,
+            "p_defective": 0.25,
+            "p_defective_den": 4,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 2,
+            "n_unknown": 1,
+            "p_defective": 0.5,
+            "p_defective_den": 4,
+            "p_defective_num": 2
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 22,
+            "n_confirmed_defective": 22,
+            "n_confirmed_pass": 6,
+            "n_training_labels": 42,
+            "n_unknown": 14,
+            "p_defective": 0.5227272727272727,
+            "p_defective_den": 44,
+            "p_defective_num": 23
+          },
+          "system_fallback": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          }
+        },
+        "fold": 0,
+        "held_out_ids": [
+          "astropy__astropy-14365",
+          "django__django-13401",
+          "django__django-13551",
+          "django__django-14011",
+          "django__django-14500",
+          "django__django-14855",
+          "django__django-15277",
+          "django__django-15629",
+          "django__django-16082",
+          "django__django-16612",
+          "django__django-17087",
+          "sympy__sympy-13647"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 3,
+            "n_unknown": 3,
+            "p_defective": 0.2,
+            "p_defective_den": 5,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 1,
+            "p_defective": 0.3333333333333333,
+            "p_defective_den": 3,
+            "p_defective_num": 1
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 22,
+            "n_confirmed_defective": 22,
+            "n_confirmed_pass": 6,
+            "n_training_labels": 42,
+            "n_unknown": 14,
+            "p_defective": 0.5227272727272727,
+            "p_defective_den": 44,
+            "p_defective_num": 23
+          },
+          "system_fallback": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          }
+        },
+        "fold": 1,
+        "held_out_ids": [
+          "astropy__astropy-14995",
+          "django__django-13406",
+          "django__django-13568",
+          "django__django-14017",
+          "django__django-14580",
+          "django__django-14999",
+          "django__django-15280",
+          "django__django-15814",
+          "django__django-16145",
+          "django__django-16631",
+          "psf__requests-1766",
+          "sympy__sympy-18189"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 3,
+            "n_unknown": 3,
+            "p_defective": 0.2,
+            "p_defective_den": 5,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 2,
+            "n_unknown": 1,
+            "p_defective": 0.5,
+            "p_defective_den": 4,
+            "p_defective_num": 2
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 24,
+            "n_confirmed_defective": 24,
+            "n_confirmed_pass": 3,
+            "n_training_labels": 41,
+            "n_unknown": 14,
+            "p_defective": 0.5813953488372093,
+            "p_defective_den": 43,
+            "p_defective_num": 25
+          },
+          "system_fallback": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          }
+        },
+        "fold": 2,
+        "held_out_ids": [
+          "django__django-11451",
+          "django__django-13410",
+          "django__django-13741",
+          "django__django-14089",
+          "django__django-14608",
+          "django__django-15037",
+          "django__django-15315",
+          "django__django-15930",
+          "django__django-16263",
+          "django__django-16819",
+          "psf__requests-2317",
+          "sympy__sympy-18698"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 3,
+            "n_unknown": 3,
+            "p_defective": 0.2,
+            "p_defective_den": 5,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 0,
+            "p_defective": 0.6666666666666666,
+            "p_defective_den": 3,
+            "p_defective_num": 2
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 24,
+            "n_confirmed_defective": 24,
+            "n_confirmed_pass": 6,
+            "n_training_labels": 43,
+            "n_unknown": 13,
+            "p_defective": 0.5555555555555556,
+            "p_defective_den": 45,
+            "p_defective_num": 25
+          },
+          "system_fallback": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          }
+        },
+        "fold": 3,
+        "held_out_ids": [
+          "django__django-11532",
+          "django__django-13512",
+          "django__django-13807",
+          "django__django-14373",
+          "django__django-14752",
+          "django__django-15104",
+          "django__django-15382",
+          "django__django-15957",
+          "django__django-16454",
+          "django__django-16950",
+          "pydata__xarray-6744"
+        ]
+      },
+      {
+        "buckets": {
+          "any_fail": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 1,
+            "n_unknown": 1,
+            "p_defective": 0.3333333333333333,
+            "p_defective_den": 3,
+            "p_defective_num": 1
+          },
+          "explicit_defer": {
+            "d_training_defective": 1,
+            "n_confirmed_defective": 1,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 2,
+            "n_unknown": 1,
+            "p_defective": 0.5,
+            "p_defective_den": 4,
+            "p_defective_num": 2
+          },
+          "pass_1": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          },
+          "pass_2": {
+            "d_training_defective": 24,
+            "n_confirmed_defective": 24,
+            "n_confirmed_pass": 7,
+            "n_training_labels": 44,
+            "n_unknown": 13,
+            "p_defective": 0.5434782608695652,
+            "p_defective_den": 46,
+            "p_defective_num": 25
+          },
+          "system_fallback": {
+            "d_training_defective": 0,
+            "n_confirmed_defective": 0,
+            "n_confirmed_pass": 0,
+            "n_training_labels": 0,
+            "n_unknown": 0,
+            "p_defective": 0.5,
+            "p_defective_den": 2,
+            "p_defective_num": 1
+          }
+        },
+        "fold": 4,
+        "held_out_ids": [
+          "django__django-13212",
+          "django__django-13516",
+          "django__django-13809",
+          "django__django-14434",
+          "django__django-14787",
+          "django__django-15161",
+          "django__django-15525",
+          "django__django-15973",
+          "django__django-16569",
+          "django__django-17084",
+          "scikit-learn__scikit-learn-14894"
+        ]
+      }
+    ]
+  },
+  "schema_version": "1.0",
+  "step": "T167-39"
+}

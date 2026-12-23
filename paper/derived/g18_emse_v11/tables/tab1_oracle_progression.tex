@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Four-stage analysis progression of ground-truth isolation oracle attribution across all \PoolTotalTasks{} reused-pool instances (v2--v3 execute dual-stage containers; v4 is an offline rule replay over identical v3 logs).}
+\label{tab:oracle_progression}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrl}
+\toprule
+Analysis Stage & Pass & Defective & Unknown & Adjudicated & Key Harness / Rule Change \\
+\midrule
+Legacy summary (no patch load) & 0 & 4 & 54 & 4/58 & Prior 3-state summary without official \texttt{test\_patch} \\
+Dual-stage container run (v2) & 1 & 21 & 36 & 22/58 & Official \texttt{test\_patch} + baseline control \\
+Django-fixed container run (v3) & 7 & 31 & 20 & 38/58 & Py3.11+ IDs + AST docstrings + F2P err$\to$pass \\
+Conservative replay rule (v4) & 7 & 30 & 21 & 37/58 & Offline replay: broken-P2P restricted to PASS$\to$FAIL \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\raggedright\footnotesize Notes: All \OraclePhaseLogs{} archived phase logs verify SHA-256. Under v4 replay, only \texttt{psf\_\_requests-1766} flips to unknown (\ReqsSeventeenNTests{} persistent offline DNS failures); disabling baseline F2P error$\to$pass leaves \OracleVFourNoEToPAdj{}/\PoolTotalTasks{} adjudicated. Active formal P0 eligibility is \PZeroValidTotal{}/\PoolTotalTasks{} (\PZeroFullCovPct{} full pool; \PZeroValidTotal{}/\PZeroDenomTotal{} = \PZeroInfraValidPct{} determinable). Django AST docstring resolution resolved \DocResolvedOcc{} occurrences across \DocResolvedTasks{} tasks while refusing \DocAmbigOcc{} ambiguous occurrences (\DocAmbigUnique{} unique strings).
+\end{table}

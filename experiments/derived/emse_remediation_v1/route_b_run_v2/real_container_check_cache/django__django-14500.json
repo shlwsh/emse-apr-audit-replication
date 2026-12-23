@@ -1,0 +1,57 @@
+{
+  "migrations.test_commands.AppLabelErrorTests.test_makemigrations_app_name_specified_as_label": {
+    "category": "direct_reg",
+    "check_id": "migrations.test_commands.AppLabelErrorTests.test_makemigrations_app_name_specified_as_label",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.071s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 7.852
+  },
+  "migrations.test_commands.AppLabelErrorTests.test_makemigrations_nonexistent_app_label": {
+    "category": "direct_reg",
+    "check_id": "migrations.test_commands.AppLabelErrorTests.test_makemigrations_nonexistent_app_label",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.020s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 3.451
+  },
+  "migrations.test_executor.ExecutorTests.test_apply_all_replaced_marks_replacement_as_applied": {
+    "category": "direct_reg",
+    "check_id": "migrations.test_executor.ExecutorTests.test_apply_all_replaced_marks_replacement_as_applied",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\nCreating test database for alias 'other'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.411s\n\nOK\nDestroying test database for alias 'default'...\nDestroying test database for alias 'other'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 8.845
+  },
+  "migrations.test_executor.ExecutorTests.test_atomic_operation_in_non_atomic_migration": {
+    "category": "direct_reg",
+    "check_id": "migrations.test_executor.ExecutorTests.test_atomic_operation_in_non_atomic_migration",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\nCreating test database for alias 'other'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.415s\n\nOK\nDestroying test database for alias 'default'...\nDestroying test database for alias 'other'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 8.763
+  },
+  "migrations.test_executor.ExecutorTests.test_custom_user": {
+    "category": "direct_reg",
+    "check_id": "migrations.test_executor.ExecutorTests.test_custom_user",
+    "exit_code": 0,
+    "outcome": "passed",
+    "patch_sha256": "09566fbf5359caa6816f52acfbef627623c3091d5be4f7b4047543cefc037e38",
+    "stderr_tail": "Creating test database for alias 'default'...\nCreating test database for alias 'other'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.782s\n\nOK\nDestroying test database for alias 'default'...\nDestroying test database for alias 'other'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 9.427
+  },
+  "migrations.test_executor.ExecutorTests.test_detect_soft_applied_add_field_manytomanyfield": {
+    "category": "direct_reg",
+    "check_id": "migrations.test_executor.ExecutorTests.test_detect_soft_applied_add_field_manytomanyfield",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\nCreating test database for alias 'other'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.561s\n\nOK\nDestroying test database for alias 'default'...\nDestroying test database for alias 'other'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 4.689
+  }
+}

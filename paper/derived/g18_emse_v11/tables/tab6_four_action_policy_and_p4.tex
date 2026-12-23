@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering
+\caption{Mutually exclusive four-action policy evaluation (round 1). Loss Bounds report per-task [Lower, Upper] loss over allowed truth assignments for the \emph{fixed} action vector (not ordered as O--P).}
+\label{tab:four_actions_p4}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrrcc}
+\toprule
+Model & Policy (Fit Mode) & $N_{\text{eval}}$ & Accept & Reject & Exp.\ Defer & Fallback & Loss Bounds [Lo, Hi] & Sel.\ Risk Bounds \\
+\midrule
+Qwen4-Local & \texttt{Always\_Defer} & 58 & 0 & 0 & 58 & 0 & [0.500, 0.500] & NA \\
+Qwen4-Local & $A_{\text{no\_skill}}$ & 58 & 50 & 3 & 5 & 0 & [1.836, 3.112] & [0.520, 0.860] \\
+Qwen4-Local & $C_{\text{full}}$ & 58 & 53 & 3 & 2 & 0 & [2.017, 3.293] & [0.547, 0.868] \\
+Qwen4-Local & \texttt{SimpleTwoChecks} & 58 & 53 & 3 & 2 & 0 & [2.017, 3.293] & [0.547, 0.868] \\
+Qwen4-Local & \texttt{P4} (confirmed only) & 37 & 0 & 36 & 1 & 0 & [0.392, 0.392] & NA \\
+Qwen4-Local & \texttt{P4} (unk=def fit) & 58 & 0 & 54 & 4 & 0 & [0.276, 0.897] & NA \\
+Qwen4-Local & \texttt{P4} (unk=pass fit) & 58 & 0 & 0 & 58 & 0 & [0.500, 0.500] & NA \\
+DeepSeek-Flash & \texttt{Always\_Defer} & 58 & 0 & 0 & 58 & 0 & [0.500, 0.500] & NA \\
+DeepSeek-Flash & $A_{\text{no\_skill}}$ & 58 & 37 & 2 & 4 & 15 & [1.405, 2.302] & [0.486, 0.811] \\
+DeepSeek-Flash & $C_{\text{full}}$ & 58 & 33 & 1 & 3 & 21 & [1.310, 2.034] & [0.485, 0.788] \\
+DeepSeek-Flash & \texttt{SimpleTwoChecks} & 58 & 31 & 1 & 5 & 21 & [1.259, 1.983] & [0.484, 0.806] \\
+DeepSeek-Flash & \texttt{P4} (confirmed only) & 37 & 0 & 8 & 18 & 11 & [0.554, 0.554] & NA \\
+DeepSeek-Flash & \texttt{P4} (unk=def fit) & 58 & 0 & 32 & 5 & 21 & [0.431, 0.776] & NA \\
+DeepSeek-Flash & \texttt{P4} (unk=pass fit) & 58 & 0 & 1 & 36 & 21 & [0.491, 0.491] & NA \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\raggedright\footnotesize Notes: \texttt{P4} assigns fixed round-robin folds (sorted \PoolTotalTasks{} task IDs, zero-based index mod 5) \emph{before} mode filtering, smooths five action buckets (\texttt{any\_fail}, \texttt{pass\_1}, \texttt{pass\_2}, \texttt{explicit\_defer}, \texttt{system\_fallback}) with Beta(1,1) posterior $p=(d+1)/(n+2)$ ($d$=defective, $n$=included training labels; empty bucket $p=1/2$). \textbf{System-fallback priority:} invalid/truncated records are routed directly to \texttt{system\_fallback\_defer} (loss $0.5$) before loss minimization; only the four non-fallback buckets pick $\min\{4p, 2(1-p), 0.5\}$ (tie-break order: accept $>$ reject $>$ explicit defer; accept iff $p\le 1/8$, reject iff $p\ge 3/4$; both defer actions incur loss $0.5$). Conditional selective risk is \texttt{NA} when Accept = 0 (structured reason \texttt{zero\_accepted\_tasks} in cell map and evaluator output; noted in registry record notes). Under Qwen4 \texttt{P4} (unk=pass fit), max $P(\text{pass})$ is \QwenPFOptAllMax{} across all training buckets and \QwenPFOptPopMax{} across populated held-out non-fallback buckets.
+\end{table}

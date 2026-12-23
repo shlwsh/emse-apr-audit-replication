@@ -1,0 +1,38 @@
+{
+  "contenttypes_tests.test_fields.GenericForeignKeyTests.test_get_content_type_no_arguments": {
+    "category": "direct_reg",
+    "check_id": "contenttypes_tests.test_fields.GenericForeignKeyTests.test_get_content_type_no_arguments",
+    "exit_code": 1,
+    "outcome": "failed",
+    "stderr_tail": "/functional.py\", line 56, in __get__\n    res = instance.__dict__[self.name] = self.func(instance)\n  File \"/testbed/django/db/models/fields/__init__.py\", line 617, in validators\n    return [*self.default_validators, *self._validators]\nAttributeError: 'CharField' object has no attribute '_validators'\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\n",
+    "wall_s": 6.9
+  },
+  "contenttypes_tests.test_fields.GenericForeignKeyTests.test_get_object_cache_respects_deleted_objects": {
+    "category": "direct_reg",
+    "check_id": "contenttypes_tests.test_fields.GenericForeignKeyTests.test_get_object_cache_respects_deleted_objects",
+    "exit_code": 1,
+    "outcome": "failed",
+    "stderr_tail": "/functional.py\", line 56, in __get__\n    res = instance.__dict__[self.name] = self.func(instance)\n  File \"/testbed/django/db/models/fields/__init__.py\", line 617, in validators\n    return [*self.default_validators, *self._validators]\nAttributeError: 'CharField' object has no attribute '_validators'\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\n",
+    "wall_s": 2.365
+  },
+  "invalid_models_tests.test_ordinary_fields.AutoFieldTests.test_max_length_warning": {
+    "category": "direct_reg",
+    "check_id": "invalid_models_tests.test_ordinary_fields.AutoFieldTests.test_max_length_warning",
+    "exit_code": 1,
+    "outcome": "failed",
+    "stderr_tail": "/functional.py\", line 56, in __get__\n    res = instance.__dict__[self.name] = self.func(instance)\n  File \"/testbed/django/db/models/fields/__init__.py\", line 617, in validators\n    return [*self.default_validators, *self._validators]\nAttributeError: 'CharField' object has no attribute '_validators'\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\n",
+    "wall_s": 7.067
+  },
+  "invalid_models_tests.test_ordinary_fields.AutoFieldTests.test_valid_case": {
+    "category": "direct_reg",
+    "check_id": "invalid_models_tests.test_ordinary_fields.AutoFieldTests.test_valid_case",
+    "exit_code": 1,
+    "outcome": "failed",
+    "stderr_tail": "/functional.py\", line 56, in __get__\n    res = instance.__dict__[self.name] = self.func(instance)\n  File \"/testbed/django/db/models/fields/__init__.py\", line 617, in validators\n    return [*self.default_validators, *self._validators]\nAttributeError: 'CharField' object has no attribute '_validators'\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\n",
+    "wall_s": 2.463
+  }
+}

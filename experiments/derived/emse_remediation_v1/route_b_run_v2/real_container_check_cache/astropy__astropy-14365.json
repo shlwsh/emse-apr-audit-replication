@@ -1,0 +1,38 @@
+{
+  "astropy/io/ascii/tests/test_qdp.py::test_get_lines_from_qdp": {
+    "category": "direct_reg",
+    "check_id": "astropy/io/ascii/tests/test_qdp.py::test_get_lines_from_qdp",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "<frozen importlib._bootstrap>:228: RuntimeWarning: numpy.ndarray size changed, may indicate binary incompatibility. Expected 80 from C header, got 96 from PyObject\n",
+    "stdout_tail": "Internet access disabled\n.                                                                        [100%]\n1 passed in 0.29s\n",
+    "wall_s": 18.61
+  },
+  "astropy/io/ascii/tests/test_qdp.py::test_get_tables_from_qdp_file": {
+    "category": "direct_reg",
+    "check_id": "astropy/io/ascii/tests/test_qdp.py::test_get_tables_from_qdp_file",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "<frozen importlib._bootstrap>:228: RuntimeWarning: numpy.ndarray size changed, may indicate binary incompatibility. Expected 80 from C header, got 96 from PyObject\n",
+    "stdout_tail": "Internet access disabled\n.                                                                        [100%]\n1 passed in 0.33s\n",
+    "wall_s": 18.344
+  },
+  "astropy/io/ascii/tests/test_qdp.py::test_read_example": {
+    "category": "direct_reg",
+    "check_id": "astropy/io/ascii/tests/test_qdp.py::test_read_example",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "<frozen importlib._bootstrap>:228: RuntimeWarning: numpy.ndarray size changed, may indicate binary incompatibility. Expected 80 from C header, got 96 from PyObject\n",
+    "stdout_tail": "Internet access disabled\n.                                                                        [100%]\n1 passed in 0.19s\n",
+    "wall_s": 8.253
+  },
+  "astropy/io/ascii/tests/test_qdp.py::test_read_write_simple": {
+    "category": "direct_reg",
+    "check_id": "astropy/io/ascii/tests/test_qdp.py::test_read_write_simple",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "<frozen importlib._bootstrap>:228: RuntimeWarning: numpy.ndarray size changed, may indicate binary incompatibility. Expected 80 from C header, got 96 from PyObject\n",
+    "stdout_tail": "Internet access disabled\n.                                                                        [100%]\n1 passed in 0.17s\n",
+    "wall_s": 8.012
+  }
+}

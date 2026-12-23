@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Aligned task-level and auxiliary pair-weighted decision-loss contrasts ($\Delta L = L(C_{\text{full}}) - L(\text{control})$) under the conservative v4 oracle, conditional on the historical check cache. Point estimates use \texttt{unknown\_as\_defective} coding.}
+\label{tab:estimands_bounds}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llccccccc}
+\toprule
+Model & Contrast & $N_t / N_p$ & Task $\Delta L$ (unk=def) & Pair $\Delta L$ (unk=def) & $p_{\text{raw}}$ & $p_{\text{Holm}}$ & Tight Truth Bounds & Joint Manski Bounds \\
+\midrule
+Qwen4-Local & $C_{\text{full}}$ vs.\ $C_{\text{neutral}}$ & 58/174 & +0.0201 & +0.0201 & 1.000 & 1.000 & [+0.0201, +0.0201] & [+0.0201, +0.0201] \\
+Qwen4-Local & $C_{\text{full}}$ vs.\ $A_{\text{no\_skill}}$ & 58/174 & +0.2011 & +0.2011 & 0.125 & --- & [+0.2011, +0.2011] & [+0.2011, +0.2011] \\
+DeepSeek-Flash & $C_{\text{full}}$ vs.\ $C_{\text{neutral}}$ & 43/87 & +0.0484 & -0.0057 & 0.844 & 1.000 & [+0.0174, +0.1105] & [-1.3075, +1.3822] \\
+DeepSeek-Flash & $C_{\text{full}}$ vs.\ $A_{\text{no\_skill}}$ & 40/91 & +0.0187 & -0.0714 & 0.922 & --- & [-0.0312, +0.0854] & [-1.4023, +1.2644] \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\raggedright\footnotesize Notes: Under \texttt{unknown\_as\_pass}, DeepSeek-Flash primary estimates are both positive (\DsPrimaryTaskOpt{} task / \DsPrimaryPairOpt{} pair). Exhaustive logical truth enumerations (not probabilities) show opposite signs in \DsPrimOppCombos{}/\DsPrimTotalCombos{} primary and \DsCvsAOppCombos{}/\DsCvsATotalCombos{} auxiliary combinations. DeepSeek repeat completeness ($r=0/1/2/3$): \DsRepDistZero{}/\DsRepDistOne{}/\DsRepDistTwo{}/\DsRepDistThree{} tasks (\DsNoValidPairTasks{} zero valid pairs, \DsPartialPairTasks{} partial, \DsAnyTruncPairTasks{} $\ge 1$ truncated; \DsFiveArmTruncated{}/\ProtoDsSessionCount{} five-arm sessions truncated). Exact two-sided sign-flip tests assume task-level symmetry and remain descriptive under Django clustering ($N_{\text{eff}}=\PoolEffectiveN{} < 142$); 10,000-draw MC diagnostic gives $p=\DsPrimPMc$ for DeepSeek primary. Holm covers the two primary contrasts only.
+\end{table}

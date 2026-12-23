@@ -1,0 +1,57 @@
+{
+  "artifact": "paper/derived/g18_emse_v11/tables/tab1_oracle_progression.tex",
+  "artifact_sha256": "25cc4b0aaecc6f6e3cad6cd39c25d7437fbe91a6c5941e223dbaf0caccd82f5c",
+  "auxiliary_label_result_ids": [],
+  "auxiliary_label_uses": {},
+  "consumed_result_ids": [
+    "RQ0_G18_EMSE_V7_POOL_TOTAL",
+    "RQ1_G18_EMSE_V7_ORACLE_V1_ADJ",
+    "RQ1_G18_EMSE_V7_ORACLE_V1_DEF",
+    "RQ1_G18_EMSE_V7_ORACLE_V1_PASS",
+    "RQ1_G18_EMSE_V7_ORACLE_V1_UNK",
+    "RQ1_G18_EMSE_V7_ORACLE_V2_ADJ",
+    "RQ1_G18_EMSE_V7_ORACLE_V2_DEF",
+    "RQ1_G18_EMSE_V7_ORACLE_V2_PASS",
+    "RQ1_G18_EMSE_V7_ORACLE_V2_UNK",
+    "RQ1_G18_EMSE_V7_ORACLE_V3_ADJ",
+    "RQ1_G18_EMSE_V7_ORACLE_V3_DEF",
+    "RQ1_G18_EMSE_V7_ORACLE_V3_PASS",
+    "RQ1_G18_EMSE_V7_ORACLE_V3_UNK",
+    "RQ1_G18_EMSE_V7_ORACLE_V4_ADJ",
+    "RQ1_G18_EMSE_V7_ORACLE_V4_DEF",
+    "RQ1_G18_EMSE_V7_ORACLE_V4_PASS",
+    "RQ1_G18_EMSE_V7_ORACLE_V4_UNK"
+  ],
+  "generated_at": "2026-12-22T10:44:13Z",
+  "generator": "mypaper/experiments/scripts/export_g18_emse_v11_artifacts.py",
+  "generator_sha256": "56c4b11618221bd0c498709dfb8cb2a70fafd3de2ced5e81ec18a271ad0b4a5b",
+  "git_head": "cc0d1ec79dd74a9835da03fd5ddf7452c7924c0e",
+  "inputs": [
+    {
+      "path": "experiments/registry/result_registry.jsonl",
+      "sha256": "24dcf0f6d56d8d94d627669b08131ec18a7e9b1b23afdfd01246945aa0cba384"
+    }
+  ],
+  "mapped_cell_result_ids": [
+    "RQ0_G18_EMSE_V7_POOL_TOTAL",
+    "RQ1_G18_EMSE_V7_ORACLE_V1_ADJ",
+    "RQ1_G18_EMSE_V7_ORACLE_V1_DEF",
+    "RQ1_G18_EMSE_V7_ORACLE_V1_PASS",
+    "RQ1_G18_EMSE_V7_ORACLE_V1_UNK",
+    "RQ1_G18_EMSE_V7_ORACLE_V2_ADJ",
+    "RQ1_G18_EMSE_V7_ORACLE_V2_DEF",
+    "RQ1_G18_EMSE_V7_ORACLE_V2_PASS",
+    "RQ1_G18_EMSE_V7_ORACLE_V2_UNK",
+    "RQ1_G18_EMSE_V7_ORACLE_V3_ADJ",
+    "RQ1_G18_EMSE_V7_ORACLE_V3_DEF",
+    "RQ1_G18_EMSE_V7_ORACLE_V3_PASS",
+    "RQ1_G18_EMSE_V7_ORACLE_V3_UNK",
+    "RQ1_G18_EMSE_V7_ORACLE_V4_ADJ",
+    "RQ1_G18_EMSE_V7_ORACLE_V4_DEF",
+    "RQ1_G18_EMSE_V7_ORACLE_V4_PASS",
+    "RQ1_G18_EMSE_V7_ORACLE_V4_UNK"
+  ],
+  "python_version": "3.12.3",
+  "schema_version": "2.0",
+  "validation_only_result_ids": []
+}

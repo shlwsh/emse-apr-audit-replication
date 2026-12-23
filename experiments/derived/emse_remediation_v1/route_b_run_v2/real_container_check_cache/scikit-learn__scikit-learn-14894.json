@@ -1,0 +1,48 @@
+{
+  "sklearn/ensemble/tests/test_base.py::test_base": {
+    "category": "direct_reg",
+    "check_id": "sklearn/ensemble/tests/test_base.py::test_base",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "envs/testbed/lib/python3.6/importlib/_bootstrap.py:219: RuntimeWarning: numpy.ufunc size changed, may indicate binary incompatibility. Expected 192 from C header, got 216 from PyObject\n    return f(*args, **kwds)\n\n-- Docs: https://docs.pytest.org/en/stable/warnings.html\n1 passed, 1 warning in 3.27s\n",
+    "wall_s": 7.865
+  },
+  "sklearn/ensemble/tests/test_base.py::test_base_not_int_n_estimators": {
+    "category": "direct_reg",
+    "check_id": "sklearn/ensemble/tests/test_base.py::test_base_not_int_n_estimators",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "envs/testbed/lib/python3.6/importlib/_bootstrap.py:219: RuntimeWarning: numpy.ufunc size changed, may indicate binary incompatibility. Expected 192 from C header, got 216 from PyObject\n    return f(*args, **kwds)\n\n-- Docs: https://docs.pytest.org/en/stable/warnings.html\n1 passed, 1 warning in 0.82s\n",
+    "wall_s": 5.47
+  },
+  "sklearn/tests/test_base.py::test_clone": {
+    "category": "direct_reg",
+    "check_id": "sklearn/tests/test_base.py::test_clone",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "envs/testbed/lib/python3.6/importlib/_bootstrap.py:219: RuntimeWarning: numpy.ufunc size changed, may indicate binary incompatibility. Expected 192 from C header, got 216 from PyObject\n    return f(*args, **kwds)\n\n-- Docs: https://docs.pytest.org/en/stable/warnings.html\n1 passed, 1 warning in 3.03s\n",
+    "wall_s": 8.172
+  },
+  "sklearn/tests/test_base.py::test_clone_empty_array": {
+    "category": "direct_reg",
+    "check_id": "sklearn/tests/test_base.py::test_clone_empty_array",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": "envs/testbed/lib/python3.6/importlib/_bootstrap.py:219: RuntimeWarning: numpy.ufunc size changed, may indicate binary incompatibility. Expected 192 from C header, got 216 from PyObject\n    return f(*args, **kwds)\n\n-- Docs: https://docs.pytest.org/en/stable/warnings.html\n1 passed, 1 warning in 0.75s\n",
+    "wall_s": 5.545
+  },
+  "sklearn/tests/test_base.py::test_clone_estimator_types": {
+    "category": "direct_reg",
+    "check_id": "sklearn/tests/test_base.py::test_clone_estimator_types",
+    "exit_code": 0,
+    "outcome": "passed",
+    "patch_sha256": "f950c4f3635657f542580f90b08cf5c3493c8ea47cbbf02fed103e44f48c9911",
+    "stderr_tail": "",
+    "stdout_tail": "envs/testbed/lib/python3.6/importlib/_bootstrap.py:219: RuntimeWarning: numpy.ufunc size changed, may indicate binary incompatibility. Expected 192 from C header, got 216 from PyObject\n    return f(*args, **kwds)\n\n-- Docs: https://docs.pytest.org/en/stable/warnings.html\n1 passed, 1 warning in 3.72s\n",
+    "wall_s": 10.393
+  }
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "backend": "deepseek",
+    "model_requested": "deepseek-flash",
+    "model_returned": "deepseek-flash",
+    "http_status": 200,
+    "wire_bytes_len": 247,
+    "wire_http_body_sha256": "59899934d39a6f7c65936fde9f7923ce7370367b4f671b6815bfdb2efd09a19c",
+    "client_canonical_sha256": "b941d586d0b0916e0eab5f25eb9f3cbdcef81702500ee6f482fcebb338073ff9",
+    "wire_hash_matched_pre_send": true,
+    "response_id": "566290cf-6482-45d4-ad1a-0ab98c00bde2",
+    "usage": {
+      "prompt_tokens": 51,
+      "completion_tokens": 31,
+      "total_tokens": 82,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 25
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 51
+    },
+    "content_preview": "{\"status\":\"ok\"}",
+    "timestamp": "20261221T083948Z"
+  },
+  {
+    "backend": "siliconflow",
+    "model_requested": "Qwen/Qwen3.8-27B",
+    "model_returned": "Qwen/Qwen3.8-27B",
+    "http_status": 200,
+    "wire_bytes_len": 249,
+    "wire_http_body_sha256": "f06c8bf9b2c40f2e9bbf1648e8cb08ff868f8ec490714516a52fbe1cbffd3805",
+    "client_canonical_sha256": "b9b3fa57e9c1426d29e2c2e1cb0ba573a9034d41e3e25f0a04d93f5a0da369f3",
+    "wire_hash_matched_pre_send": true,
+    "response_id": "01a297c1c70edc5fd0ada40a5320ca07",
+    "usage": {
+      "prompt_tokens": 74,
+      "completion_tokens": 51,
+      "total_tokens": 125,
+      "completion_tokens_details": {
+        "reasoning_tokens": 45
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 74
+    },
+    "content_preview": "\n\n{\"status\":\"ok\"}",
+    "timestamp": "20261221T083948Z"
+  }
+]

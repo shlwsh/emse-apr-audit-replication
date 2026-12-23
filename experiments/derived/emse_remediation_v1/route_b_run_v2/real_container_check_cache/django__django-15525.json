@@ -1,0 +1,38 @@
+{
+  "serializers.tests.PickleSerializerTests.test_serializer_loads_dumps": {
+    "category": "direct_reg",
+    "check_id": "serializers.tests.PickleSerializerTests.test_serializer_loads_dumps",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (1 silenced).\n",
+    "wall_s": 8.976
+  },
+  "serializers.tests.PickleSerializerTests.test_serializer_protocol": {
+    "category": "direct_reg",
+    "check_id": "serializers.tests.PickleSerializerTests.test_serializer_protocol",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (1 silenced).\n",
+    "wall_s": 3.567
+  },
+  "serializers.tests.SerializerAPITests.test_stream_class": {
+    "category": "direct_reg",
+    "check_id": "serializers.tests.SerializerAPITests.test_stream_class",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (1 silenced).\n",
+    "wall_s": 9.137
+  },
+  "serializers.tests.SerializerRegistrationTests.test_builtin_serializers": {
+    "category": "direct_reg",
+    "check_id": "serializers.tests.SerializerRegistrationTests.test_builtin_serializers",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.277s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nFound 1 test(s).\nSystem check identified no issues (1 silenced).\n",
+    "wall_s": 3.953
+  }
+}

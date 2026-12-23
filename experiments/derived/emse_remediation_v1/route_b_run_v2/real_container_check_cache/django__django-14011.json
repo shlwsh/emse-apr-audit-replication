@@ -1,0 +1,56 @@
+{
+  "servers.test_basehttp.WSGIRequestHandlerTestCase.test_https": {
+    "category": "direct_reg",
+    "check_id": "servers.test_basehttp.WSGIRequestHandlerTestCase.test_https",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 6.752
+  },
+  "servers.test_basehttp.WSGIRequestHandlerTestCase.test_log_message": {
+    "category": "direct_reg",
+    "check_id": "servers.test_basehttp.WSGIRequestHandlerTestCase.test_log_message",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.015s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 2.82
+  },
+  "servers.test_basehttp.WSGIServerTestCase.test_broken_pipe_errors": {
+    "category": "direct_reg",
+    "check_id": "servers.test_basehttp.WSGIServerTestCase.test_broken_pipe_errors",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.031s\n\nOK\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 7.109
+  },
+  "servers.tests.LiveServerAddress.test_live_server_url_is_class_property": {
+    "category": "direct_reg",
+    "check_id": "servers.tests.LiveServerAddress.test_live_server_url_is_class_property",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 1.087s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 4.897
+  },
+  "servers.tests.LiveServerDatabase.test_database_writes": {
+    "category": "direct_reg",
+    "check_id": "servers.tests.LiveServerDatabase.test_database_writes",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.914s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 4.545
+  },
+  "servers.tests.LiveServerDatabase.test_fixtures_loaded": {
+    "category": "direct_reg",
+    "check_id": "servers.tests.LiveServerDatabase.test_fixtures_loaded",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "Creating test database for alias 'default'...\n.\n----------------------------------------------------------------------\nRan 1 test in 0.999s\n\nOK\nDestroying test database for alias 'default'...\n",
+    "stdout_tail": "Testing against Django installed in '/testbed/django'\nSystem check identified no issues (0 silenced).\n",
+    "wall_s": 8.94
+  }
+}

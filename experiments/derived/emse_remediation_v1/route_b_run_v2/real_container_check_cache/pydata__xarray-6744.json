@@ -1,0 +1,20 @@
+{
+  "xarray/tests/test_rolling.py::TestDataArrayRolling::test_repeated_rolling_rechunks": {
+    "category": "direct_reg",
+    "check_id": "xarray/tests/test_rolling.py::TestDataArrayRolling::test_repeated_rolling_rechunks",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": ".                                                                        [100%]\n1 passed in 9.24s\n",
+    "wall_s": 36.962
+  },
+  "xarray/tests/test_rolling.py::TestDataArrayRolling::test_rolling_count_correct": {
+    "category": "direct_reg",
+    "check_id": "xarray/tests/test_rolling.py::TestDataArrayRolling::test_rolling_count_correct",
+    "exit_code": 0,
+    "outcome": "passed",
+    "stderr_tail": "",
+    "stdout_tail": ".                                                                        [100%]\n1 passed in 8.69s\n",
+    "wall_s": 36.529
+  }
+}

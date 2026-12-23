@@ -1,0 +1,206 @@
+{
+  "ablation_drop_fallback_priority": {
+    "dsflash__confirmed_only": {
+      "loss_hi_with_priority": 0.5540540540540541,
+      "loss_hi_without_priority": 0.40540540540540543,
+      "loss_lo_with_priority": 0.5540540540540541,
+      "loss_lo_without_priority": 0.40540540540540543,
+      "n_changed": 11,
+      "transitions": {
+        "system_fallback_defer->reject": 11
+      }
+    },
+    "dsflash__unknown_as_defective": {
+      "loss_hi_with_priority": 0.7758620689655172,
+      "loss_hi_without_priority": 0.9396551724137931,
+      "loss_lo_with_priority": 0.43103448275862066,
+      "loss_lo_without_priority": 0.25,
+      "n_changed": 21,
+      "transitions": {
+        "system_fallback_defer->reject": 21
+      }
+    },
+    "dsflash__unknown_as_pass": {
+      "loss_hi_with_priority": 0.49137931034482757,
+      "loss_hi_without_priority": 0.49137931034482757,
+      "loss_lo_with_priority": 0.49137931034482757,
+      "loss_lo_without_priority": 0.49137931034482757,
+      "n_changed": 21,
+      "transitions": {
+        "system_fallback_defer->explicit_defer": 21
+      }
+    },
+    "qwen4__confirmed_only": {
+      "loss_hi_with_priority": 0.3918918918918919,
+      "loss_hi_without_priority": 0.3918918918918919,
+      "loss_lo_with_priority": 0.3918918918918919,
+      "loss_lo_without_priority": 0.3918918918918919,
+      "n_changed": 0,
+      "transitions": {}
+    },
+    "qwen4__unknown_as_defective": {
+      "loss_hi_with_priority": 0.896551724137931,
+      "loss_hi_without_priority": 0.896551724137931,
+      "loss_lo_with_priority": 0.27586206896551724,
+      "loss_lo_without_priority": 0.27586206896551724,
+      "n_changed": 0,
+      "transitions": {}
+    },
+    "qwen4__unknown_as_pass": {
+      "loss_hi_with_priority": 0.5,
+      "loss_hi_without_priority": 0.5,
+      "loss_lo_with_priority": 0.5,
+      "loss_lo_without_priority": 0.5,
+      "n_changed": 0,
+      "transitions": {}
+    }
+  },
+  "boundary_and_pos_denom_tests": {
+    "all_boundary_ok": true,
+    "selective_risk_cases": [
+      {
+        "actual": [
+          0.0,
+          0.0,
+          2,
+          null
+        ],
+        "case": "pos_denom_all_pass",
+        "expected": [
+          0.0,
+          0.0,
+          2,
+          null
+        ],
+        "ok": true
+      },
+      {
+        "actual": [
+          0.3333333333333333,
+          0.6666666666666666,
+          3,
+          null
+        ],
+        "case": "pos_denom_with_unknown",
+        "expected": [
+          0.3333333333333333,
+          0.6666666666666666,
+          3,
+          null
+        ],
+        "ok": true
+      },
+      {
+        "actual": [
+          null,
+          null,
+          0,
+          "zero_accepted_tasks"
+        ],
+        "case": "zero_denom_na",
+        "expected": [
+          null,
+          null,
+          0,
+          "zero_accepted_tasks"
+        ],
+        "ok": true
+      }
+    ],
+    "threshold_cases": [
+      {
+        "actual": "accept",
+        "bucket": "pass_2",
+        "d": 0,
+        "enforce": true,
+        "expected": "accept",
+        "n": 6,
+        "note": "p=1/8 exact tie accept vs defer",
+        "ok": true,
+        "scaled_2b": {
+          "accept": 8,
+          "explicit_defer": 8,
+          "reject": 28
+        }
+      },
+      {
+        "actual": "reject",
+        "bucket": "any_fail",
+        "d": 2,
+        "enforce": true,
+        "expected": "reject",
+        "n": 2,
+        "note": "p=3/4 exact tie reject vs defer",
+        "ok": true,
+        "scaled_2b": {
+          "accept": 24,
+          "explicit_defer": 4,
+          "reject": 4
+        }
+      },
+      {
+        "actual": "explicit_defer",
+        "bucket": "pass_1",
+        "d": 0,
+        "enforce": true,
+        "expected": "explicit_defer",
+        "n": 0,
+        "note": "empty bucket p=1/2",
+        "ok": true,
+        "scaled_2b": {
+          "accept": 8,
+          "explicit_defer": 2,
+          "reject": 4
+        }
+      },
+      {
+        "actual": "system_fallback_defer",
+        "bucket": "system_fallback",
+        "d": 0,
+        "enforce": true,
+        "expected": "system_fallback_defer",
+        "n": 6,
+        "note": "fallback overrides p=1/8",
+        "ok": true,
+        "scaled_2b": {
+          "accept": 8,
+          "explicit_defer": 8,
+          "reject": 28
+        }
+      },
+      {
+        "actual": "system_fallback_defer",
+        "bucket": "system_fallback",
+        "d": 2,
+        "enforce": true,
+        "expected": "system_fallback_defer",
+        "n": 2,
+        "note": "fallback overrides p=3/4",
+        "ok": true,
+        "scaled_2b": {
+          "accept": 24,
+          "explicit_defer": 4,
+          "reject": 4
+        }
+      },
+      {
+        "actual": "system_fallback_defer",
+        "bucket": "system_fallback",
+        "d": 0,
+        "enforce": true,
+        "expected": "system_fallback_defer",
+        "n": 0,
+        "note": "fallback overrides empty p=1/2",
+        "ok": true,
+        "scaled_2b": {
+          "accept": 8,
+          "explicit_defer": 2,
+          "reject": 4
+        }
+      }
+    ]
+  },
+  "generated_at": "2026-12-22T09:22:11Z",
+  "schema_version": "1.0",
+  "step": "T167-39"
+}

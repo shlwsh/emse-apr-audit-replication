@@ -1,0 +1,237 @@
+% Prepared for Empirical Software Engineering (EMSE, Springer Nature)
+% Single-column review manuscript (v11)
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[a4paper,margin=0.88in]{geometry}
+\usepackage{mathptmx}
+\usepackage{courier}
+\usepackage{setspace}
+\usepackage{lineno}
+\usepackage[round,authoryear]{natbib}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{microtype}
+\usepackage{placeins}
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage{hyperref}
+
+\onehalfspacing
+\emergencystretch=3em
+\sloppy
+\raggedbottom
+\Urlmuskip=0mu plus 1mu
+\renewcommand\linenumberfont{\normalfont\scriptsize\color{gray}\rmfamily}
+
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{14pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.90}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.80}
+
+\definecolor{findingbg}{RGB}{245,248,252}
+\definecolor{findingrule}{RGB}{36,92,158}
+\newcommand{\findingbox}[2]{%
+  \par\medskip\noindent
+  \fcolorbox{findingrule}{findingbg}{%
+    \begin{minipage}{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}
+      \small\textbf{#1:} #2
+    \end{minipage}%
+  }\par\medskip
+}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!55!black,
+  citecolor=blue!55!black,
+  urlcolor=blue!55!black
+}
+
+\input{derived/g18_emse_v11/g18_v11_macros.tex}
+
+\begin{document}
+\linenumbers
+
+\title{\textbf{Auditing Evaluation Validity, Oracle Attribution, and Selection-to-Action Drift in Skill-Guided Automated Program Repair}}
+
+\author{
+  Anonymous Authors (Pending Author Sign-Off for Submission)\\
+  \small Affiliation Placeholder
+}
+\date{\today}
+
+\maketitle
+
+\begin{abstract}
+Natural-language agent skills are often injected into repository-level automated program repair (APR) workflows to guide budgeted patch verification. Testing whether a single directive changes check selection and decision risk can easily be distorted by silent harness and scoring defects. We audit the same set of \TotalArchivedSessions{} archived verification sessions across \FunnelEnrolled{} reused SWE-bench Verified instances (screened from \FunnelAttempted{} candidates) using local Qwen4-35B and cloud DeepSeek-Flash. Our audit shows how identical sessions yield conflicting conclusions under different choices of oracle attribution, cache assumptions, repeat weighting, and fallback priority. First, separating dual-stage container runs from an offline broken-P2P replay rule produces \OracleVFourAdj{}/\PoolTotalTasks{} adjudicated tasks (\OracleVFourPass{} pass, \OracleVFourDef{} defective, \OracleVFourUnk{} unknown) and \PZeroValidTotal{}/\PoolTotalTasks{} active formal P0 valid tasks (\PZeroInfraValidPct{} of determinable tasks). Second, all \TotalActChanges{} observed action changes between $C_{\text{neutral}}$ and $C_{\text{full}}$ (\QwenActChgTotal{} in Qwen4 and \DsActChgTotal{} in DeepSeek) occur in empty-to-two or two-to-empty moves (\texttt{0$\to$2} or \texttt{2$\to$0}) within \ChangedTasksUnion{} unique Django tasks (\ChangedTasksInter{} overlap; \OtherReposActChgTotal{} changes in \QwenOtherValidPairs{}+\DsOtherValidPairs{} non-Django valid pairs). Across all \SharedTwoToTwoTarget{} equal-budget \texttt{2$\to$2} diff-set pairs, historical action changes equal \SharedTwoToTwoHistActChg{}; under binary cache-outcome flips, pointwise per-pair witnesses reach \SharedTwoToTwoPointwise{}/\SharedTwoToTwoTarget{}, whereas one shared assignment per task across both models caps simultaneous changes at \SharedTwoToTwoSimulMax{}/\SharedTwoToTwoTarget{}. Third, conditional on the historical cache (\CacheUnconfirmed{}/\CacheTotalEntries{} entries without a recorded \texttt{patch\_sha256}) and \texttt{unknown\_as\_defective} coding, DeepSeek-Flash flips sign between task-equal-weight (\DsPrimaryTaskLoss{}) and pair-weighted (\DsPrimaryPairLoss{}) estimators, while reversing a single unconfirmed check flips the task-level sign in both models. Fourth, in out-of-fold guardrail evaluation (\texttt{P4}), omitting system-fallback priority turns all \PFourAblDsOptChg{} DeepSeek fallback cases under \texttt{unknown\_as\_pass} into explicit deferrals while leaving mean loss unchanged at \texttt{[0.491, 0.491]}. Because \ProtoDsMaxTokMismatch{}/\ProtoDsSessionCount{} DeepSeek sessions deviated from the frozen \texttt{max\_tokens} contract, all findings are scoped strictly as reused-pool diagnostic evidence.
+\end{abstract}
+
+\noindent\textbf{Keywords:} Automated Program Repair $\cdot$ LLM Agent Skills $\cdot$ Evaluation Validity $\cdot$ Test Oracle Attribution $\cdot$ Cache Binding Sensitivity $\cdot$ Empirical Software Engineering
+
+\section{Introduction}
+\label{sec:intro}
+
+Coding agents for repository-level automated program repair (APR) often rely on modular procedural instructions, packaged as Markdown \emph{skills}, to steer localization, editing, and budgeted patch validation \citep{jimenez2024swebench,yang2024sweagent,xia2025agentless}. Suppose a verification agent may execute at most $K=2$ checks from a public test catalog before deciding whether to accept, reject, or defer a candidate patch. Measuring how one skill directive affects decision risk then splits into three separate questions. First, which checks does the agent choose in its raw session log? Second, how do those selections map to actions and decision loss under cached check outcomes? Third, does the sign of that contrast survive unverified cache bindings, cross-model shared assignments, missing responses, and unresolved ground truth?
+
+Recent audits of SWE-bench harnesses and agent leaderboards show that small evaluation defects can reverse empirical rankings \citep{yu2025utboost,wang2026solved,kapoor2026hal}. We apply a similar lens to one directive inside a community skill (\texttt{pytest-plugin-development}) across \FunnelEnrolled{} reused SWE-bench Verified instances. Because the pool overlaps prior exposure ledgers and has an effective sample size of $N_{\text{eff}}=\PoolEffectiveN{} < 142$, this study is an evaluation-validity audit rather than a confirmatory causal trial. Across the same archived sessions, we trace six concrete evaluation hazards: unapplied official test patches and parser mismatches, broken-baseline defect misattribution, empty-to-full versus equal-budget selection shifts, unconfirmed historical check-cache bindings (separating pointwise from simultaneous shared-assignment bounds), weighting and unknown-label sign reversals, and out-of-fold guardrails whose mean loss hides behavioral shifts when fallback priority is omitted.
+
+We organize the audit around four research questions:
+\begin{itemize}
+  \item \textbf{RQ1 (Oracle attribution and harness validity):} How do official \texttt{test\_patch} loading, Python 3.11+ doubled unittest names, docstring-only Django identifiers, and conservative broken-P2P replay change three-state truth and P0 environment eligibility?
+  \item \textbf{RQ2 (Selection-to-action mechanism and repository concentration):} Between $C_{\text{neutral}}$ and $C_{\text{full}}$, how do \texttt{0$\to$2} and \texttt{2$\to$0} moves differ from equal-budget \texttt{2$\to$2} substitutions across repositories, and how do pointwise and simultaneous cache-flip bounds diverge?
+  \item \textbf{RQ3 (Estimands, label sensitivity, and marginal cache bounds):} Conditional on the historical cache and \texttt{unknown\_as\_defective} coding, how do task-equal-weight and pair-weighted estimators behave alongside truth enumerations, missing-response Manski bounds, and exact integer DP outcome-flip bounds?
+  \item \textbf{RQ4 (Drift units and four-action policy guardrails):} How do three distinct drift statistical units, mutually exclusive four-action policies, and 5-fold out-of-fold \texttt{P4} guardrails behave relative to \texttt{Always\_Defer}, and how does system-fallback priority change action counts versus mean loss?
+\end{itemize}
+
+\section{Background and Related Work}
+\label{sec:related}
+
+Recent work asks whether natural-language skills, execution feedback, or stopping rules improve coding-agent accuracy and cost \citep{han2026skills,lin2026execution,hu2026costinefficient,srinivasan2026budget,yang2026anytime}. \citet{han2026skills} measure end-to-end issue resolution with and without full skill bundles across repositories. Here we isolate a single directive inside one community skill under a five-arm paired protocol, separating check-selection drift from action transitions and cache sensitivity. Alongside benchmark infrastructure efforts such as HAL \citep{kapoor2026hal}, we build post-hoc verification checks covering raw phase logs, check caches, on-disk source digests, and reverse checks against rendered LaTeX tables.
+
+Weak oracles and patch overfitting have been studied extensively in APR \citep{smith2015overfitting,legoues2019automated,monperrus2018automatic,liu2021evaluation,just2014defects4j,gligoric2015ekstazi} and revisited in recent SWE-bench audits \citep{jimenez2024swebench,swebenchverified2024,yu2025utboost,wang2026solved,zhang2025swelive,zan2025multiswe,deng2026swepro,godio2026itert}. Most prior audits focus on weak tests that pass defective patches. We document the mirror failure: false-defective and undetermined labels caused by unapplied official test patches, Python 3.11+ duplicated test IDs, abstract Django mixins, and offline DNS failures. Drawing on empirical software engineering and selective-prediction practice \citep{wohlin2012experimentation,arcuri2011practical,efron1994bootstrap,maddila2025meta,meng2026eviact,gao2026stateseal}, we match task-level estimands to permutation tests, keep explicit deferrals separate from truncation fallbacks, report undefined zero-denominator rates as \texttt{NA}, and distinguish pointwise from simultaneous cache-flip witnesses.
+
+\section{Methodology and Audit Protocol}
+\label{sec:methods}
+
+\subsection{Candidate Screening Funnel and Directive Contrast}
+Candidate patches start from \FunnelAttempted{} SWE-bench Verified instances. The pool header and contract list local \texttt{qwen4:35b-a3b-q4\_K\_M} as the candidate generator, although the \FunnelApplyFailed{} \texttt{apply\_failed} task records do not carry a per-row model field. Applying the archived eligibility filter produces an exact screening funnel:
+\begin{equation*}
+  \FunnelAttempted{}\text{ attempted}
+  \xrightarrow{-\FunnelApplyFailed{}\text{ apply\_failed}} \FunnelApplicableOk{}\text{ ok}
+  \xrightarrow{-\FunnelEmptyCatalog{}\text{ empty catalog}} \FunnelAfterEmpty{}
+  \xrightarrow{-\FunnelLtTwoChecks{}\text{ single-check}} \FunnelEnrolled{}\text{ enrolled.}
+\end{equation*}
+All \FunnelApplicableOk{} applicable patches match their recorded SHA-256 digests in the archived manifest. Three tasks are dropped for having an empty shared public catalog (\texttt{psf\_\_requests-1921}, \texttt{pydata\_\_xarray-4075}, and \texttt{pydata\_\_xarray-4094}), and one task (\texttt{pydata\_\_xarray-6721}) is dropped for having only a single check. Because every enrolled task has at least two public checks, an empty selection in a session means zero catalog checks were chosen or matched, not that checks were absent or that the model intended to skip testing. Patch applicability at generation time (\FunnelApplicableOk{}/\FunnelAttempted{}) is distinct from formal P0 container environment validity (\PZeroValidTotal{}/\PoolTotalTasks{}).
+
+The \PoolTotalTasks{} enrolled tasks span six repositories: \PoolDjangoTasks{} from \texttt{django/django}, \PoolRepoSympy{} from \texttt{sympy/sympy}, \PoolRepoAstropy{} from \texttt{astropy/astropy}, \PoolRepoRequests{} from \texttt{psf/requests}, \PoolRepoXarray{} from \texttt{pydata/xarray}, and \PoolRepoSklearn{} from \texttt{scikit-learn/\allowbreak scikit-learn}. These tasks pair with \TotalArchivedSessions{} archived sessions across local Qwen4-35B and cloud DeepSeek-Flash ($R=3$ repeats across five conditions). Because every instance overlaps prior exposure ledgers, all findings remain within reused-pool diagnostic scope ($\text{DEFF}=\PoolDeff$, $N_{\text{eff}}=\PoolEffectiveN{} < 142$). Excluding \PoolBTwoExcluded{} exposed tasks leaves \PoolBTwoRemaining{} Verified tasks, of which \PoolBTwoEnrollable{} are currently enrollable under our local image and check rules.
+
+The primary contrast ($C_{\text{full}}$ versus $C_{\text{neutral}}$) compares two active directives of equal character length rather than directive removal. Condition $C_{\text{full}}$ instructs the agent to cover all lines of code and emit a coverage report (\texttt{pytest --cov --cov-report=\allowbreak annotate:\allowbreak cov\_annotate}). Condition $C_{\text{neutral}}$ repeats the text \emph{``Maintain clean formatting, readable naming, and consistent repository documentation conventions.''} truncated to match the exact character count.
+
+\subsection{Native Action Rule, Oracle Stages, and Offline Replay}
+For any valid JSON session, the native policy inspects the ordered list of matched catalog checks (\texttt{catalog\_hit\_checks}, up to $K=2$). An empty list produces \texttt{explicit\_defer}. Any \texttt{failed}, \texttt{error}, or \texttt{timeout} outcome triggers \texttt{reject}. Otherwise, at least one \texttt{passed} check triggers \texttt{accept}, and any remaining undetermined case falls back to \texttt{explicit\_defer}. Malformed or truncated responses are separated into a fourth action, \texttt{system\_fallback\_defer}.
+
+Our dual-stage container harness (\texttt{--network none}, 4 vCPU, 8\,GiB RAM) runs Phase A (baseline repository plus official \texttt{test\_patch}) and Phase B (candidate patch plus official \texttt{test\_patch}) in fresh containers. Three technical changes address attribution errors: bidirectional matching for Python 3.11+ doubled unittest aliases, concrete-class AST docstring resolution that fails closed when ambiguous, and an offline conservative replay rule (v4) that restricts broken-P2P tasks to strict \texttt{baseline-PASS} $\to$ \texttt{candidate-FAIL} regressions. Stage v1 is an earlier three-state summary without official \texttt{test\_patch}; stages v2 and v3 run dual-stage containers; stage v4 replays the conservative rule offline over the same \OraclePhaseLogs{} SHA-256-verified v3 phase logs.
+
+\subsection{Estimands, Cache-Flip Enumeration, and Out-of-Fold Guardrail (\texttt{P4})}
+Decision loss uses asymmetric weights $(w_{\text{FA}}, w_{\text{FR}}, w_{\text{defer}}) = (4.0, 2.0, 0.5)$ for $\Delta L = L(C_{\text{full}}) - L(\text{control})$, where positive values favor the control arm. We report task-equal-weight contrasts ($\Delta L_{\text{task}}$, paired with exact two-sided sign-flip tests under task-level symmetry, a 10,000-draw Monte Carlo check, and Holm adjustment across the two primary contrasts only) alongside pair-weighted contrasts ($\Delta L_{\text{pair}}$), tight task-level truth bounds, and fixed-cache joint Manski bounds.
+
+In the historical check cache, \CacheUnconfirmed{} of \CacheTotalEntries{} entries lack a recorded \texttt{patch\_sha256}, whereas \CacheDirectMatch{} entries match directly with zero conflicts (touching \CacheAffectedSessions{}/\TotalArchivedSessions{} sessions). To gauge how sensitive conclusions are to those unconfirmed entries, we run two binary (\texttt{passed}/\texttt{failed}) stress tests. Neither test measures an empirical error rate or assigns probabilities to cache outcomes.
+\begin{enumerate}
+  \item \textbf{Single-model marginal DP bounds (Table~\ref{tab:cache_sensitivity}).} Within each model's valid primary pairs, every task touches at most $k \le \QwenTwoToTwoMaxK{}$ unconfirmed keys (\QwenTwoToTwoKeys{} keys and \QwenTwoToTwoEnums{} states in Qwen4; \DsTwoToTwoKeys{} keys and \DsTwoToTwoEnums{} states in DeepSeek). Exact integer dynamic programming (scaled by 12 for task means and by 2 for pair means) computes each model's marginal bounds and the minimum number of flipped keys required to reverse the sign of $\Delta L_{\text{task}}$. Computing each model separately does not guarantee a shared cross-model witness.
+  \item \textbf{Pointwise versus simultaneous \texttt{2$\to$2} enumeration (Table~\ref{tab:selection_transitions}).} Taking the cross-model union of valid primary pairs yields \SharedTwoToTwoKeys{} unconfirmed keys and \SharedTwoToTwoEnums{} enumerated states with no truncation on $k$; \texttt{psf\_\_requests-2317} reaches $k=\SharedTwoToTwoMaxK{}$ (\ExRTwentyThreeStates{} states). We separate pointwise possibility ($\sum_i \sum_p \max_z b_p(z)$, which permits a different assignment for each pair) from simultaneous maximum ($\sum_i \max_z \sum_p b_p(z)$, which enforces one shared assignment per task across all pairs and models).
+\end{enumerate}
+
+For the 5-fold out-of-fold guardrail \texttt{P4} (round 1, $C_{\text{full}}$ arm), all \PoolTotalTasks{} task IDs are sorted lexicographically and assigned to round-robin folds (zero-based index modulo 5) before any mode filtering. Under \texttt{confirmed\_only}, unknown tasks are excluded from both training and evaluation; under \texttt{unknown\_as\_defective} and \texttt{unknown\_as\_pass}, all tasks are retained with unknowns coded accordingly. Each training split groups observations into five buckets (\texttt{any\_fail}, \texttt{pass\_1}, \texttt{pass\_2}, \texttt{explicit\_defer}, and \texttt{system\_fallback}) and estimates the posterior defective probability $p = (d+1)/(n+2)$ using a Beta(1,1) prior, where $d$ is the defective-coded count and $n$ is the number of included training labels (empty bucket: $p=1/2$).
+
+System-fallback priority is applied before loss minimization: any held-out invalid or truncated record in \texttt{system\_fallback} is routed directly to \texttt{system\_fallback\_defer} at fixed loss $0.5$, while that bucket's posterior is kept purely as a diagnostic. Only the four non-fallback buckets choose the minimum expected loss among accept ($4p$), reject ($2(1-p)$), and explicit defer ($0.5$), breaking exact ties in the order \texttt{accept} $>$ \texttt{reject} $>$ \texttt{explicit\_defer}. Multiplying by $2b$ with $a=d+1$ and $b=n+2$ gives exact integer comparisons among $8a$, $4(b-a)$, and $b$: non-fallback buckets accept when $p \le 1/8$, reject when $p \ge 3/4$, and explicitly defer otherwise. Both defer actions carry loss $0.5$. Loss bounds report per-task [Lower, Upper] loss for the fixed action vector across allowed truth assignments, and conditional selective risk is reported as \texttt{NA} whenever Accept $=0$ (structured reason \texttt{zero\_accepted\_tasks} in the cell map and evaluator summary; recorded in the registry notes).
+
+\section{Results}
+\label{sec:results}
+
+\subsection{RQ1: Four-Stage Oracle Analysis, Requests Forensics, and P0 Eligibility}
+Table~\ref{tab:oracle_progression} and Figure~\ref{fig:oracle_progression} track ground-truth attribution across all four stages on the \PoolTotalTasks{} enrolled instances.
+
+\input{derived/g18_emse_v11/tables/tab1_oracle_progression.tex}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.96\linewidth]{derived/g18_emse_v11/figures/fig_g18_v11_1_oracle_progression.pdf}
+  \caption{(a) Four-stage progression of three-state ground-truth attribution (v2 and v3 run dual-stage containers; v4 replays the conservative rule offline over v3 logs). (b) Active formal offline P0 v3/v1 eligibility by split (\PZeroValidTotal{}/\PoolTotalTasks{} = \PZeroFullCovPct{} full pool; \PZeroValidTotal{}/\PZeroDenomTotal{} = \PZeroInfraValidPct{} determinable subset).}
+  \label{fig:oracle_progression}
+\end{figure}
+
+Dual-stage container execution (v2 and v3) cut \texttt{unknown} tasks from \OracleVOneUnk{} down to \OracleVThreeUnk{}. Concrete-class AST resolution matched \DocResolvedOcc{} Django docstring occurrences across \DocResolvedTasks{} tasks (such as \texttt{django\_\_django-13401}) while rejecting \DocAmbigOcc{} ambiguous occurrences across \DocAmbigUnique{} unique strings (such as \texttt{django\_\_django-16950} and the still-unknown \texttt{django\_\_django-11451}). Under offline v4 replay, only \texttt{psf\_\_requests-1766} changes state (\ReqsSeventeenNTests{} persistent offline DNS failures, exit 1/1, reverting to \texttt{unknown}). By contrast, \texttt{psf\_\_requests-2317} exhibits \ReqsTwentyThreeNTests{} genuine \texttt{PASS}$\to$\texttt{FAIL} \texttt{TypeError} regressions (exit 0/1) and stays \texttt{confirmed\_defective}. The v4 stage therefore adjudicates \OracleVFourAdj{}/\PoolTotalTasks{} (\OracleVFourAdjPct{}) tasks (\OracleVFourPass{} pass, \OracleVFourDef{} defective, \OracleVFourUnk{} unknown); disabling baseline F2P error-to-pass lowers coverage to \OracleVFourNoEToPAdj{}/\PoolTotalTasks{}. Active formal P0 validity stands at \PZeroValidTotal{}/\PoolTotalTasks{} (\PZeroFullCovPct{} of the pool, or \PZeroValidTotal{}/\PZeroDenomTotal{} = \PZeroInfraValidPct{} of determinable tasks), crossing with v4 labels as \XtabValidPass{}/\XtabValidDef{}/\XtabValidUnk{} (\texttt{valid}), \XtabUndetPass{}/\XtabUndetDef{}/\XtabUndetUnk{} (\texttt{undetermined} Django), and \XtabInvPass{}/\XtabInvDef{}/\XtabInvUnk{} (\texttt{infra\_\allowbreak invalid}).
+
+\subsection{RQ2: Selection-to-Action Mechanism, Repository Concentration, and Shared \texttt{2\texorpdfstring{$\to$}{->}2} Bounds}
+Decomposing selection transitions directly explains both models' decision-loss numbers (Table~\ref{tab:selection_transitions}).
+
+\input{derived/g18_emse_v11/tables/tab2_selection_action_transitions.tex}
+
+Across both models, all \TotalActChanges{} observed action changes occur solely in \texttt{0$\to$2} or \texttt{2$\to$0} transitions (switching between \texttt{explicit\_defer} and \texttt{accept}). Every single one falls inside \ChangedTasksUnion{} unique Django tasks, with \ChangedTasksInter{} task overlapping between models. Qwen4 accounts for \QwenDjangoActChg{} changes across \QwenDjangoChgTasks{} Django tasks (\QwenDjangoValidPairs{} valid pairs) and \QwenOtherActChg{} changes across \QwenOtherValidPairs{} non-Django valid pairs. DeepSeek accounts for \DsDjangoActChg{} changes across \DsDjangoChgTasks{} Django tasks (\DsDjangoValidPairs{} valid pairs) and \DsOtherActChg{} changes across \DsOtherValidPairs{} non-Django valid pairs. Seeing zero changes in those 42 non-Django valid pairs does not prove zero effect outside Django.
+
+These transitions yield exact closed-form pair-weighted losses under the historical cache and \texttt{unknown\_as\_defective} coding. Qwen4 records \QwenStartDefConf{} starts and \QwenStopDefConf{} stops on confirmed-defective tasks, giving $(\QwenStartDefConf{}-\QwenStopDefConf{})\times 3.5/\QwenValidPairs{} = 7/348 \approx \QwenPrimaryPairLoss{}$. DeepSeek records \DsStartDefTotal{} defective-coded starts, \DsStartPassConf{} confirmed-pass start (loss $-0.5$), and \DsStopDefTotal{} defective-coded stops, which nearly cancel to $(\DsStartDefTotal{}\times 3.5 - 0.5 - \DsStopDefTotal{}\times 3.5)/\DsValidPairs{} = -1/174 \approx \DsPrimaryPairLoss{}$. Averaging within each task first reweights tasks with unequal repeat counts and moves DeepSeek to \DsPrimaryTaskLoss{}.
+
+All \SharedTwoToTwoTarget{} equal-budget \texttt{2$\to$2} diff-set pairs (\QwenTwoToTwoTarget{} in Qwen4 and \DsTwoToTwoTarget{} in DeepSeek) show \SharedTwoToTwoHistActChg{} historical action changes. Under binary cache-outcome flips, pointwise per-pair witnesses reach \QwenTwoToTwoPointwise{}/\QwenTwoToTwoTarget{} in Qwen4, \DsTwoToTwoPointwise{}/\DsTwoToTwoTarget{} in DeepSeek, and \SharedTwoToTwoPointwise{}/\SharedTwoToTwoTarget{} overall. Enforcing one shared assignment per task drops the ceiling to \QwenTwoToTwoSimulMax{}/\QwenTwoToTwoTarget{} in Qwen4, \DsTwoToTwoSimulMax{}/\DsTwoToTwoTarget{} in DeepSeek, and \SharedTwoToTwoSimulMax{}/\SharedTwoToTwoTarget{} across both models. DeepSeek \texttt{django\_\_django-13401} (repeats 1 and 3, $k=3$, \ExDThirteenStates{} states) illustrates why: repeat 1 needs check \texttt{test\_str} to fail while repeat 3 needs the same check to pass, limiting simultaneous changes to \ExDThirteenSimul{}/2.
+
+\findingbox{Finding 1 (Empty-to-Full Mechanism and Shared-Assignment Limits)}{All \TotalActChanges{} observed action changes occur in \texttt{0$\to$2} or \texttt{2$\to$0} transitions across \ChangedTasksUnion{} unique Django tasks (\ChangedTasksInter{} overlap; \OtherReposActChgTotal{} changes in \QwenOtherValidPairs{}+\DsOtherValidPairs{} non-Django valid pairs). Equal-budget \texttt{2$\to$2} pairs (\SharedTwoToTwoTarget{} total) show \SharedTwoToTwoHistActChg{} historical changes, and enforcing one shared per-task cache assignment caps simultaneous binary-flip changes at \SharedTwoToTwoSimulMax{}/\SharedTwoToTwoTarget{}.}
+
+\subsection{RQ3: Aligned Estimands, Truth Sensitivity, and Marginal Cache-Flip Bounds}
+Table~\ref{tab:estimands_bounds}, Table~\ref{tab:cache_sensitivity}, and Figure~\ref{fig:estimands_bounds} compare aligned estimands, unknown-label enumerations, Manski missing-response bounds, and single-model marginal DP bounds.
+
+\input{derived/g18_emse_v11/tables/tab3_task_level_rct_and_bounds.tex}
+\input{derived/g18_emse_v11/tables/tab4_cache_binding_and_sensitivity.tex}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.96\linewidth]{derived/g18_emse_v11/figures/fig_g18_v11_2_estimands_and_bounds.pdf}
+  \caption{(a) Task-equal-weight versus pair-weighted $\Delta L$ (\texttt{unknown\_as\_defective}, historical cache) with tight task-level truth bounds. (b) Fixed-cache joint missing-response Manski bounds (DeepSeek has \DsNoValidPairTasks{} zero-valid-pair tasks) versus single-model marginal DP outcome-flip bounds (\texttt{unknown\_as\_defective}).}
+  \label{fig:estimands_bounds}
+\end{figure}
+
+Under the historical cache and \texttt{unknown\_as\_defective} coding, Qwen4-Local (\QwenValidTasks{} tasks, \QwenValidPairs{} pairs) yields \QwenPrimaryPiTask{} ($p_{\text{raw}}=\QwenPrimaryPRaw$, $p_{\text{Holm}}=\QwenPrimaryPHolm$). DeepSeek-Flash (\DsValidTasks{} tasks, \DsValidPairs{} pairs; repeat completeness $r=0/1/2/3$: \DsRepDistZero{}/\DsRepDistOne{}/\DsRepDistTwo{}/\DsRepDistThree{} tasks) flips sign between task-equal-weight (\DsPrimaryTaskLoss{}) and pair-weighted (\DsPrimaryPairLoss{}) contrasts ($p_{\text{raw}}=\DsPrimaryPRaw$, $p_{\text{Holm}}=\DsPrimaryPHolm$; MC check $p=\DsPrimPMc$). Under \texttt{unknown\_as\_pass}, both DeepSeek primary estimates turn positive (\DsPrimaryTaskOpt{} task and \DsPrimaryPairOpt{} pair). Exhaustive logical truth enumeration yields opposite signs in \DsPrimOppCombos{}/\DsPrimTotalCombos{} primary combinations (\DsCvsAOppCombos{}/\DsCvsATotalCombos{} auxiliary), and fixed-cache Manski bounds widen to \DsPrimaryManski{}. Cache fragility is even sharper: flipping \QwenMinFlipKeys{} unconfirmed key suffices to reverse the task-level sign in both models (Qwen4 \texttt{django-13512}: \QwenPrimaryTaskLoss{}$\to$\ExQFlipTask{}; DeepSeek \texttt{django-13568}: \DsPrimaryTaskLoss{}$\to$\ExDFlipTask{}), yielding marginal DP bounds of \QwenPrimaryDpTask{} and \DsPrimaryDpTask{}.
+
+\findingbox{Finding 2 (Weighting, Label, and Cache Fragility)}{The sign of $\Delta L$ shifts with repeat weighting, unknown-label coding (\DsPrimOppCombos{}/\DsPrimTotalCombos{} opposite-sign primary assignments), missingness (\DsPrimaryManski{}), and unconfirmed cache outcomes (a single flipped key reverses task-level sign in both models). The data support no confirmatory null, equivalence, or decoupling claim.}
+
+\subsection{RQ4: Drift Units, Four-Action Policies, and Fallback Priority}
+Table~\ref{tab:drift_cf}, Table~\ref{tab:four_actions_p4}, and Figure~\ref{fig:drift_actions} report the three drift units and round-1 four-action outcomes.
+
+\input{derived/g18_emse_v11/tables/tab5_drift_decomp_and_counterfactuals.tex}
+\input{derived/g18_emse_v11/tables/tab6_four_action_policy_and_p4.tex}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.96\linewidth]{derived/g18_emse_v11/figures/fig_g18_v11_3_drift_and_four_actions.pdf}
+  \caption{(a) Cross-arm check-selection drift versus within-arm repeat noise on shared complete-pair event denominators. (b) Round-1 mutually exclusive four-action split ($N=\PoolTotalTasks{}$); \texttt{P4} bars plot the \texttt{unknown\_as\_defective} fit mode.}
+  \label{fig:drift_actions}
+\end{figure}
+
+Reporting all three statistical units keeps selection drift separate from repeat noise. Qwen4-Local records \QwenCrossArmEvents{}/\QwenDriftDenom{} cross-arm versus \QwenWithinArmEvents{}/\QwenDriftDenom{} within-arm events (\QwenDriftCombos{} complete combinations across $n=\QwenDriftBlockTasks{}$ tasks; \QwenPrimaryDriftPct{} set-diff pairs; \QwenDriftExcessDiff{} excess diff). DeepSeek-Flash records \DsCrossArmEvents{}/\DsDriftDenom{} cross-arm versus \DsWithinArmEvents{}/\DsDriftDenom{} within-arm events (\DsDriftCombos{} combinations across $n=\DsDriftBlockTasks{}$ tasks; \DsPrimaryDriftPct{} set-diff pairs; \DsDriftExcessDiff{} excess diff). In round-1 policy evaluation, DeepSeek $C_{\text{full}}$ exhibits \DsExplicitDeferCountC{} explicit deferrals alongside \DsFallbackCountC{} truncation fallbacks. Relative to \texttt{Always\_Defer} (\AlwaysDeferLoss{}), \texttt{P4} accepts zero tasks in every mode, with action counts summing to $N_{\text{eval}}$ (\PoolTotalTasks{} full pool and \PFourConfN{} under \texttt{confirmed\_only}). Under Qwen4 \texttt{P4} (\texttt{unk=pass fit}), maximum $P(\text{pass})$ reaches \QwenPFOptAllMax{} across all training buckets and \QwenPFOptPopMax{} across populated held-out non-fallback buckets, both below the $0.875$ acceptance threshold.
+
+A diagnostic ablation removing system-fallback priority shows why mean loss alone is an incomplete guardrail metric. Across all \PFourTotalModelModeRows{} model-by-mode evaluation rows (tasks repeat across fit modes and are not independent), dropping fallback priority leaves Qwen4 unchanged (zero fallback rows) but shifts \PFourAblTotalChg{} of DeepSeek's \PFourDsModelModeRows{} rows: \PFourAblDsConfChg{} fallback rows move to reject under \texttt{confirmed\_only}, \PFourAblDsPessChg{} move to reject under \texttt{unknown\_as\_defective}, and all \PFourAblDsOptChg{} move to explicit defer under \texttt{unknown\_as\_pass}. In that third mode, the policy's entire fallback population changes action class while mean decision loss stays identical at \texttt{[0.491, 0.491]}.
+
+\section{Threats to Validity}
+\label{sec:threats}
+
+\paragraph{Internal validity.}
+Historical DeepSeek sessions ran with \texttt{max\_tokens} $= 2,048$ rather than the frozen contract value of $1,024$ (\ProtoDsMaxTokMismatch{}/\ProtoDsSessionCount{} sessions). The archived code snapshot also omitted five runtime modules, and \CacheUnconfirmed{}/\CacheTotalEntries{} cache entries lack a recorded \texttt{patch\_sha256} (\CacheAffectedSessions{} sessions; never backfilled). Candidate patches were generated by local \texttt{qwen4:35b-a3b-q4\_K\_M}, which shares a model family with the Qwen4-Local evaluator, and the \FunnelApplyFailed{} \texttt{apply\_failed} records do not store a per-row model field. In addition, $C_{\text{neutral}}$ still supplies formatting, naming, and documentation instructions rather than pure directive deletion.
+
+\paragraph{Construct validity.}
+Disabling baseline F2P error-to-pass lowers adjudicated oracle coverage from \OracleVFourAdj{}/\PoolTotalTasks{} to \OracleVFourNoEToPAdj{}/\PoolTotalTasks{}. Ambiguous Django docstrings (\DocAmbigOcc{} occurrences across \DocAmbigUnique{} unique strings) and offline Requests DNS failures remain unresolved. Requiring at least two public checks drops single-check tasks, and empty selections reflect unchosen catalog checks rather than absent tests or model intent. Binary DP stress tests flip only \texttt{passed}/\texttt{failed} outcomes and do not model timeouts or arbitrary runtime errors.
+
+\paragraph{External validity.}
+All \TotalActChanges{} observed action changes occurred in \ChangedTasksUnion{} Django tasks (\PoolDjangoTasks{}/\PoolTotalTasks{} Django; $\text{DEFF}=\PoolDeff$, $N_{\text{eff}}=\PoolEffectiveN{}$), one community skill, and two models. Zero observed changes across the \QwenOtherValidPairs{}+\DsOtherValidPairs{} non-Django valid pairs do not rule out effects in other repositories or larger zero-exposure pools.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+We audited evaluation validity across \TotalArchivedSessions{} archived patch-verification sessions spanning \FunnelEnrolled{} reused SWE-bench Verified instances (screened from \FunnelAttempted{} candidates). The same session logs support very different empirical conclusions depending on four methodological choices: oracle attribution, cache-binding assumptions, repeat weighting, and guardrail fallback priority. Conservative offline v4 replay adjudicates \OracleVFourAdj{}/\PoolTotalTasks{} tasks alongside \PZeroValidTotal{}/\PoolTotalTasks{} active P0 valid tasks. All \TotalActChanges{} observed action changes happen in \texttt{0$\to$2} or \texttt{2$\to$0} transitions within \ChangedTasksUnion{} Django tasks, producing exact pair-weighted net losses of $7/348$ (Qwen4) and $-1/174$ (DeepSeek) under the historical cache. Equal-budget \texttt{2$\to$2} pairs (\SharedTwoToTwoTarget{} total) show \SharedTwoToTwoHistActChg{} historical changes, whereas shared per-task binary flips cap simultaneous changes at \SharedTwoToTwoSimulMax{}/\SharedTwoToTwoTarget{}, and a single flipped unconfirmed check reverses the task-level sign in both models. Making system-fallback priority, zero-denominator \texttt{NA} semantics, and two-sided counterfactual verification explicit also prevents mean-loss metrics such as \texttt{[0.491, 0.491]} from hiding \PFourAblDsOptChg{} behavioral shifts. Future confirmatory trials should enforce direct patch-execution digests, wire-level request verification, and zero-exposure multi-repository pools before making causal claims.
+
+\section*{Open Science, Verification Scope, and Limitations}
+\paragraph{Single-source lineage and schema boundaries.}
+All macros, six tables (including table notes), and three PDF/PNG figures are exported from \path{mypaper/experiments/registry/result_registry.jsonl} (637 records, 0 conflicts; 416 unique mapped IDs, 0 validation-only IDs, 416 total provenance-consumed IDs; all policy-computed as \texttt{supporting} and \texttt{usable\_in\_paper=true}; zero restricted records consumed). Per-artifact provenance files explicitly separate mapped cell IDs from auxiliary figure axis/title labels (3 IDs across Figures~\ref{fig:oracle_progression}--\ref{fig:drift_actions}, all also present in the macro map). All six \texttt{P4} selective-risk cells in Table~\ref{tab:four_actions_p4} and both sides of the \texttt{Restore / Static Sub} column in Table~\ref{tab:drift_cf} reference compliant \texttt{null\_informative} records (\texttt{value=null}, \texttt{stats.n=0}); structured \texttt{na\_reason} tags (\texttt{zero\_accepted\_tasks}, \texttt{zero\_actionable\_flips}) reside in \path{cell_source_map.jsonl} and evaluator summaries, with matching explanations in registry record notes. Because \path{result_record.schema.json} requires at least one \texttt{run\_id}, only \VEightDirectPZero{} of the audited baseline IDs bind directly to a single P0 execution RUN; the remaining derived records carry the 3-bundle P0 cohort anchor solely to record pool membership, not to claim execution inside those three P0 runs. Standalone live HTTP 200 \texttt{wire\_http\_body\_sha256} probes (\WireProbeVerifiedCount{}/\WireProbeTotalCount{}) serve exclusively as transport checks.
+
+\paragraph{Layered automated verification.}
+Our artifact verifier (\path{verify_emse_v11_bundle.py}) checks distinct, non-interchangeable layers: (i) \textbf{116/116} archived phase-log SHA-256 digests; (ii) \textbf{416/416} consumed IDs' on-disk source-file SHA-256 digests across \textbf{25} unique source paths plus publication flags; (iii) \textbf{8} core registered metrics independently recomputed from raw structured records, sessions, and cache ($\le 10^{-12}$); (iv) \textbf{447/447} expected versus mapped positions ($|E|=|M|=447$, $E-M=M-E=\emptyset$), split into \textbf{441} rendered \LaTeX{} macro and Table~1--6 body positions reverse-checked against actual \texttt{.tex} files (including full left-and-right text on Table~\ref{tab:drift_cf}'s \texttt{Restore / Static Sub} column and all 14 \texttt{Sel\_Risk} cells in Table~\ref{tab:four_actions_p4}) plus \textbf{6} figure series; (v) \textbf{6/6} figure series metadata definitions (series names, category order, precision) and \textbf{76/76} reconstructed numeric array elements; (vi) \texttt{generator\_sha256} matching committed \texttt{git\_head}; and (vii) \textbf{25/25} artifact-verifier negative tests rejected in isolated temporary copies (including independent left-only and right-only \texttt{0} perturbations on rendered Table~\ref{tab:drift_cf}). Separately, our independent \texttt{P4} replay script (\path{run_emse_v10_t167_38_39.py}) verifies \PFourTotalModelModeRows{}/\PFourTotalModelModeRows{} model-by-mode predictions (0 mismatches against production), integer boundary and positive-denominator tests, and the standalone fallback-priority ablation check (\PFourAblTotalChg{} shifts across \PFourTotalModelModeRows{} model-by-mode rows, all from DeepSeek's \PFourDsModelModeRows{} rows; exit code 1).
+
+\paragraph{Unverified scope.}
+This package does not claim automated raw stdout re-parsing of all 49 Django container logs from scratch, clean-room empty-environment reconstruction (planned prior to final submission), author sign-off, or online round-2 repair evaluation. No API keys or credentials are included.
+
+\section*{Declarations}
+\textbf{Funding:} Placeholder for author completion prior to submission.\\
+\textbf{Conflicts of Interest / Competing Interests:} Placeholder for author completion prior to submission.\\
+\textbf{Data and Code Availability:} Available in the accompanying governed replication package upon publication.\\
+\textbf{Authors' Contributions (CRediT):} Placeholder for author completion prior to submission (not auto-signed by automated tooling).
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

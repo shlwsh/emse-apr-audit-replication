@@ -1,0 +1,21 @@
+{
+  "attempted_natural": 96,
+  "enrollable_upper_bound": 0,
+  "enrolled": 58,
+  "exposed_union": 448,
+  "exposure_scope": "T193 strict exposure scan union all 96 attempted T193 cases and T203 enrollment",
+  "generated_at": "2026-12-20T06:22:47Z",
+  "input_sha256": {
+    "catalog/global_exposure_ledger.json": "ae2e2b12157e5a36baf3928b7eb281b102e92f85169a74a486b5ce3ee86d9cbf",
+    "derived/emse_remediation_v1/route_b_run_v2/EXP-P1-G18-ROUTE-B-CONFIRM-V2.json": "cf30f2bd591405fa6a72547f925bf6c27077ebd77b1e814919356d13e8408723",
+    "derived/swe_skills_bench/confirm_g18_v2_natural_v1/candidate_pool.json": "aac42dcfa98005fa306132214902256e4129bee1f69f58df6ca133ddaea7f58f",
+    "derived/swe_skills_bench/confirm_g18_v2_natural_v1/natural_patches.json": "3f401a96432a06f53cf27d39a8b86faaa8fbfcd87fb52cd0dbd03529c3d7bf27",
+    "scripts/build_t193_natural_confirm_pool.py": "218d78f33f2690ffcd94ea57ce5a470828a8368668132d906ce4fe913e800cec"
+  },
+  "local_prefilter": "Verified instance outside exposure union, with a matching local image and nonempty F2P/P2P",
+  "parquet_sha256": "030cfd7f2a704c4c0226e7f104c725a3b41230b1d3517f9c915ad7ea5be3fa25",
+  "repository_counts": {},
+  "strict_prior": 352,
+  "verified_excluded": 448,
+  "verified_size": 500
+}
